@@ -19,6 +19,11 @@ export const metadata = {
   title: 'ORCLOID — Engineering Intelligence | Blockchain Development Company',
   description: 'ORCLOID is a globally trusted blockchain development company offering dApps, smart contracts, DeFi, NFTs, and enterprise blockchain solutions.',
   keywords: 'ORCLOID, Blockchain Development, Smart Contracts, dApps, DeFi, NFT, Web3, AI, Crypto',
+  icons: {
+    icon: '/orcloid-logo.png',
+    shortcut: '/orcloid-logo.png',
+    apple: '/orcloid-logo.png',
+  },
 };
 
 export default function RootLayout({ children }) {
