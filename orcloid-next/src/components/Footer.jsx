@@ -35,10 +35,10 @@ export default function Footer() {
                         <div className="footer-col">
                             <h4>Company</h4>
                             <ul>
-                                <li><a href="#">About Us</a></li>
-                                <li><a href="#">Careers</a></li>
-                                <li><a href="#">Blog</a></li>
-                                <li><a href="#">Contact</a></li>
+                                <li><a href="/about-us">About Us</a></li>
+                                <li><a href="/careers">Careers</a></li>
+                                <li><a href="/blog">Blog</a></li>
+                                <li><a href="/about-us#contact-us">Contact</a></li>
                             </ul>
                         </div>
                     </div>

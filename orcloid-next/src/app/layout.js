@@ -16,13 +16,39 @@ const spaceGrotesk = Space_Grotesk({
 });
 
 export const metadata = {
-  title: 'ORCLOID — Engineering Intelligence | Blockchain Development Company',
-  description: 'ORCLOID is a globally trusted blockchain development company offering dApps, smart contracts, DeFi, NFTs, and enterprise blockchain solutions.',
-  keywords: 'ORCLOID, Blockchain Development, Smart Contracts, dApps, DeFi, NFT, Web3, AI, Crypto',
+  title: 'ORCLOID — Engineering Intelligence | Blockchain & AI Development Company',
+  description: 'ORCLOID (Orcloid Technologies) is a globally trusted blockchain and AI development company offering dApps, smart contracts, enterprise blockchain, and AI product development solutions.',
+  keywords: 'ORCLOID, Orcloid, Orcloid Technologies, Blockchain Development, AI Development, AI Products, Artificial Intelligence, Smart Contracts, dApps, DeFi, NFT, Web3, Crypto, Web3 Development, Enterprise Blockchain, Machine Learning',
+  authors: [{ name: 'Orcloid Technologies' }],
+  creator: 'Orcloid Technologies',
+  publisher: 'Orcloid Technologies',
+  openGraph: {
+    title: 'ORCLOID — Engineering Intelligence',
+    description: 'Globally trusted developer of blockchain applications and AI products, offering enterprise solutions, dApps, smart contracts, and custom AI development.',
+    url: 'https://orcloid.com',
+    siteName: 'ORCLOID',
+    images: [
+      {
+        url: '/orcloid-logo.png',
+        width: 1200,
+        height: 630,
+        alt: 'ORCLOID - Engineering Intelligence',
+      },
+    ],
+    locale: 'en_US',
+    type: 'website',
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title: 'ORCLOID — Engineering Intelligence',
+    description: 'Globally trusted developer of blockchain applications and AI products, offering enterprise solutions, dApps, smart contracts, and custom AI development.',
+    creator: '@orcloid',
+    images: ['/orcloid-logo.png'],
+  },
   icons: {
-    icon: '/orcloid-logo.png',
-    shortcut: '/orcloid-logo.png',
-    apple: '/orcloid-logo.png',
+    icon: '/favicon.png',
+    shortcut: '/favicon.png',
+    apple: '/favicon.png',
   },
 };
 
