@@ -32,7 +32,7 @@ export default function Hero() {
             <div className="hero-banner-content">
                 <div className="hero-badge reveal-up">
                     <span className="badge-dot"></span>
-                    Blockchain Development Company
+                    AI & Blockchain Development Company
                 </div>
                 <h1 className="hero-title reveal-up">
                     <span className="hero-line1">AI Development Company</span>
