@@ -35,13 +35,12 @@ export default function Hero() {
                     Blockchain Development Company
                 </div>
                 <h1 className="hero-title reveal-up">
-                    <span className="hero-line1">Engineering</span>
-                    <span className="hero-line2">Decentralized</span>
-                    <span className="hero-line3"><span className="accent-text">Intelligence</span></span>
+                    <span className="hero-line1">AI Development Company</span>
+                    <span className="hero-line2">Delivering </span>
+                    <span className="hero-line3"><span className="accent-text">Intelligent Business Solutions</span></span>
                 </h1>
                 <p className="hero-subtitle reveal-up">
-                    We build secure, scalable blockchain infrastructure, smart contracts, and decentralized applications that power
-                    the future of digital innovation.
+                    ORCLOID is a trusted AI development company delivering AI solutions for fintech and enterprises to streamline workflows and boost efficiency.
                 </p>
                 <div className="hero-buttons reveal-up">
                     <a href="#pro-services" className="btn-primary" id="hero-cta-primary">
@@ -49,9 +48,6 @@ export default function Hero() {
                         <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
                             <path d="M5 12h14M12 5l7 7-7 7" />
                         </svg>
-                    </a>
-                    <a href="#trusted" className="btn-secondary" id="hero-cta-secondary">
-                        <span>Learn More</span>
                     </a>
                 </div>
             </div>

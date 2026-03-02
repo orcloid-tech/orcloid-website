@@ -5,10 +5,12 @@ export default function Faq() {
     const [openItem, setOpenItem] = useState(null);
 
     const faqs = [
-        { id: 'faq-1', q: 'Do you offer blockchain project consulting?', a: <p>Yes, we do. At ORCLOID, we&apos;re here to guide you through the full process — from picking the right blockchain protocol to weighing the pros and cons of different technologies for your project.</p> },
-        { id: 'faq-2', q: 'What major trends are shaping the future of blockchain development?', a: <ul><li>Enterprise Blockchain Adoption</li><li>Growth of DeFi (Decentralized Finance)</li><li>Expansion of NFTs (Non-Fungible Tokens)</li><li>Regulatory Compliance and Legal Clarity</li><li>Decentralized Identity (DID) and Web3</li></ul> },
-        { id: 'faq-3', q: 'How long does it take to develop a blockchain app?', a: <p>Building a blockchain app can take anywhere from a few weeks to over a year. The exact timeline depends on how complex the project is and the experience of the development team. Simpler apps take 4–6 weeks, while advanced solutions could require 12–18 months.</p> },
-        { id: 'faq-4', q: 'What are the main difficulties in developing blockchain technology?', a: <p>Some common challenges include handling scalability, maintaining security, making different systems work together, meeting legal and regulatory requirements, and thoroughly testing smart contracts to ensure reliable operation.</p> },
+        { id: 'faq-1', q: 'What industries can benefit from AI development?', a: <p>AI solutions can be applied across fintech, healthcare, retail, logistics, manufacturing, and many other sectors. Any business that works with data or repetitive processes can benefit from AI-driven systems.</p> },
+        { id: 'faq-2', q: 'How long does it take to develop an AI solution?', a: <p>The timeline depends on project complexity, data availability, and integration requirements. Small AI projects may take a few weeks, while enterprise-level solutions can take several months.</p> },
+        { id: 'faq-3', q: 'Do I need large amounts of data to implement AI?', a: <p>While quality data improves AI performance, not all projects require massive datasets. A well-structured and relevant dataset is often more important than volume.</p> },
+        { id: 'faq-4', q: 'Can AI be integrated into existing systems?', a: <p>Yes, AI can be integrated into current software, platforms, and workflows. Proper planning and technical assessment help ensure smooth integration without disrupting operations.</p> },
+        { id: 'faq-5', q: 'Is AI development secure for enterprise applications?', a: <p>AI systems can be built with strong security measures, including data encryption, access controls, and compliance standards to protect sensitive business information.</p> },
+        { id: 'faq-6', q: 'What is the cost of AI development?', a: <p>The cost varies based on features, infrastructure, customization level, and project scope. A detailed requirement analysis helps determine an accurate budget estimate.</p> },
     ];
 
     return (
