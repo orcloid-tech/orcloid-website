@@ -1,5 +1,6 @@
 import { Outfit, Space_Grotesk } from 'next/font/google';
 import Script from 'next/script';
+import { Toaster } from 'react-hot-toast';
 import './globals.css';
 
 const outfit = Outfit({
@@ -19,11 +20,11 @@ const spaceGrotesk = Space_Grotesk({
 export const metadata = {
   metadataBase: new URL("https://orcloid.com"),
   title: {
-    default: "Orcloid Technologies | AI & Blockchain Company",
+    default: "AI Development Company Delivering Intelligent Business Solutions",
     template: "%s | Orcloid Technologies",
   },
   description:
-    "Orcloid Technologies is an AI-powered blockchain and Web3 development company based in India delivering scalable digital solutions.",
+    "ORCLOID is a trusted AI development company delivering AI solutions for fintech and enterprises to streamline workflows and boost efficiency.",
   keywords: [
     "Orcloid",
     "Orcloid Technologies",
@@ -32,9 +33,9 @@ export const metadata = {
     "Web3 Development",
   ],
   openGraph: {
-    title: "Orcloid Technologies",
+    title: "AI Development Company Delivering Intelligent Business Solutions",
     description:
-      "AI & Blockchain Solutions Company based in India.",
+      "ORCLOID is a trusted AI development company delivering AI solutions for fintech and enterprises to streamline workflows and boost efficiency.",
     url: "https://orcloid.com",
     siteName: "Orcloid Technologies",
     locale: "en_IN",
@@ -71,6 +72,7 @@ export default function RootLayout({ children }) {
             `,
           }}
         />
+        <Toaster position="bottom-right" toastOptions={{ style: { background: 'var(--bg-surface)', color: 'var(--white)', border: '1px solid var(--glass-border)' } }} />
         {children}
         <Script
           id="organization-schema"

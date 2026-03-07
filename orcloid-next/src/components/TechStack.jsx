@@ -1,10 +1,10 @@
 export default function TechStack() {
     const groups = [
+        { title: 'AI', tags: ['Python', 'R', 'TensorFlow', 'PyTorch', 'OpenAI API', 'Keras', 'LangChain', 'Pandas', 'NumPy'] },
         { title: 'Blockchain', tags: ['Ethereum', 'BNB Chain', 'Polygon', 'NEAR', 'Solana', 'Avalanche', 'Arbitrum', 'Aptos', 'Sui', 'TON', 'Polkadot', 'Cosmos'] },
         { title: 'Front End', tags: ['Vue.js', 'React.js', 'Redux', 'TypeScript', 'Mobx', 'RxJS', 'GraphQL', 'Next.js'] },
         { title: 'Back End', tags: ['C++', 'Python', 'Rust', 'Node.js', 'Go', 'C#', 'TypeScript', 'JavaScript', 'SQL & NoSQL', 'Elasticsearch', 'Docker'] },
         { title: 'Mobile', tags: ['Java', 'Kotlin', 'Objective-C', 'Swift', 'React Native'] },
-        { title: 'AI', tags: ['Python', 'R', 'TensorFlow', 'PyTorch', 'OpenAI API', 'Keras', 'LangChain', 'Pandas', 'NumPy'] },
     ];
 
     return (
