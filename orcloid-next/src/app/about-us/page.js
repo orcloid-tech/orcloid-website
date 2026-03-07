@@ -2,6 +2,7 @@ import Navbar from '@/components/Navbar';
 import Footer from '@/components/Footer';
 import MouseGlow from '@/components/MouseGlow';
 import ScrollReveal from '@/components/ScrollReveal';
+import ContactForm from '@/components/ContactForm';
 
 export const metadata = {
     title: 'About Us | ORCLOID',
@@ -171,17 +172,7 @@ export default function AboutUs() {
                         <h2 className="section-title">Let's <span className="accent-text">Talk</span></h2>
                         <p className="section-desc">Reach out to us to start discussing your project.</p>
                     </div>
-                    <form className="reveal-up" style={{ display: 'flex', flexDirection: 'column', gap: '20px' }}>
-                        <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '20px' }}>
-                            <input type="text" placeholder="First Name" required style={{ width: '100%', padding: '16px', borderRadius: '8px', background: 'var(--bg-deep)', border: '1px solid var(--glass-border)', color: 'var(--white)' }} />
-                            <input type="text" placeholder="Last Name" required style={{ width: '100%', padding: '16px', borderRadius: '8px', background: 'var(--bg-deep)', border: '1px solid var(--glass-border)', color: 'var(--white)' }} />
-                        </div>
-                        <input type="email" placeholder="Email Address" required style={{ width: '100%', padding: '16px', borderRadius: '8px', background: 'var(--bg-deep)', border: '1px solid var(--glass-border)', color: 'var(--white)' }} />
-                        <textarea placeholder="Your Message" rows="5" required style={{ width: '100%', padding: '16px', borderRadius: '8px', background: 'var(--bg-deep)', border: '1px solid var(--glass-border)', color: 'var(--white)', resize: 'vertical' }}></textarea>
-                        <button type="submit" className="btn-primary btn-large" style={{ width: '100%', border: 'none', cursor: 'pointer', justifySelf: 'center', margin: '20px auto 0' }}>
-                            Send Message
-                        </button>
-                    </form>
+                    <ContactForm />
                 </div>
             </section>
 

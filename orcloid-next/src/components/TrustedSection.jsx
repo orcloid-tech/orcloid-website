@@ -17,7 +17,7 @@ export default function TrustedSection() {
                 <div className="trusted-block reveal-up" id="trusted-ecosystems">
                     <div className="trusted-block-content">
                         <h2>Why AI Matters for Modern Businesses?</h2>
-                        <p>Artificial intelligence has become a vital part of how businesses operate and compete today. It enables organizations to analyze data more effectively, anticipate market shifts, and make informed decisions with confidence. By integrating AI into daily operations, companies can automate repetitive tasks, reduce operational gaps, and improve overall productivity.
+                        <p>Artificial intelligence has become a vital part of how businesses operate and compete today. It enables organizations to analyze data more effectively, anticipate market shifts, and make informed decisions with confidence. By integrating AI into daily operations, companies can automate repetitive tasks, reduce operational gaps, and improve overall productivity.<br />
                             AI also supports better customer experiences through personalization, faster responses, and data-driven insights. As markets become more demanding, businesses that adopt AI are better positioned to adapt, expand their capabilities, and build a strong foundation for sustained growth.</p>
                         <ul className="trusted-list">
                             <li>Data-driven decision making</li>
@@ -35,7 +35,7 @@ export default function TrustedSection() {
                             <div className="t-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round"><path d="M21.21 15.89A10 10 0 118 2.83" /><path d="M22 12A10 10 0 0012 2v10z" stroke="var(--teal)" /></svg></div>
                             <div className="t-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round"><path d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4M4.93 19.07l2.83-2.83M16.24 7.76l2.83-2.83" /><circle cx="12" cy="12" r="3" fill="var(--teal)" style={{ opacity: 0.5 }} /></svg></div>
                             <div className="t-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2" /><circle cx="9" cy="7" r="4" stroke="var(--teal)" /><path d="M23 21v-2a4 4 0 00-3-3.87" /><path d="M16 3.13a4 4 0 010 7.75" /></svg></div>
-                            <div className="t-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" fill="var(--teal)" style={{ opacity: 0.2 }} /></svg></div>
+                            <div className="t-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" fill="var(--teal)" style={{ opacity: 0.5 }} /></svg></div>
                         </div>
                     </div>
                 </div>

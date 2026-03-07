@@ -3216,9 +3216,10 @@ body:hover #mouse-glow {
 }
 
 [data-theme="light"] .benefit-number {
-  color: #0d9488;
-  background: rgba(13, 148, 136, 0.06);
-  border-color: rgba(13, 148, 136, 0.12);
+  background: linear-gradient(135deg, rgba(13, 148, 136, 0.15), rgba(59, 130, 246, 0.1));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
 }
 
 /* Industries marquee */

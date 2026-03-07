@@ -27,7 +27,7 @@ export default function IndustriesMarquee() {
         <section id="industries" className="industries-section">
             <div className="container">
                 <div className="section-header reveal-up">
-                    <span className="section-tag">Industries</span>
+                    {/* <span className="section-tag">Industries</span> */}
                     <h2 className="section-title">Key Industries <span className="accent-text">We Serve</span></h2>
                     <p className="section-desc">Trusted by enterprises all over the world</p>
                 </div>

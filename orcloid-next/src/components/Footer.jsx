@@ -14,24 +14,7 @@ export default function Footer() {
                         <p className="footer-tagline">Engineering Intelligence.<br />Defying Boundaries.</p>
                     </div>
                     <div className="footer-links-group">
-                        <div className="footer-col">
-                            <h4>Services</h4>
-                            <ul>
-                                <li><a href="#">Blockchain Development</a></li>
-                                <li><a href="#">Smart Contracts</a></li>
-                                <li><a href="#">DApp Development</a></li>
-                                <li><a href="#">Token Development</a></li>
-                            </ul>
-                        </div>
-                        <div className="footer-col">
-                            <h4>Solutions</h4>
-                            <ul>
-                                <li><a href="#">DeFi Platforms</a></li>
-                                <li><a href="#">NFT Marketplace</a></li>
-                                <li><a href="#">Crypto Wallets</a></li>
-                                <li><a href="#">Enterprise Blockchain</a></li>
-                            </ul>
-                        </div>
+
                         <div className="footer-col">
                             <h4>Company</h4>
                             <ul>
