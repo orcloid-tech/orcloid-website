@@ -27,22 +27,46 @@ export default function Hero() {
         };
     }, []);
 
+    const splitWords = (text, baseDelay, extraClass = "") => {
+        return text.split(' ').map((word, index) => (
+            <span 
+                key={index} 
+                className={`reveal-char ${extraClass}`} 
+                style={{ 
+                    transitionDelay: `${baseDelay + (index * 0.15)}s`,
+                    marginRight: '0.3em'
+                }}
+            >
+                {word}
+            </span>
+        ));
+    };
+
     return (
         <section id="hero" className="hero-banner">
             <div className="hero-banner-content">
-                <div className="hero-badge reveal-up">
+                <div className="hero-badge reveal-left" style={{ transitionDelay: '0.1s' }}>
                     <span className="badge-dot"></span>
                     AI & Blockchain Development Company
                 </div>
-                <h1 className="hero-title reveal-up">
-                    <span className="hero-line1">AI Development Company</span>
-                    <span className="hero-line2">Delivering </span>
-                    <span className="hero-line3"><span className="accent-text">Intelligent Business Solutions</span></span>
+                <h1 className="hero-title">
+                    <span className="hero-line1">
+                        {splitWords("AI Development", 0.3)}
+                    </span>
+                    <span className="hero-line2">
+                        {splitWords("Company Delivering", 0.7)}
+                    </span>
+                    <span className="hero-line3">
+                        {splitWords("Intelligent Business", 1.2, "accent-text")}
+                    </span>
+                    <span className="hero-line4">
+                        {splitWords("Solutions", 1.5, "accent-text")}
+                    </span>
                 </h1>
-                <p className="hero-subtitle reveal-up">
+                <p className="hero-subtitle reveal-left" style={{ transitionDelay: '0.5s' }}>
                     ORCLOID is a trusted AI development company delivering AI solutions for fintech and enterprises to streamline workflows and boost efficiency.
                 </p>
-                <div className="hero-buttons reveal-up">
+                <div className="hero-buttons reveal-left" style={{ transitionDelay: '0.7s' }}>
                     <a href="#pro-services" className="btn-primary" id="hero-cta-primary">
                         <span>Explore Services</span>
                         <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
@@ -59,30 +83,45 @@ export default function Hero() {
                     <div className="orb-core" id="orb-core" ref={orbRef}>
                         <Image src="/orcloid-logo.png" alt="ORCLOID Logo" className="orb-logo" width={240} height={240} />
                     </div>
-                    <div className="orbit-icon orbit-icon-1" title="Artificial Intelligence">
-                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5">
-                            <path d="M12 2a4 4 0 014 4v1a1 1 0 001 1h1a4 4 0 010 8h-1a1 1 0 00-1 1v1a4 4 0 01-8 0v-1a1 1 0 00-1-1H6a4 4 0 010-8h1a1 1 0 001-1V6a4 4 0 014-4z" />
-                            <circle cx="12" cy="12" r="3" />
+                    <div className="orbit-icon orbit-icon-1" title="Brainstorming & Strategy">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.2">
+                            <path d="M12 5c-3.3 0-6 2.7-6 6 0 1.8 1 3.4 2.5 4.3.5.3.8.8.8 1.4v.3c0 .6.4 1 1 1h3.4c.6 0 1-.4 1-1v-.3c0-.6.3-1.1.8-1.4 1.5-.9 2.5-2.5 2.5-4.3 0-3.3-2.7-6-6-6z" />
+                            <path d="M9 21h6M10 18h4" strokeLinecap="round" />
+                            <circle cx="12" cy="11" r="2" fill="currentColor" fillOpacity="0.2" />
+                            <path d="M12 7v2M9 8l1 1M15 8l-1 1" strokeOpacity="0.6" />
                         </svg>
                     </div>
-                    <div className="orbit-icon orbit-icon-2" title="Blockchain">
-                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5">
-                            <rect x="1" y="4" width="8" height="8" rx="1" />
-                            <rect x="15" y="4" width="8" height="8" rx="1" />
-                            <rect x="8" y="12" width="8" height="8" rx="1" />
-                            <path d="M9 8h6M12 12V8" />
+                    <div className="orbit-icon orbit-icon-2" title="Fintech & Digital Assets">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.2">
+                            <path d="M19 8c0 1.7-3.1 3-7 3S5 9.7 5 8m14 0c0-1.7-3.1-3-7-3S5 6.3 5 8m14 0v8c0 1.7-3.1 3-7 3s-7-1.3-7-3V8" />
+                            <path d="M5 12c0 1.7 3.1 3 7 3s7-1.3 7-3" strokeOpacity="0.5" />
+                            <circle cx="12" cy="8" r="2" fill="currentColor" fillOpacity="0.2" />
                         </svg>
                     </div>
-                    <div className="orbit-icon orbit-icon-3" title="Cloud">
-                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5">
-                            <path d="M18 10h-1.26A8 8 0 109 20h9a5 5 0 000-10z" />
+
+                    <div className="orbit-icon orbit-icon-3" title="Robotics & Core AI">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.2">
+                            <rect x="5" y="8" width="14" height="10" rx="3" />
+                            <circle cx="9" cy="13" r="1.5" fill="currentColor" />
+                            <circle cx="15" cy="13" r="1.5" fill="currentColor" />
+                            <path d="M10 16h4M7 8l-1-3M17 8l1-3" strokeLinecap="round" />
+                            <circle cx="6" cy="5" r="1" />
+                            <circle cx="18" cy="5" r="1" />
+                            <path d="M9 18v2M15 18v2M12 18v1" strokeOpacity="0.4" />
                         </svg>
                     </div>
-                    <div className="orbit-icon orbit-icon-4" title="Security">
-                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5">
-                            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+                    <div className="orbit-icon orbit-icon-4" title="AI Neural Connectivity">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.2">
+                            <circle cx="12" cy="12" r="3" fill="currentColor" />
+                            <path d="M12 12L12 4M12 12l7 7M12 12l-7 7M12 12H20M12 12H4" strokeOpacity="0.6" />
+                            <circle cx="12" cy="4" r="2" strokeDasharray="1 1" />
+                            <circle cx="19" cy="19" r="2" strokeDasharray="1 1" />
+                            <circle cx="5" cy="19" r="2" strokeDasharray="1 1" />
+                            <circle cx="20" cy="12" r="2" strokeDasharray="1 1" />
+                            <circle cx="4" cy="12" r="2" strokeDasharray="1 1" />
                         </svg>
                     </div>
+
                 </div>
             </div>
         </section>
