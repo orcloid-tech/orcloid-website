@@ -99,7 +99,7 @@ const navData = [
             { label: 'Careers', href: '/careers' },
             { label: 'Terms Condition', href: '/terms-and-conditions' },
             { label: 'Privacy Policy', href: '/privacy-policy' },
-            { label: 'Pitch Deck', href: '#' },
+            { label: 'Pitch Deck', href: '/coming-soon' },
         ]
     },
     { label: 'Contact Us', href: '/contact-us' },

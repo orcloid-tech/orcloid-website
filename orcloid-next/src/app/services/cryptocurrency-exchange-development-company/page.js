@@ -389,7 +389,7 @@ export default function CryptoExchangeDevelopment() {
                         <p className="section-desc" style={{ maxWidth: '100%', marginBottom: '30px' }}>
                             Are you planning to launch a cryptocurrency exchange often looking for different ways to generate revenue from their trading platform? A well-structured crypto exchange can earn income through trading services, premium features, and transaction processing. By implementing the right revenue models, exchange owners can create multiple income streams while offering valuable services to traders.
                         </p>
-                        <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '15px' }}>
+                        <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(220px, 1fr))', gap: '15px' }}>
                             {['Trading Fees', 'Withdrawal Charges', 'Coin Listing Fees', 'Premium Membership Plans', 'Advertising Opportunities', 'Staking Service Fees', 'Transaction Processing Fees', 'Fiat Conversion Charges', 'API Access Fees', 'Margin Trading Interest'].map((item, i) => (
                                 <div key={i} style={{ display: 'flex', alignItems: 'center', gap: '10px', color: 'var(--silver)', fontSize: '0.95rem' }}>
                                     <div style={{ width: '8px', height: '8px', borderRadius: '50%', background: 'var(--teal)' }}></div>

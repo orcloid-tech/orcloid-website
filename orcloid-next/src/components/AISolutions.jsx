@@ -35,7 +35,7 @@ export default function AISolutions() {
 
                 <div className="solutions-grid" style={{
                     display: 'grid',
-                    gridTemplateColumns: 'repeat(4, 1fr)',
+                    gridTemplateColumns: 'repeat(auto-fit, minmax(280px, 1fr))',
                     gap: '20px'
                 }}>
                     {solutions.map((sol, index) => (
