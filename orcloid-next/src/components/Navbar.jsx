@@ -23,7 +23,7 @@ const navData = [
             {
                 label: 'Blockchain',
                 items: [
-                    { label: 'Blockchain Development', href: '/services/blockchain-development' },
+                    { label: 'Blockchain Development', href: '/services/blockchain-development-company' },
                     { label: 'Private Blockchain Development', href: '/services/private-blockchain-development' },
                     { label: 'Public Blockchain Development', href: '/services/public-blockchain-development' },
                     { label: 'Layer 1 Blockchain Development', href: '/services/layer-1-blockchain-development' },
@@ -33,7 +33,7 @@ const navData = [
             {
                 label: 'Exchange',
                 items: [
-                    { label: 'Crypto Exchange Development', href: '/services/crypto-exchange-development' },
+                    { label: 'Crypto Exchange Development', href: '/services/cryptocurrency-exchange-development-company' },
                     { label: 'P2P Exchange Development', href: '/services/p2p-exchange-development' },
                     { label: 'Centralized Exchange Development', href: '/services/centralized-exchange-development' },
                     { label: 'Decentralized Exchange Development', href: '/services/decentralized-exchange-development' },
@@ -102,7 +102,7 @@ const navData = [
             { label: 'Pitch Deck', href: '#' },
         ]
     },
-    { label: 'Contact Us', href: '/#cta-banner', id: '#cta-banner' },
+    { label: 'Contact Us', href: '/contact-us' },
 ];
 
 export default function Navbar() {
