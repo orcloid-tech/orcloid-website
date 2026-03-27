@@ -3,7 +3,7 @@ import { useEffect } from 'react';
 
 export default function ScrollReveal() {
     useEffect(() => {
-        const elements = document.querySelectorAll('.reveal-up, .reveal-left, .reveal-right');
+        const elements = document.querySelectorAll('.reveal-up, .reveal-left, .reveal-right, .reveal-char');
         const observer = new IntersectionObserver(
             (entries) => {
                 entries.forEach((entry, index) => {
