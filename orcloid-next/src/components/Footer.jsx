@@ -1,4 +1,5 @@
 import Image from 'next/image';
+import Link from 'next/link';
 
 export default function Footer() {
     return (
@@ -7,27 +8,46 @@ export default function Footer() {
             <div className="footer-inner">
                 <div className="footer-top">
                     <div className="footer-brand">
-                        <a href="#" className="footer-logo">
+                        <Link href="/#hero" className="footer-logo">
                             <Image src="/orcloid-logo.png" alt="ORCLOID" className="footer-logo-img" width={48} height={48} />
                             <span className="logo-text">ORCLOID</span>
-                        </a>
-                        <p className="footer-tagline">Engineering Intelligence.<br />Defying Boundaries.</p>
+                        </Link>
+                        <p className="footer-tagline">ORCLOID helps businesses grow and adapt through reliable AI Development Solutions. We make complex technology easier to understand and provide customized solutions for startups and entrepreneurs. Our team focuses on building practical AI-driven strategies that support long-term business success.</p>
                     </div>
+                    
                     <div className="footer-links-group">
+                        <div className="footer-col">
+                            <h4>Best Solutions</h4>
+                            <ul>
+                                <li><Link href="/services/ai-agent-development">AI</Link></li>
+                                <li><Link href="/services/crypto-exchange-development">Crypto Exchange</Link></li>
+                                <li><Link href="/services/crypto-wallet-development">Wallet Development</Link></li>
+                                <li><Link href="/services/crypto-payment-gateway-development">Payment Gateway Solution</Link></li>
+                                <li><Link href="/solutions/neo-bank-app">Neobank App</Link></li>
+                                <li><Link href="/solutions/algo-trading">Algo Trading</Link></li>
+                                <li><Link href="/solutions/binary-option-trading">Binary Option Trading Platform</Link></li>
+                            </ul>
+                        </div>
 
                         <div className="footer-col">
                             <h4>Company</h4>
                             <ul>
-                                <li><a href="/about-us">About Us</a></li>
-                                <li><a href="/careers">Careers</a></li>
-                                <li><a href="/blog">Blog</a></li>
-                                <li><a href="/about-us#contact-us">Contact</a></li>
-                                <li><a href="/privacy-policy">Privacy Policy</a></li>
-                                <li><a href="/terms-and-conditions">Terms & Conditions</a></li>
+                                <li><Link href="/about-us">About us</Link></li>
+                                <li><Link href="/careers">Career</Link></li>
+                                <li><Link href="/blog">Blog</Link></li>
+                            </ul>
+                        </div>
+
+                        <div className="footer-col">
+                            <h4>Legal</h4>
+                            <ul>
+                                <li><Link href="/privacy-policy">Privacy Policy</Link></li>
+                                <li><Link href="/terms-and-conditions">Terms of Service</Link></li>
                             </ul>
                         </div>
                     </div>
                 </div>
+                
                 <div className="footer-bottom">
                     <p>&copy; {new Date().getFullYear()} Orcloid Technologies. All rights reserved.</p>
                     <div className="footer-socials">
