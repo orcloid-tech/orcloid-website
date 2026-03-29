@@ -19,7 +19,7 @@ export default function Footer() {
                         <div className="footer-col">
                             <h4>Best Solutions</h4>
                             <ul>
-                                <li><Link href="/services/ai-agent-development">AI</Link></li>
+                                <li><Link href="/services/ai-agent-development-company">AI</Link></li>
                                 <li><Link href="/services/crypto-exchange-development">Crypto Exchange</Link></li>
                                 <li><Link href="/services/crypto-wallet-development">Wallet Development</Link></li>
                                 <li><Link href="/services/crypto-payment-gateway-development">Payment Gateway Solution</Link></li>
