@@ -14,7 +14,7 @@ const navData = [
             {
                 label: 'AI',
                 items: [
-                    { label: 'AI Agent Development', href: '/services/ai-agent-development' },
+                    { label: 'AI Agent Development', href: '/services/ai-agent-development-company' },
                     { label: 'Generative AI Development', href: '/services/generative-ai-development' },
                     { label: 'LLM Development', href: '/services/llm-development' },
                     { label: 'RAG Development', href: '/services/rag-development' },
