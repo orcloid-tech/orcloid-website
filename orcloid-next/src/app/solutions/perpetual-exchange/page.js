@@ -93,7 +93,7 @@ export default function PerpetualExchange() {
             <StatsBar />
 
             {/* Intro */}
-            <section style={{ padding: '80px 0', background: 'var(--bg-card)' }}>
+            <section style={{ padding: 'clamp(50px, 6vw, 80px) 0', background: 'var(--bg-card)' }}>
                 <div className="container">
                     <div className="reveal-up" style={{ maxWidth: '1000px', margin: '0 auto', textAlign: 'center' }}>
                         <span className="section-tag">The Dominant Instrument</span>
@@ -117,7 +117,7 @@ export default function PerpetualExchange() {
             </section>
 
             {/* Features */}
-            <section style={{ padding: '100px 0' }}>
+            <section style={{ padding: 'clamp(60px, 8vw, 100px) 0' }}>
                 <div className="container">
                     <div className="section-header reveal-up" style={{ textAlign: 'center' }}>
                         <span className="section-tag">Core Technology</span>
@@ -138,7 +138,7 @@ export default function PerpetualExchange() {
             </section>
 
             {/* Highlights */}
-            <section style={{ padding: '100px 0', background: 'var(--bg-card)' }}>
+            <section style={{ padding: 'clamp(60px, 8vw, 100px) 0', background: 'var(--bg-card)' }}>
                 <div className="container">
                     <div className="section-header reveal-up" style={{ textAlign: 'center' }}>
                         <span className="section-tag">Why Perpetuals?</span>
@@ -156,9 +156,9 @@ export default function PerpetualExchange() {
             </section>
 
             {/* CTA */}
-            <section style={{ padding: '80px 0' }}>
+            <section style={{ padding: 'clamp(50px, 6vw, 80px) 0' }}>
                 <div className="container">
-                    <div className="reveal-up" style={{ background: 'linear-gradient(135deg, var(--bg-surface) 0%, #0c1a2e 100%)', padding: '60px', borderRadius: '32px', textAlign: 'center', border: '1px solid var(--glass-border)', boxShadow: '0 20px 40px rgba(0,0,0,0.3)' }}>
+                    <div className="reveal-up" style={{ background: 'linear-gradient(135deg, var(--bg-surface) 0%, #0c1a2e 100%)', padding: 'clamp(32px, 5vw, 60px) clamp(24px, 4vw, 60px)', borderRadius: '32px', textAlign: 'center', border: '1px solid var(--glass-border)', boxShadow: '0 20px 40px rgba(0,0,0,0.3)' }}>
                         <h2 className="section-title" style={{ marginBottom: '20px' }}>Launch Your <span className="accent-text">Perpetual Exchange</span></h2>
                         <p className="hero-subtitle" style={{ margin: '0 auto 40px' }}>Get a personalised demo and see the platform in action before committing.</p>
                         <Link href="#contact-us" className="btn-primary btn-large">Schedule a Demo</Link>
@@ -167,7 +167,7 @@ export default function PerpetualExchange() {
             </section>
 
             {/* Process */}
-            <section style={{ padding: '100px 0', background: 'var(--bg-card)' }}>
+            <section style={{ padding: 'clamp(60px, 8vw, 100px) 0', background: 'var(--bg-card)' }}>
                 <div className="container">
                     <div className="section-header reveal-up" style={{ textAlign: 'center' }}>
                         <span className="section-tag">Delivery Process</span>
@@ -188,7 +188,7 @@ export default function PerpetualExchange() {
             </section>
 
             {/* Why Orcloid */}
-            <section style={{ padding: '100px 0' }}>
+            <section style={{ padding: 'clamp(60px, 8vw, 100px) 0' }}>
                 <div className="container" style={{ textAlign: 'center', maxWidth: '1000px' }}>
                     <div className="section-header reveal-up">
                         <span className="section-tag">The Orcloid Edge</span>
@@ -205,9 +205,9 @@ export default function PerpetualExchange() {
             </section>
 
             {/* Contact */}
-            <section id="contact-us" style={{ padding: '100px 0', background: 'var(--bg-card)' }}>
+            <section id="contact-us" style={{ padding: 'clamp(60px, 8vw, 100px) 0', background: 'var(--bg-card)' }}>
                 <div className="container">
-                    <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(400px, 1fr))', gap: '80px', alignItems: 'center' }}>
+                    <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(min(400px, 100%), 1fr))', gap: 'clamp(40px, 6vw, 80px)', alignItems: 'center' }}>
                         <div className="reveal-up">
                             <span className="section-tag">Contact Us</span>
                             <h2 className="section-title">Ready to <span className="accent-text">Build Your Perp Exchange?</span></h2>
