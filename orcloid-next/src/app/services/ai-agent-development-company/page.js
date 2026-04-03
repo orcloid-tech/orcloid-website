@@ -174,7 +174,7 @@ export default function AiAgentDevelopment() {
                         <p className="section-desc" style={{ maxWidth: '100%', marginBottom: '40px' }}>
                             ORCLOID stands out as a trusted AI Agent Development Company that delivers solutions tailored to specific business goals. We build AI agents that can work independently or collaborate with multiple agents to handle complex operations. Using tools like AutoGen Studio and Vertex AI Agent Builder, our team creates systems that understand context, learn from data, and adapt to changing requirements.
                         </p>
-                        
+
                         <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(200px, 1fr))', gap: '20px', marginTop: '40px' }}>
                             {['Faster automation', 'Smarter decisions', 'Lower costs', 'Better customer experience'].map((item, i) => (
                                 <div key={i} style={{ padding: '15px', background: 'var(--glass-bg)', border: '1px solid var(--glass-border)', borderRadius: '12px', display: 'flex', alignItems: 'center', gap: '10px', justifyContent: 'center' }}>
@@ -191,8 +191,8 @@ export default function AiAgentDevelopment() {
             <section id="services" style={{ padding: '100px 0' }}>
                 <div className="container">
                     <div className="section-header reveal-up" style={{ textAlign: 'center' }}>
-                        <span className="section-tag">Our Expertise</span>
-                        <h2 className="section-title">AI Agent Development <span className="accent-text">Services</span> for Modern Business</h2>
+                        <span className="section-tag">Intelligent Solutions</span>
+                        <h2 className="section-title">AI Agents for <span className="accent-text">Modern Enterprises</span></h2>
                     </div>
                     <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(320px, 1fr))', gap: '30px', marginTop: '60px' }}>
                         {services.map((svc, i) => (
@@ -232,10 +232,10 @@ export default function AiAgentDevelopment() {
             {/* CTA Banner 1 */}
             <section style={{ padding: '80px 0' }}>
                 <div className="container">
-                    <div className="reveal-up" style={{ 
-                        background: 'linear-gradient(135deg, var(--bg-surface) 0%, #0c1a2e 100%)', 
-                        padding: '60px', 
-                        borderRadius: '32px', 
+                    <div className="reveal-up" style={{
+                        background: 'linear-gradient(135deg, var(--bg-surface) 0%, #0c1a2e 100%)',
+                        padding: '60px',
+                        borderRadius: '32px',
                         textAlign: 'center',
                         border: '1px solid var(--glass-border)',
                         boxShadow: '0 20px 40px rgba(0,0,0,0.3)'
@@ -297,7 +297,7 @@ export default function AiAgentDevelopment() {
             <section style={{ padding: '100px 0', background: 'var(--bg-card)' }}>
                 <div className="container">
                     <div className="section-header reveal-up" style={{ textAlign: 'center' }}>
-                        <span className="section-tag">Partnership</span>
+                        <span className="section-tag">Business Partnership</span>
                         <h2 className="section-title">Engagement Models to <span className="accent-text">Hire AI Agent Developers</span></h2>
                     </div>
                     <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(320px, 1fr))', gap: '30px', marginTop: '60px' }}>
@@ -318,12 +318,12 @@ export default function AiAgentDevelopment() {
             <section style={{ padding: '100px 0' }}>
                 <div className="container">
                     <div className="section-header reveal-up" style={{ textAlign: 'center' }}>
-                        <span className="section-tag">Success Story</span>
-                        <h2 className="section-title">Our <span className="accent-text">AI Portfolio</span></h2>
+                        <span className="section-tag">Success Stories</span>
+                        <h2 className="section-title">Our AI <span className="accent-text">Portfolio</span></h2>
                     </div>
                     <div className="reveal-up" style={{ marginTop: '60px', background: 'var(--glass-bg)', borderRadius: '32px', border: '1px solid var(--glass-border)', overflow: 'hidden' }}>
                         <div style={{ display: 'flex', flexDirection: 'column', lg: 'row', gap: '0' }}>
-                           <div style={{ padding: '50px' }}>
+                            <div style={{ padding: '50px' }}>
                                 <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '30px' }}>
                                     <div>
                                         <h3 style={{ fontSize: '2rem', color: 'var(--white)' }}>Client: <span className="accent-text">Arrowy</span></h3>
@@ -331,7 +331,7 @@ export default function AiAgentDevelopment() {
                                     </div>
                                     <div style={{ background: 'var(--teal-dim)', padding: '10px 20px', borderRadius: '50px', color: 'var(--teal)', fontWeight: 700 }}>Finance Sector</div>
                                 </div>
-                                
+
                                 <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(300px, 1fr))', gap: '40px' }}>
                                     <div>
                                         <h4 style={{ color: 'var(--teal)', fontSize: '1.2rem', marginBottom: '15px' }}>The Problem</h4>
@@ -339,27 +339,30 @@ export default function AiAgentDevelopment() {
                                     </div>
                                     <div>
                                         <h4 style={{ color: 'var(--teal)', fontSize: '1.2rem', marginBottom: '15px' }}>The Solution</h4>
-                                        <p style={{ color: 'var(--silver)' }}>We implemented a custom AI agent to automate the entire data processing workflow—collecting, cleaning, and organizing data with real-time analytics integrated into their CRM.</p>
+                                        <p style={{ color: 'var(--silver)', lineHeight: '1.7' }}>We designed and implemented a custom AI agent to automate the entire data processing workflow. The system was built to collect data from various sources, clean and organize it, and perform real-time analysis. We integrated advanced analytics capabilities to generate accurate reports and insights instantly. The AI agent was also connected to their existing systems, ensuring smooth data flow and minimal disruption to ongoing operations.</p>
                                     </div>
                                 </div>
 
                                 <div style={{ marginTop: '40px', padding: '30px', background: 'rgba(255,255,255,0.03)', borderRadius: '20px' }}>
                                     <h4 style={{ color: 'var(--white)', marginBottom: '20px', textAlign: 'center' }}>Results Delivered</h4>
-                                    <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(180px, 1fr))', gap: '20px', textAlign: 'center' }}>
+                                    <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(280px, 1fr))', gap: '20px' }}>
                                         {[
-                                            { val: '60%', label: 'Time Saved' },
-                                            { val: 'Faster', label: 'Decision Making' },
-                                            { val: '100%', label: 'Accuracy' },
-                                            { val: 'Manual', label: 'Work Reduced' }
+                                            'Reduced data processing time by 60%',
+                                            'Improved accuracy of financial insights',
+                                            'Faster reporting and decision-making',
+                                            'Decreased manual workload significantly',
+                                            'Better data consistency across systems'
                                         ].map((stat, i) => (
-                                            <div key={i}>
-                                                <div style={{ fontSize: '1.8rem', fontWeight: 800, color: 'var(--teal)' }}>{stat.val}</div>
-                                                <div style={{ fontSize: '0.85rem', color: 'var(--silver)' }}>{stat.label}</div>
+                                            <div key={i} style={{ display: 'flex', alignItems: 'center', gap: '15px', padding: '15px', background: 'rgba(255,255,255,0.02)', borderRadius: '12px', border: '1px solid rgba(255,255,255,0.05)' }}>
+                                                <div style={{ minWidth: '32px', height: '32px', background: 'var(--teal-dim)', borderRadius: '50%', display: 'flex', alignItems: 'center', justifyContent: 'center', color: 'var(--teal)' }}>
+                                                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="3" strokeLinecap="round" strokeLinejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                                                </div>
+                                                <div style={{ fontSize: '0.95rem', color: 'var(--silver)', textAlign: 'left', lineHeight: '1.4' }}>{stat}</div>
                                             </div>
                                         ))}
                                     </div>
                                 </div>
-                           </div>
+                            </div>
                         </div>
                     </div>
                 </div>

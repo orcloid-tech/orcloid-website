@@ -470,7 +470,8 @@ body:hover #mouse-glow {
 .hamburger {
   display: none;
   flex-direction: column;
-  gap: 5px;
+  align-items: flex-start; /* Align lines to the left */
+  gap: 6px;
   background: none;
   border: none;
   cursor: pointer;
@@ -480,16 +481,22 @@ body:hover #mouse-glow {
 
 .hamburger span {
   display: block;
-  width: 24px;
-  height: 2px;
+  width: 26px; /* Top and bottom lines */
+  height: 3px; /* Slightly thicker for premium feel */
   background: var(--white);
-  border-radius: 2px;
+  border-radius: 10px; /* Perfectly rounded ends (Image 2) */
   transition: all 0.3s var(--ease-out);
-  transform-origin: center;
+  transform-origin: left center;
+}
+
+/* Middle line - Shorter (Image 2) */
+.hamburger span:nth-child(2) {
+  width: 18px;
 }
 
 .hamburger.active span:nth-child(1) {
-  transform: rotate(45deg) translate(5px, 5px);
+  transform: rotate(45deg) translate(2px, -1px);
+  width: 26px;
 }
 
 .hamburger.active span:nth-child(2) {
@@ -498,7 +505,8 @@ body:hover #mouse-glow {
 }
 
 .hamburger.active span:nth-child(3) {
-  transform: rotate(-45deg) translate(5px, -5px);
+  transform: rotate(-45deg) translate(2px, 1px);
+  width: 26px;
 }
 
 @media (max-width: 1200px) {
@@ -2151,6 +2159,68 @@ body:hover #mouse-glow {
   .timeline-line {
     left: 10px;
   }
+
+  /* Specific Service Page Responsive Overrides */
+  .hero-title {
+    font-size: clamp(2rem, 8vw, 3rem) !important;
+    line-height: 1.2 !important;
+    text-align: center;
+  }
+
+  .hero-subtitle {
+    text-align: center;
+    font-size: 1rem !important;
+    margin-bottom: 30px !important;
+  }
+
+  .hero-buttons {
+    flex-direction: column !important;
+    width: 100%;
+    align-items: center;
+    gap: 12px !important;
+  }
+
+  .hero-buttons .btn-primary, 
+  .hero-buttons .btn-secondary {
+    width: 100% !important;
+    justify-content: center;
+  }
+
+  .hero-stats {
+    flex-direction: column !important;
+    gap: 30px !important;
+    align-items: center !important;
+  }
+
+  .hero-stats .stat {
+    width: 100%;
+    border-bottom: 1px solid var(--glass-border);
+    padding-bottom: 20px !important;
+  }
+
+  .hero-stats .stat:last-child {
+    border-bottom: none;
+  }
+
+  .section-header .section-title {
+    font-size: 1.8rem !important;
+  }
+
+  /* Grid adaptations for small screens */
+  div[style*="grid-template-columns"] {
+    grid-template-columns: 1fr !important;
+    gap: 20px !important;
+  }
+
+  .service-card {
+    padding: 24px !important;
+  }
+
+  /* Infrastructure and Benefit lists */
+  ul[style*="display: grid"] {
+    grid-template-columns: 1fr !important;
+    gap: 10px !important;
+  }
 }
 
 /* === ADDITIONAL AMBIENT EFFECTS === */
@@ -2195,17 +2265,6 @@ body:hover #mouse-glow {
 }
 
 /* CTA gradient blobs */
-.cta-section::before {
-  content: '';
-  position: absolute;
-  top: 20%;
-  left: 10%;
-  width: 400px;
-  height: 400px;
-  background: radial-gradient(circle, rgba(45, 212, 191, 0.04) 0%, transparent 70%);
-  pointer-events: none;
-}
-
 .cta-section::after {
   content: '';
   position: absolute;
@@ -2215,6 +2274,65 @@ body:hover #mouse-glow {
   height: 350px;
   background: radial-gradient(circle, rgba(59, 130, 246, 0.04) 0%, transparent 70%);
   pointer-events: none;
+}
+
+/* === MOBILE ONLY SPECIFIC REFINEMENTS === */
+@media (max-width: 768px) {
+  /* Image 1: Neatly align text in Trusted Section */
+  .trusted-block-content {
+    text-align: left !important;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  
+  .trusted-block-content p {
+    text-align: left !important;
+  }
+  
+  .trusted-block-content h3 {
+    text-align: left !important;
+  }
+  
+  .trusted-list.custom-checks {
+    text-align: left;
+    max-width: 100%;
+    margin: 20px 0 !important;
+  }
+
+  /* Image 2: Reduce right space (Increase card width) */
+  .services-grid.slider .service-card {
+    flex: 0 0 96% !important;
+    margin-right: 8px;
+  }
+
+  .container {
+    padding: 0 16px !important;
+  }
+
+  /* Image 3: Reduce Height and Width of CTA Section */
+  .cta-content {
+    padding: 35px 20px !important;
+    width: 95% !important;
+    margin: 0 auto;
+  }
+  
+  .cta-content h2 {
+    font-size: 1.6rem !important;
+    margin-bottom: 15px !important;
+  }
+  
+  .cta-content p {
+    text-align: left !important; /* Align to left as requested (neatly aligned) */
+    margin-bottom: 25px !important;
+    font-size: 0.95rem !important;
+  }
+
+  .cta-content h2 {
+    text-align: left !important;
+    font-size: 1.6rem !important;
+    margin-bottom: 15px !important;
+  }
 }
 
 /* ===================================================================
