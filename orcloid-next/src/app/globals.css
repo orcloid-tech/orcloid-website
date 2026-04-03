@@ -470,7 +470,8 @@ body:hover #mouse-glow {
 .hamburger {
   display: none;
   flex-direction: column;
-  gap: 5px;
+  align-items: flex-start; /* Align lines to the left */
+  gap: 6px;
   background: none;
   border: none;
   cursor: pointer;
@@ -480,16 +481,22 @@ body:hover #mouse-glow {
 
 .hamburger span {
   display: block;
-  width: 24px;
-  height: 2px;
+  width: 26px; /* Top and bottom lines */
+  height: 3px; /* Slightly thicker for premium feel */
   background: var(--white);
-  border-radius: 2px;
+  border-radius: 10px; /* Perfectly rounded ends (Image 2) */
   transition: all 0.3s var(--ease-out);
-  transform-origin: center;
+  transform-origin: left center;
+}
+
+/* Middle line - Shorter (Image 2) */
+.hamburger span:nth-child(2) {
+  width: 18px;
 }
 
 .hamburger.active span:nth-child(1) {
-  transform: rotate(45deg) translate(5px, 5px);
+  transform: rotate(45deg) translate(2px, -1px);
+  width: 26px;
 }
 
 .hamburger.active span:nth-child(2) {
@@ -498,7 +505,8 @@ body:hover #mouse-glow {
 }
 
 .hamburger.active span:nth-child(3) {
-  transform: rotate(-45deg) translate(5px, -5px);
+  transform: rotate(-45deg) translate(2px, 1px);
+  width: 26px;
 }
 
 @media (max-width: 1200px) {
