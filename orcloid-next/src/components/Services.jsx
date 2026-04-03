@@ -18,48 +18,192 @@ export default function Services() {
                 const tiltY = (x - 0.5) * 8;
                 card.style.transform = `translateY(-12px) perspective(1000px) rotateX(${tiltX}deg) rotateY(${tiltY}deg)`;
                 const glow = card.querySelector('.card-glow');
-                if (glow) { glow.style.top = `${y * 100 - 50}%`; glow.style.left = `${x * 100 - 50}%`; }
+                if (glow) {
+                    glow.style.top = `${y * 100 - 50}%`;
+                    glow.style.left = `${x * 100 - 50}%`;
+                }
             };
-            const onLeave = () => { card.style.transform = ''; };
+            const onLeave = () => {
+                card.style.transform = '';
+            };
             card.addEventListener('mousemove', onMove);
             card.addEventListener('mouseleave', onLeave);
         });
     }, []);
 
     const services = [
-        { id: 'svc-custom', title: 'Customized Blockchain Development', desc: 'Custom blockchain solutions provide stronger security, lower costs, faster transactions, and simpler data management with real-time updates and easy data migration.', icon: <><rect x="4" y="4" width="40" height="40" rx="8" /><path d="M16 16l8 8-8 8M26 32h10" /></> },
-        { id: 'svc-poc', title: 'Proof of Concept (POC)', desc: 'POC blockchain development allows businesses to test ideas before full-scale implementation, reducing risks and validating technical feasibility.', icon: <><circle cx="24" cy="24" r="18" /><path d="M24 14v10l7 7" /></> },
-        { id: 'svc-game', title: 'Blockchain Game Development', desc: 'Blockchain-based games with NFT support and smart contracts that give players full control over their in-game assets through play-to-earn ecosystems.', icon: <><rect x="4" y="12" width="40" height="24" rx="12" /><circle cx="16" cy="22" r="2" fill="currentColor" /><circle cx="16" cy="28" r="2" fill="currentColor" /><circle cx="34" cy="21" r="3" /><circle cx="38" cy="27" r="2" /></> },
-        { id: 'svc-dapp', title: 'Blockchain DApp Development', desc: 'Decentralized applications for finance, gaming, and logistics — designed to match business needs and supported by smart contracts.', icon: <><circle cx="24" cy="24" r="18" /><ellipse cx="24" cy="24" rx="8" ry="18" /><path d="M6 24h36" /></> },
-        { id: 'svc-smart', title: 'Smart Contract Development', desc: 'Secure smart contracts that automate processes across DeFi, logistics, finance, and more — removing the need for manual handling or third-party control.', icon: <><path d="M24 4L6 12v12c0 11 18 20 18 20s18-9 18-20V12L24 4z" /><path d="M16 24l5 5 11-11" /></> },
-        { id: 'svc-wallet', title: 'Crypto Wallet Development', desc: 'Secure wallets with QR code scanning and biometric login, giving users a simple and reliable way to manage their digital assets.', icon: <><rect x="4" y="10" width="40" height="28" rx="4" /><path d="M4 18h40" /><circle cx="36" cy="28" r="3" /></> },
-        { id: 'svc-layer2', title: 'Layer 2 Development', desc: 'Layer 2 solutions using Polygon, Optimism, and Arbitrum for faster performance and better scalability in Web3 projects.', icon: <><path d="M4 32l20 10 20-10" /><path d="M4 24l20 10 20-10" /><path d="M4 16l20 10 20-10L24 6 4 16z" /></> },
-        { id: 'svc-token', title: 'Asset Tokenization', desc: 'Platforms for asset tokenization that support digital marketplaces, increase liquidity, and help businesses enter new revenue channels.', icon: <><circle cx="24" cy="24" r="18" /><path d="M24 14v20M18 18h12M18 30h12" /></> },
-        { id: 'svc-ico', title: 'ICO & IEO Development', desc: 'ICO/IEO platforms that support token launches, investor dashboards, and exchange listings backed by secure development and regulatory standards.', icon: <><path d="M24 4l6 12h14l-11 8 4 14-13-10-13 10 4-14L4 16h14z" /></> },
+        {
+            id: 'svc-custom',
+            category: 'CONSULTING',
+            title: 'AI Consulting',
+            desc: 'Our AI consulting services help you identify where artificial intelligence can deliver real business value. We assess your existing systems and outline a clear action plan.',
+            imgDark: '/img/WhatsApp Image 2026-03-27 at 12.53.52 PM (1).jpeg',
+            imgLight: '/img/WhatsApp Image 2026-03-27 at 12.53.52 PM.jpeg'
+        },
+        {
+            id: 'svc-poc',
+            category: 'DEVELOPMENT',
+            title: 'Generative AI Development',
+            desc: 'We develop generative AI solutions that create written content, visuals, summaries, and structured insights based on your business data.',
+            imgDark: '/img/WhatsApp Image 2026-03-27 at 1.05.54 PM (1).jpeg',
+            imgLight: '/img/WhatsApp Image 2026-03-27 at 1.07.49 PM (1).jpeg'
+        },
+        {
+            id: 'svc-game',
+            category: 'AGENTS / AUTOMATION',
+            title: 'AI Agent Development',
+            desc: 'We build autonomous AI agents that can analyze inputs, make logical decisions, and complete assigned tasks effectively.',
+            imgDark: '/img/WhatsApp Image 2026-03-27 at 1.19.08 PM (1).jpeg',
+            imgLight: '/img/WhatsApp Image 2026-03-27 at 1.19.08 PM.jpeg'
+        },
+        {
+            id: 'svc-dapp',
+            category: 'INTEGRATION',
+            title: 'AI Integration',
+            desc: 'Our team connects AI capabilities with your current software, platforms, and internal tools to improve coordination between systems.',
+            imgDark: '/img/WhatsApp Image 2026-03-27 at 2.19.02 PM.jpeg',
+            imgLight: '/img/WhatsApp Image 2026-03-27 at 2.19.01 PM.jpeg'
+        },
+        {
+            id: 'svc-smart',
+            category: 'ENTERPRISE',
+            title: 'Enterprise AI Development',
+            desc: 'We design enterprise-level AI solutions built to manage high volumes of data and complex workflows.',
+            imgDark: '/img/WhatsApp Image 2026-03-27 at 2.31.51 PM.jpeg',
+            imgLight: '/img/WhatsApp Image 2026-03-27 at 2.31.50 PM.jpeg'
+        },
+        {
+            id: 'svc-wallet',
+            category: 'MOBILE / WEB',
+            title: 'AI App Development',
+            desc: 'We create intelligent applications for mobile, web, and enterprise use with data-backed insights.',
+            imgDark: '/img/WhatsApp Image 2026-03-27 at 2.43.04 PM (1).jpeg',
+            imgLight: '/img/WhatsApp Image 2026-03-27 at 2.43.04 PM.jpeg'
+        },
+        {
+            id: 'svc-layer2',
+            category: 'SUPPORT',
+            title: 'AI Assistants and Chatbots',
+            desc: 'Our AI-powered assistants and chatbots manage customer interactions and internal queries efficiently.',
+            imgDark: '/img/WhatsApp Image 2026-03-27 at 2.50.01 PM (1).jpeg',
+            imgLight: '/img/WhatsApp Image 2026-03-27 at 2.50.01 PM.jpeg'
+        },
+        {
+            id: 'svc-token',
+            category: 'VISION',
+            title: 'Computer Vision Development',
+            desc: 'We build computer vision systems that detect patterns, classify objects, and monitor environments in real time.',
+            imgDark: '/img/Gemini_Generated_Image_rj9cz8rj9cz8rj9c.png',
+            imgLight: '/img/Gemini_Generated_Image_t1fqh4t1fqh4t1fq (1).png'
+        },
+
+        {
+            id: 'svc-ico-strategy',
+            category: 'STRATEGY',
+            title: 'AI/ML Strategy Consulting',
+            desc: 'We guide organizations in defining structured AI and machine learning strategies, identifying priority use cases.',
+            imgDark: '/img/WhatsApp Image 2026-03-27 at 7.57.24 PM (1).jpeg',
+            imgLight: '/img/WhatsApp Image 2026-03-27 at 7.57.24 PM.jpeg'
+        },
+        {
+            id: 'svc-adaptive',
+            category: 'FLEXIBILITY',
+            title: 'Adaptive AI Development',
+            desc: 'We create AI systems that adjust based on new data and changing operational needs to maintain performance.',
+            imgDark: '/img/WhatsApp Image 2026-03-27 at 5.23.58 PM (1).jpeg',
+            imgLight: '/img/WhatsApp Image 2026-03-27 at 5.23.58 PM.jpeg'
+        },
     ];
+
+
+    const [activePage, setActivePage] = (typeof window !== 'undefined') ? require('react').useState(0) : [0, () => { }];
+
+    useEffect(() => {
+        const grid = gridRef.current;
+        if (!grid) return;
+
+        const handleScroll = () => {
+            const scrollLeft = grid.scrollLeft;
+            const cardWidth = grid.querySelector('.service-card')?.offsetWidth + 24 || 364; // card + gap
+            const newIndex = Math.round(scrollLeft / cardWidth);
+            if (activePage !== newIndex) setActivePage(newIndex);
+        };
+
+        grid.addEventListener('scroll', handleScroll);
+        return () => grid.removeEventListener('scroll', handleScroll);
+    }, [activePage]);
+
+    const scrollToPage = (index) => {
+        const grid = gridRef.current;
+        if (!grid) return;
+        const cardWidth = grid.querySelector('.service-card')?.offsetWidth + 24 || 364;
+        grid.scrollTo({ left: index * cardWidth, behavior: 'smooth' });
+    };
+
+    const scroll = (direction) => {
+        const grid = gridRef.current;
+        if (!grid) return;
+        const cardWidth = grid.querySelector('.service-card')?.offsetWidth + 24 || 364;
+        const scrollAmount = direction === 'left' ? -cardWidth : cardWidth;
+        grid.scrollBy({ left: scrollAmount, behavior: 'smooth' });
+    };
 
     return (
         <section id="pro-services" className="pro-services">
             <div className="container">
                 <div className="section-header reveal-up">
-                    <span className="section-tag">What We Do</span>
-                    <h2 className="section-title">Professional Blockchain <span className="accent-text">Development Services</span></h2>
-                    <p className="section-desc">Use blockchain technology to create secure, scalable, and future-ready solutions. Our team of experts provides effective execution, building a strong foundation for long-term success.</p>
+                    <h2 className="section-title">Professional AI Development <br /><span className="accent-text">Services Designed for <br />Modern Businesses</span></h2>
+                    <p className="section-desc">We deliver end-to-end AI development services that help businesses automate operations, improve efficiency, and explore new digital opportunities.</p>
                 </div>
-                <div className="services-grid" ref={gridRef}>
-                    {services.map((s) => (
-                        <div className="service-card reveal-up" id={s.id} key={s.id}>
-                            <div className="card-glow"></div>
-                            <div className="card-icon">
-                                <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" strokeWidth="1.5">{s.icon}</svg>
+
+                <div className="services-slider-wrapper">
+                    <div className="services-grid slider" ref={gridRef}>
+                        {services.map((s) => (
+                            <div className="service-card reveal-up" id={s.id} key={s.id}>
+                                <div className="card-visual">
+                                    <img
+                                        src={s.imgDark}
+                                        className="card-img card-img-dark"
+                                        alt={s.title}
+                                    />
+                                    <img
+                                        src={s.imgLight}
+                                        className="card-img card-img-light"
+                                        alt={s.title}
+                                    />
+                                    <div className="card-overlay"></div>
+                                </div>
+
+                                <div className="card-content">
+                                    <span className="card-category">{s.category}</span>
+                                    <h3>{s.title}</h3>
+                                    <p>{s.desc}</p>
+                                    <a href="#" className="card-link">Learn More <span>→</span></a>
+                                </div>
                             </div>
-                            <h3>{s.title}</h3>
-                            <p>{s.desc}</p>
-                            <a href="#" className="card-link">Learn More <span>→</span></a>
+                        ))}
+                    </div>
+
+                    <div className="slider-nav">
+                        <button className="slider-btn prev" onClick={() => scroll('left')}>
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5"><path d="M15 18l-6-6 6-6" /></svg>
+                        </button>
+                        <div className="slider-dots">
+                            {services.map((_, i) => (
+                                <span
+                                    key={i}
+                                    className={`dot ${activePage === i ? 'active' : ''}`}
+                                    onClick={() => scrollToPage(i)}
+                                ></span>
+                            ))}
                         </div>
-                    ))}
+                        <button className="slider-btn next" onClick={() => scroll('right')}>
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5"><path d="M9 18l6-6-6-6" /></svg>
+                        </button>
+                    </div>
                 </div>
             </div>
         </section>
     );
 }
+

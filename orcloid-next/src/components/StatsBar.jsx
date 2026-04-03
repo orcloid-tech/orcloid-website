@@ -46,9 +46,10 @@ export default function StatsBar() {
     }, []);
 
     const stats = [
-        { target: 10, percent: 100, title: 'Blockchain Experts', desc: 'Skilled professionals on our team' },
-        { target: 5, percent: 50, title: 'Projects Launched', desc: 'Successfully delivered worldwide' },
-        { target: 6, percent: 60, title: 'Years Experience', desc: 'Hands-on industry expertise' },
+        { target: 60, percent: 95, title: 'AI Specialists', desc: '' },
+        { target: 110, percent: 100, title: 'Total Projects Successfully Delivered', desc: '' },
+        { target: 10, percent: 85, title: 'Custom AI Applications', desc: '' },
+        { target: 6, percent: 90, title: 'Years of Industry Experience', desc: '' },
     ];
 
     return (
@@ -71,7 +72,7 @@ export default function StatsBar() {
                                 </div>
                                 <div className="stat-ring-info">
                                     <h4>{s.title}</h4>
-                                    <p>{s.desc}</p>
+                                    {s.desc ? <p>{s.desc}</p> : null}
                                 </div>
                             </div>
                         </div>

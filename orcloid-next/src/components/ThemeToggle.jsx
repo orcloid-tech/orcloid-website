@@ -2,10 +2,10 @@
 import { useEffect, useState, useCallback } from 'react';
 
 export default function ThemeToggle() {
-    const [theme, setTheme] = useState('dark');
+    const [theme, setTheme] = useState('light');
 
     useEffect(() => {
-        const saved = localStorage.getItem('orcloid-theme') || 'dark';
+        const saved = localStorage.getItem('orcloid-theme') || 'light';
         setTheme(saved);
         document.documentElement.setAttribute('data-theme', saved);
     }, []);
