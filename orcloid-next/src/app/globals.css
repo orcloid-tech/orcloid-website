@@ -4387,3 +4387,19 @@ body {
     color: #2DD4BF;
   }
 }
+/* --- Services index page: card hover --- */
+.services-index-card {
+  padding: 28px;
+  background: var(--bg-card);
+  border-radius: 16px;
+  border: 1px solid var(--glass-border);
+  height: 100%;
+  transition: border-color 0.2s, transform 0.2s;
+  cursor: pointer;
+  text-decoration: none;
+  display: block;
+}
+.services-index-card:hover {
+  border-color: var(--teal);
+  transform: translateY(-3px);
+}

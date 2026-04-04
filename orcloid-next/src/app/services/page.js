@@ -123,21 +123,11 @@ export default function ServicesIndex() {
                                 <Link
                                     key={svc.slug}
                                     href={`/services/${svc.slug}`}
-                                    style={{ textDecoration: 'none', display: 'block' }}
+                                    className="services-index-card"
                                 >
-                                    <div style={{
-                                        padding: '28px', background: 'var(--bg-card)', borderRadius: '16px',
-                                        border: '1px solid var(--glass-border)', height: '100%',
-                                        transition: 'border-color 0.2s, transform 0.2s',
-                                        cursor: 'pointer',
-                                    }}
-                                        onMouseEnter={(e) => { e.currentTarget.style.borderColor = 'var(--teal)'; e.currentTarget.style.transform = 'translateY(-3px)'; }}
-                                        onMouseLeave={(e) => { e.currentTarget.style.borderColor = 'var(--glass-border)'; e.currentTarget.style.transform = 'translateY(0)'; }}
-                                    >
-                                        <h3 style={{ fontSize: '1.1rem', color: 'var(--white)', marginBottom: '10px', fontWeight: '600', lineHeight: '1.4' }}>{svc.name}</h3>
-                                        <p style={{ color: 'var(--silver)', fontSize: '0.9rem', lineHeight: '1.7', margin: '0 0 16px' }}>{svc.desc}</p>
-                                        <span style={{ color: 'var(--teal)', fontSize: '0.85rem', fontWeight: '600' }}>Learn more →</span>
-                                    </div>
+                                    <h3 style={{ fontSize: '1.1rem', color: 'var(--white)', marginBottom: '10px', fontWeight: '600', lineHeight: '1.4' }}>{svc.name}</h3>
+                                    <p style={{ color: 'var(--silver)', fontSize: '0.9rem', lineHeight: '1.7', margin: '0 0 16px' }}>{svc.desc}</p>
+                                    <span style={{ color: 'var(--teal)', fontSize: '0.85rem', fontWeight: '600' }}>Learn more →</span>
                                 </Link>
                             ))}
                         </div>
