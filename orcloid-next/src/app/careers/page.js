@@ -42,15 +42,39 @@ export default function Careers() {
                     </div>
                     <div className="reveal-up" style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(min(280px, 100%), 1fr))', gap: '24px' }}>
                         {[
-                            { icon: '🚀', title: 'High-Impact Work', desc: 'Every project ships to real clients. No busy work, no unnecessary meetings — just meaningful engineering and product development.' },
-                            { icon: '🧠', title: 'Cutting-Edge Stack', desc: 'We work with the latest in AI (LLMs, RAG, agents), blockchain (EVM, Solana, custom L1), and modern web infrastructure.' },
-                            { icon: '🌍', title: 'Remote-First', desc: 'Work from anywhere. We believe in async-first communication and trust our team to deliver results on their own schedule.' },
-                            { icon: '📈', title: 'Grow Fast', desc: 'Small team means large ownership. You will shape products, lead decisions, and grow your skills faster than at a large company.' },
-                            { icon: '🤝', title: 'Collaborative Culture', desc: 'We share knowledge, review each other\'s work constructively, and celebrate wins together — no silos, no politics.' },
-                            { icon: '💡', title: 'Ownership & Equity', desc: 'Long-term contributors have the opportunity to earn equity in the products they help build.' },
+                            {
+                                icon: <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>,
+                                title: 'High-Impact Work',
+                                desc: 'Every project ships to real clients. No busy work, no unnecessary meetings — just meaningful engineering and product development.',
+                            },
+                            {
+                                icon: <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>,
+                                title: 'Cutting-Edge Stack',
+                                desc: 'We work with the latest in AI (LLMs, RAG, agents), blockchain (EVM, Solana, custom L1), and modern web infrastructure.',
+                            },
+                            {
+                                icon: <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>,
+                                title: 'Remote-First',
+                                desc: 'Work from anywhere. We believe in async-first communication and trust our team to deliver results on their own schedule.',
+                            },
+                            {
+                                icon: <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg>,
+                                title: 'Grow Fast',
+                                desc: 'Small team means large ownership. You will shape products, lead decisions, and grow your skills faster than at a large company.',
+                            },
+                            {
+                                icon: <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>,
+                                title: 'Collaborative Culture',
+                                desc: "We share knowledge, review each other's work constructively, and celebrate wins together — no silos, no politics.",
+                            },
+                            {
+                                icon: <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><circle cx="12" cy="8" r="7"/><polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88"/></svg>,
+                                title: 'Ownership & Equity',
+                                desc: 'Long-term contributors have the opportunity to earn equity in the products they help build.',
+                            },
                         ].map((v) => (
                             <div key={v.title} className="glass-card" style={{ padding: '32px', borderRadius: '16px', border: '1px solid var(--glass-border)', background: 'var(--bg-card)' }}>
-                                <div style={{ fontSize: '2rem', marginBottom: '16px' }}>{v.icon}</div>
+                                <div style={{ color: 'var(--teal)', marginBottom: '20px', display: 'flex' }}>{v.icon}</div>
                                 <h3 style={{ fontSize: '1.1rem', color: 'var(--white)', marginBottom: '10px', fontWeight: '600' }}>{v.title}</h3>
                                 <p style={{ color: 'var(--silver)', lineHeight: '1.7', fontSize: '0.95rem' }}>{v.desc}</p>
                             </div>
@@ -66,7 +90,9 @@ export default function Careers() {
                         <h2 className="section-title">Open <span className="accent-text">Positions</span></h2>
                     </div>
                     <div className="reveal-up" style={{ maxWidth: '700px', margin: '0 auto', padding: '40px', background: 'var(--bg-card)', borderRadius: '16px', border: '1px solid var(--glass-border)', textAlign: 'center' }}>
-                        <div style={{ fontSize: '2.5rem', marginBottom: '20px' }}>📋</div>
+                        <div style={{ color: 'var(--teal)', marginBottom: '20px', display: 'flex', justifyContent: 'center' }}>
+                            <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round"><rect x="8" y="2" width="8" height="4" rx="1" ry="1"/><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/><line x1="12" y1="11" x2="12" y2="17"/><line x1="9" y1="14" x2="15" y2="14"/></svg>
+                        </div>
                         <h3 style={{ fontSize: '1.4rem', marginBottom: '12px', color: 'var(--white)' }}>No Actively Listed Roles</h3>
                         <p style={{ color: 'var(--silver)', lineHeight: '1.7', maxWidth: '500px', margin: '0 auto' }}>
                             We are not actively advertising specific roles right now, but we are always looking for exceptional talent. If you are skilled in AI, blockchain, or full-stack development, send us your CV — the right fit will always find a home.
