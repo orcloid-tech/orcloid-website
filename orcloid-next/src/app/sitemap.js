@@ -32,6 +32,14 @@ export default function sitemap() {
         'defi-lending-platform-development',
         'defi-staking-development',
         'defi-yield-farming-development',
+        'computer-vision-development',
+        'ai-assistants-chatbot-development',
+        'enterprise-ai-development',
+        'ai-integration',
+        'adaptive-ai-development',
+        'ai-consulting',
+        'ai-app-development',
+        'ai-ml-strategy-consulting',
     ];
 
     const solutions = [

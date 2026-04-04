@@ -18,6 +18,14 @@ const navData = [
                     { label: 'Generative AI Development', href: '/services/generative-ai-development' },
                     { label: 'LLM Development', href: '/services/llm-development' },
                     { label: 'RAG Development', href: '/services/rag-development' },
+                    { label: 'Computer Vision Development', href: '/services/computer-vision-development' },
+                    { label: 'AI Chatbot & Assistants', href: '/services/ai-assistants-chatbot-development' },
+                    { label: 'Enterprise AI Development', href: '/services/enterprise-ai-development' },
+                    { label: 'AI Integration Services', href: '/services/ai-integration' },
+                    { label: 'Adaptive AI Development', href: '/services/adaptive-ai-development' },
+                    { label: 'AI Consulting', href: '/services/ai-consulting' },
+                    { label: 'AI App Development', href: '/services/ai-app-development' },
+                    { label: 'AI/ML Strategy Consulting', href: '/services/ai-ml-strategy-consulting' },
                 ]
             },
             {
