@@ -9,6 +9,9 @@ export const metadata = {
     title: 'OTC Exchange Development Company | Custom OTC Desk Solutions | ORCLOID',
     description: 'ORCLOID specializes in OTC exchange development, building secure, private trading desks for high-volume transactions with zero slippage, instant settlement, and institutional-grade security.',
     keywords: 'otc exchange development, over the counter exchange services, custom otc desk software, white-label otc exchange',
+    alternates: {
+        canonical: '/services/otc-exchange-development',
+    },
 };
 
 export default function OTCExchangeDevelopment() {

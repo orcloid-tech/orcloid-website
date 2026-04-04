@@ -9,6 +9,9 @@ export const metadata = {
     title: 'Centralized Wallet Development Company | ORCLOID',
     description: 'ORCLOID specializes in centralized wallet development, providing secure custodial solutions, industrial-grade security, and robust management dashboards for financial institutions and exchanges.',
     keywords: 'centralized wallet development, custodial wallet services, exchange wallet development, enterprise crypto wallet',
+    alternates: {
+        canonical: '/services/centralized-wallet-development',
+    },
 };
 
 export default function CentralizedWalletDevelopment() {

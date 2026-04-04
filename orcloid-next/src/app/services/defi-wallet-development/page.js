@@ -9,6 +9,9 @@ export const metadata = {
     title: 'DeFi Wallet Development Company | ORCLOID',
     description: 'ORCLOID specializes in non-custodial DeFi wallet development, building secure gateways for decentralized finance with features like dApp browsing, multi-asset staking, and trustless token swapping.',
     keywords: 'defi wallet development, non-custodial wallet, web3 wallet development, decentralized finance wallet',
+    alternates: {
+        canonical: '/services/defi-wallet-development',
+    },
 };
 
 export default function DeFiWalletDevelopment() {

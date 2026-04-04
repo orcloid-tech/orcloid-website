@@ -10,6 +10,9 @@ export const metadata = {
     title: 'Margin Exchange Solution | Crypto Margin Trading Platform',
     description: 'ORCLOID develops margin exchange solutions that enable leveraged cryptocurrency spot trading. Build a secure, high-performance crypto margin trading platform with advanced risk controls.',
     keywords: 'margin exchange solution, crypto margin trading platform, leveraged crypto trading, margin trading software, cryptocurrency margin exchange',
+    alternates: {
+        canonical: '/solutions/margin-exchange',
+    },
 };
 
 export default function MarginExchange() {

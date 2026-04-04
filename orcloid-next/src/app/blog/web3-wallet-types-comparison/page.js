@@ -2,12 +2,16 @@ import Navbar from '@/components/Navbar';
 import Footer from '@/components/Footer';
 import MouseGlow from '@/components/MouseGlow';
 import ScrollReveal from '@/components/ScrollReveal';
+import Script from 'next/script';
 import Link from 'next/link';
 
 export const metadata = {
     title: 'Custodial vs Non-Custodial Wallets: What Businesses Need to Know | ORCLOID',
     description: 'A guide to crypto wallet architectures for businesses. Compare custodial, non-custodial, MPC, and multi-sig wallets and understand which is right for your product.',
     keywords: 'custodial vs non-custodial wallet, MPC wallet, multi-sig wallet, crypto wallet types, web3 wallet comparison, wallet architecture crypto',
+    alternates: {
+        canonical: '/blog/web3-wallet-types-comparison',
+    },
 };
 
 export default function BlogPost() {
@@ -26,7 +30,7 @@ export default function BlogPost() {
                         </div>
                     </header>
                     <div className="reveal-up" style={{ fontSize: '1.1rem', lineHeight: '1.8', color: 'var(--white)' }}>
-                        <p style={{ marginBottom: '24px' }}>The wallet architecture you choose for your crypto product is one of the most consequential technical decisions you will make. It determines your security model, your regulatory obligations, your user experience, and your operational complexity. Getting it wrong is expensive — both in terms of security risk and in the cost of migration later.</p>
+                        <p style={{ marginBottom: '24px' }}>The wallet architecture you choose for your crypto product is one of the most consequential technical decisions you will make. It determines your security model, your regulatory obligations, your user experience, and your operational complexity. Getting it wrong is expensive — both in terms of security risk and in the cost of migration later. Understanding the landscape of <Link href="/services/crypto-wallet-development" style={{ color: 'var(--teal)', textDecoration: 'underline' }}>crypto wallet development</Link> options is therefore essential before you commit to a direction.</p>
 
                         <h2 style={{ fontSize: '1.8rem', color: 'var(--teal)', marginTop: '40px', marginBottom: '16px' }}>Custodial Wallets</h2>
                         <p style={{ marginBottom: '24px' }}>In a custodial model, your platform holds the private keys on behalf of users. Users have an account balance, but they do not directly control the underlying assets — you do. This is how centralised exchanges like Binance and Coinbase work.</p>
@@ -40,7 +44,7 @@ export default function BlogPost() {
 
                         <h2 style={{ fontSize: '1.8rem', color: 'var(--teal)', marginTop: '40px', marginBottom: '16px' }}>MPC Wallets: The Middle Ground</h2>
                         <p style={{ marginBottom: '24px' }}>Multi-Party Computation (MPC) wallets split the private key into shares distributed across multiple parties — typically the user's device, the platform, and sometimes a third-party key holder. No single party ever holds the complete key. Transactions require a threshold of parties to sign.</p>
-                        <p style={{ marginBottom: '24px' }}>This approach combines the UX benefits of custodial wallets (account recovery is possible) with improved security over pure custodial models (no single key to steal). MPC wallets are increasingly the architecture of choice for institutional crypto products and consumer wallets that need both security and usability.</p>
+                        <p style={{ marginBottom: '24px' }}>This approach combines the UX benefits of custodial wallets (account recovery is possible) with improved security over pure custodial models (no single key to steal). <Link href="/services/mpc-wallet-development" style={{ color: 'var(--teal)', textDecoration: 'underline' }}>MPC wallets</Link> are increasingly the architecture of choice for institutional crypto products and consumer wallets that need both security and usability.</p>
 
                         <h2 style={{ fontSize: '1.8rem', color: 'var(--teal)', marginTop: '40px', marginBottom: '16px' }}>Multi-Signature Wallets</h2>
                         <p style={{ marginBottom: '24px' }}>Multi-sig wallets require multiple independent signatures to authorise a transaction — for example, 2 of 3 designated signers must approve. This is the standard for treasury management in DAOs and DeFi protocols, and for operational cold storage at exchanges. Multi-sig provides strong protection against single-key compromise but has higher operational overhead than single-key alternatives.</p>
@@ -49,7 +53,7 @@ export default function BlogPost() {
                         <ul style={{ marginBottom: '32px', paddingLeft: '20px', listStyleType: 'disc' }}>
                             <li style={{ marginBottom: '12px' }}><strong>Building a CEX or neo bank:</strong> Custodial, with significant investment in cold storage security and regulatory compliance.</li>
                             <li style={{ marginBottom: '12px' }}><strong>Building a consumer wallet app:</strong> MPC for the best balance of UX and security.</li>
-                            <li style={{ marginBottom: '12px' }}><strong>Building a DeFi protocol or DEX:</strong> Non-custodial — users connect their own wallets and sign transactions directly.</li>
+                            <li style={{ marginBottom: '12px' }}><strong>Building a DeFi protocol or DEX:</strong> Non-custodial — users connect their own wallets and sign transactions directly. Purpose-built <Link href="/services/defi-wallet-development" style={{ color: 'var(--teal)', textDecoration: 'underline' }}>DeFi wallets</Link> can streamline this integration considerably.</li>
                             <li style={{ marginBottom: '12px' }}><strong>Managing protocol or DAO treasury:</strong> Multi-sig (Gnosis Safe is the standard).</li>
                         </ul>
 
@@ -64,6 +68,40 @@ export default function BlogPost() {
                     </div>
                 </article>
             </div>
+            
+        <Script
+          id="blogposting-schema"
+          type="application/ld+json"
+          strategy="afterInteractive"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify({
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "Web3 Wallet Types Explained: Custodial vs Non-Custodial vs MPC",
+  "description": "A comprehensive comparison of Web3 wallet architectures — custodial, non-custodial, MPC, and smart contract wallets — to help teams choose the right approach for their product.",
+  "datePublished": "2026-03-18",
+  "dateModified": "2026-03-18",
+  "author": {
+    "@type": "Organization",
+    "name": "Orcloid Technologies",
+    "url": "https://orcloid.com"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Orcloid Technologies",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://orcloid.com/orcloid-logo.png"
+    }
+  },
+  "url": "https://orcloid.com/blog/web3-wallet-types-comparison",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://orcloid.com/blog/web3-wallet-types-comparison"
+  },
+  "articleSection": "Web3",
+  "image": "https://orcloid.com/og-image.png"
+}) }}
+        />
             <Footer />
         </>
     );

@@ -10,6 +10,9 @@ export const metadata = {
     title: 'Algo Trading Software | Algorithmic Cryptocurrency Trading Platform',
     description: 'ORCLOID develops professional algo trading software for cryptocurrency markets. Build automated trading bots, strategy backtesting tools, and high-frequency trading systems with our advanced algorithmic trading platform.',
     keywords: 'algo trading software, algorithmic trading platform, crypto trading bot development, automated trading software, HFT crypto platform, backtesting software',
+    alternates: {
+        canonical: '/solutions/algo-trading',
+    },
 };
 
 export default function AlgoTrading() {

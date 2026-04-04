@@ -9,6 +9,9 @@ export const metadata = {
     title: 'DeFi Lending Platform Development Company | On-Chain Borrowing | ORCLOID',
     description: 'ORCLOID specializes in DeFi lending platform development, building secure, decentralized borrowing systems with automated interest rate models and robust collateral management logic.',
     keywords: 'defi lending platform development, decentralized lending services, on-chain borrowing, collateralized crypto loans',
+    alternates: {
+        canonical: '/services/defi-lending-platform-development',
+    },
 };
 
 export default function DeFiLendingPlatformDevelopment() {

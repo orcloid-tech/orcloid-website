@@ -10,6 +10,9 @@ export const metadata = {
     title: 'White Label Crypto Exchange Software | Launch Your Own Exchange',
     description: 'ORCLOID offers white label crypto exchange software that helps you launch a fully branded cryptocurrency trading platform quickly with advanced trading features, security, and liquidity.',
     keywords: 'white label crypto exchange software, white label cryptocurrency exchange, crypto exchange solution, launch crypto exchange, branded crypto exchange platform',
+    alternates: {
+        canonical: '/solutions/white-label-crypto-exchange',
+    },
 };
 
 export default function WhiteLabelCryptoExchange() {

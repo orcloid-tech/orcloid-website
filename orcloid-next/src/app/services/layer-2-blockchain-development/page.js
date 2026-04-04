@@ -9,6 +9,9 @@ export const metadata = {
     title: 'Layer 2 Blockchain Development Company | Scaling Solutions | ORCLOID',
     description: 'ORCLOID provides specialized Layer 2 blockchain development services, including ZK-rollups, optimistic rollups, and sidechains to help scale your decentralized ecosystem with low fees.',
     keywords: 'layer 2 blockchain development, layer 2 blockchain development company, scaling solutions, zk-rollups, optimistic rollups',
+    alternates: {
+        canonical: '/services/layer-2-blockchain-development',
+    },
 };
 
 export default function Layer2BlockchainDevelopment() {

@@ -9,6 +9,9 @@ export const metadata = {
     title: 'Crypto Payment Gateway Development Company | Secure Crypto Payments | ORCLOID',
     description: 'ORCLOID specializes in crypto payment gateway development, providing secure, merchant-ready solutions for global businesses to accept digital assets with instant conversion and robust APIs.',
     keywords: 'crypto payment gateway development, crypto payment gateway development company, bitcoin payment gateway, merchant crypto solutions',
+    alternates: {
+        canonical: '/services/crypto-payment-gateway-development',
+    },
 };
 
 export default function CryptoPaymentGatewayDevelopment() {

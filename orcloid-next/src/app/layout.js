@@ -49,6 +49,21 @@ export const metadata = {
     siteName: "Orcloid Technologies",
     locale: "en_IN",
     type: "website",
+    images: [
+      {
+        url: "/og-image.png",
+        width: 1200,
+        height: 630,
+        alt: "Orcloid Technologies – AI Development Company",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "AI Development Company Delivering Intelligent Business Solutions",
+    description:
+      "ORCLOID is a trusted AI development company delivering AI solutions for fintech and enterprises to streamline workflows and boost efficiency.",
+    images: ["/og-image.png"],
   },
   alternates: {
     canonical: "/",
@@ -93,7 +108,7 @@ export default function RootLayout({ children }) {
               "@type": "Organization",
               name: "Orcloid Technologies",
               url: "https://orcloid.com",
-              logo: "https://orcloid.com/logo.png",
+              logo: "https://orcloid.com/orcloid-logo.png",
               description: "ORCLOID is a technology company specialising in AI development, blockchain development, crypto exchange solutions, DeFi protocols, and fintech products.",
               contactPoint: {
                 "@type": "ContactPoint",

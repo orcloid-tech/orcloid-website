@@ -10,6 +10,9 @@ export const metadata = {
     title: 'Perpetual Exchange Solution | Perpetual Futures Trading Platform',
     description: 'ORCLOID builds perpetual exchange solutions with high-performance matching engines, funding rate mechanisms, and advanced risk management. Launch your perpetual futures trading platform today.',
     keywords: 'perpetual exchange solution, perpetual futures platform, perpetual swap exchange, crypto perpetual trading software, perp exchange development',
+    alternates: {
+        canonical: '/solutions/perpetual-exchange',
+    },
 };
 
 export default function PerpetualExchange() {

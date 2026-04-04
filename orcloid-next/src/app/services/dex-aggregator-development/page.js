@@ -9,6 +9,9 @@ export const metadata = {
     title: 'DEX Aggregator Development Company | Best Price Swap Solutions | ORCLOID',
     description: 'ORCLOID specializes in DEX aggregator development, building high-performance swap platforms that discover the best prices across multiple liquidity pools with minimal slippage and gas optimization.',
     keywords: 'dex aggregator development, decentralized exchange aggregator, best price swap, liquidity aggregator development',
+    alternates: {
+        canonical: '/services/dex-aggregator-development',
+    },
 };
 
 export default function DEXAggregatorDevelopment() {

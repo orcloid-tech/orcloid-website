@@ -9,6 +9,9 @@ export const metadata = {
     title: 'Private Blockchain Development Company | Enterprise Solutions | ORCLOID',
     description: 'ORCLOID provides specialized private blockchain development services to help enterprises build secure, permissioned networks for controlled data sharing and optimized internal operations.',
     keywords: 'private blockchain development, private blockchain development company, enterprise blockchain solutions, permissioned blockchain',
+    alternates: {
+        canonical: '/services/private-blockchain-development',
+    },
 };
 
 export default function PrivateBlockchainDevelopment() {

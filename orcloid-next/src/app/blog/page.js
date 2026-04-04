@@ -8,6 +8,9 @@ export const metadata = {
     title: 'Blog | AI, Blockchain & DeFi Insights | ORCLOID',
     description: 'Read the latest insights from ORCLOID on AI development, blockchain technology, DeFi protocols, crypto exchanges, and fintech innovation.',
     keywords: 'orcloid blog, blockchain blog, AI development insights, defi articles, crypto exchange guide, web3 news, fintech articles',
+    alternates: {
+        canonical: '/blog',
+    },
 };
 
 export default function Blog() {

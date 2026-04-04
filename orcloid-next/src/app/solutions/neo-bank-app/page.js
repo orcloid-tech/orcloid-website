@@ -10,6 +10,9 @@ export const metadata = {
     title: 'Neo Bank App Development | Digital Banking Platform Solution',
     description: 'ORCLOID builds custom neo bank apps and digital banking platforms with crypto integration, multi-currency wallets, payment rails, and regulatory compliance. Launch your fintech banking product today.',
     keywords: 'neo bank app development, digital banking platform, neobank software, fintech banking app, crypto banking app, challenger bank development',
+    alternates: {
+        canonical: '/solutions/neo-bank-app',
+    },
 };
 
 export default function NeoBankApp() {

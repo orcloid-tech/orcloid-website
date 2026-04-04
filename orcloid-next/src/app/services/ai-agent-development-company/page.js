@@ -5,12 +5,15 @@ import ScrollReveal from '@/components/ScrollReveal';
 import ContactForm from '@/components/ContactForm';
 import StatsBar from '@/components/StatsBar';
 import Link from 'next/link';
-import Image from 'next/image';
+import Script from 'next/script';
 
 export const metadata = {
     title: 'AI Agent Development Company | AI Agent Solutions',
     description: 'ORCLOID is a leading AI agent development company delivering smart, custom AI solutions with skilled developers to automate processes and support business growth.',
     keywords: 'ai agent development, ai agent development company, ai agent development solutions',
+    alternates: {
+        canonical: '/services/ai-agent-development-company',
+    },
 };
 
 export default function AiAgentDevelopment() {
@@ -419,6 +422,51 @@ export default function AiAgentDevelopment() {
                 </div>
             </section>
 
+            <Script
+                id="faq-schema"
+                type="application/ld+json"
+                strategy="afterInteractive"
+                dangerouslySetInnerHTML={{
+                    __html: JSON.stringify({
+                        "@context": "https://schema.org",
+                        "@type": "FAQPage",
+                        "mainEntity": [
+                            {
+                                "@type": "Question",
+                                "name": "What is AI agent development?",
+                                "acceptedAnswer": {
+                                    "@type": "Answer",
+                                    "text": "AI agent development involves building autonomous software agents that can perceive their environment, make decisions, and take actions to achieve specific goals — often powered by large language models (LLMs) and integrated into business workflows."
+                                }
+                            },
+                            {
+                                "@type": "Question",
+                                "name": "How long does it take to build a custom AI agent?",
+                                "acceptedAnswer": {
+                                    "@type": "Answer",
+                                    "text": "A basic AI agent can be prototyped in 4–6 weeks. Production-ready agents with integrations, testing, and deployment typically take 2–4 months depending on complexity and data availability."
+                                }
+                            },
+                            {
+                                "@type": "Question",
+                                "name": "What industries can benefit from AI agents?",
+                                "acceptedAnswer": {
+                                    "@type": "Answer",
+                                    "text": "AI agents are applicable across virtually every industry — fintech for automated trading and compliance checks, healthcare for patient triage, e-commerce for personalised recommendations, logistics for route optimisation, and customer service for intelligent support automation."
+                                }
+                            },
+                            {
+                                "@type": "Question",
+                                "name": "Do you offer AI agent development for startups?",
+                                "acceptedAnswer": {
+                                    "@type": "Answer",
+                                    "text": "Yes, ORCLOID works with startups, scale-ups, and enterprises. We tailor the scope and budget to suit early-stage teams as well as large organisations with complex requirements."
+                                }
+                            }
+                        ]
+                    })
+                }}
+            />
             <Footer />
         </>
     );

@@ -10,6 +10,9 @@ export const metadata = {
     title: 'Arbitrage Bot Development | Crypto Arbitrage Trading Bot',
     description: 'ORCLOID builds high-performance crypto arbitrage bots for CEX, DEX, and cross-chain markets. Our arbitrage trading software captures price inefficiencies automatically with low-latency execution.',
     keywords: 'arbitrage bot development, crypto arbitrage bot, trading arbitrage software, defi arbitrage bot, cross-exchange arbitrage, flash loan arbitrage bot',
+    alternates: {
+        canonical: '/services/arbitrage-bot-development',
+    },
 };
 
 export default function ArbitrageBotDevelopment() {

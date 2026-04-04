@@ -10,6 +10,9 @@ export const metadata = {
     title: 'Derivative Exchange Solution | Crypto Derivatives Trading Platform',
     description: 'ORCLOID builds powerful derivative exchange solutions for futures, options, and swaps trading. Launch a professional crypto derivatives platform with advanced risk management and deep liquidity.',
     keywords: 'derivative exchange solution, crypto derivatives platform, futures trading exchange, options trading platform, crypto derivatives software',
+    alternates: {
+        canonical: '/solutions/derivative-exchange',
+    },
 };
 
 export default function DerivativeExchange() {
