@@ -37,6 +37,7 @@ export default function Services() {
             id: 'svc-custom',
             category: 'CONSULTING',
             title: 'AI Consulting',
+            href: '/services/ai-agent-development-company',
             desc: 'Our AI consulting services help you identify where artificial intelligence can deliver real business value. We assess your existing systems and outline a clear action plan.',
             imgDark: '/img/WhatsApp Image 2026-03-27 at 12.53.52 PM (1).jpeg',
             imgLight: '/img/WhatsApp Image 2026-03-27 at 12.53.52 PM.jpeg'
@@ -45,6 +46,7 @@ export default function Services() {
             id: 'svc-poc',
             category: 'DEVELOPMENT',
             title: 'Generative AI Development',
+            href: '/services/generative-ai-development',
             desc: 'We develop generative AI solutions that create written content, visuals, summaries, and structured insights based on your business data.',
             imgDark: '/img/WhatsApp Image 2026-03-27 at 1.05.54 PM (1).jpeg',
             imgLight: '/img/WhatsApp Image 2026-03-27 at 1.07.49 PM (1).jpeg'
@@ -53,6 +55,7 @@ export default function Services() {
             id: 'svc-game',
             category: 'AGENTS / AUTOMATION',
             title: 'AI Agent Development',
+            href: '/services/ai-agent-development-company',
             desc: 'We build autonomous AI agents that can analyze inputs, make logical decisions, and complete assigned tasks effectively.',
             imgDark: '/img/WhatsApp Image 2026-03-27 at 1.19.08 PM (1).jpeg',
             imgLight: '/img/WhatsApp Image 2026-03-27 at 1.19.08 PM.jpeg'
@@ -61,6 +64,7 @@ export default function Services() {
             id: 'svc-dapp',
             category: 'INTEGRATION',
             title: 'AI Integration',
+            href: '/services/ai-agent-development-company',
             desc: 'Our team connects AI capabilities with your current software, platforms, and internal tools to improve coordination between systems.',
             imgDark: '/img/WhatsApp Image 2026-03-27 at 2.19.02 PM.jpeg',
             imgLight: '/img/WhatsApp Image 2026-03-27 at 2.19.01 PM.jpeg'
@@ -69,6 +73,7 @@ export default function Services() {
             id: 'svc-smart',
             category: 'ENTERPRISE',
             title: 'Enterprise AI Development',
+            href: '/services/generative-ai-development',
             desc: 'We design enterprise-level AI solutions built to manage high volumes of data and complex workflows.',
             imgDark: '/img/WhatsApp Image 2026-03-27 at 2.31.51 PM.jpeg',
             imgLight: '/img/WhatsApp Image 2026-03-27 at 2.31.50 PM.jpeg'
@@ -77,6 +82,7 @@ export default function Services() {
             id: 'svc-wallet',
             category: 'MOBILE / WEB',
             title: 'AI App Development',
+            href: '/services/generative-ai-development',
             desc: 'We create intelligent applications for mobile, web, and enterprise use with data-backed insights.',
             imgDark: '/img/WhatsApp Image 2026-03-27 at 2.43.04 PM (1).jpeg',
             imgLight: '/img/WhatsApp Image 2026-03-27 at 2.43.04 PM.jpeg'
@@ -85,6 +91,7 @@ export default function Services() {
             id: 'svc-layer2',
             category: 'SUPPORT',
             title: 'AI Assistants and Chatbots',
+            href: '/services/ai-agent-development-company',
             desc: 'Our AI-powered assistants and chatbots manage customer interactions and internal queries efficiently.',
             imgDark: '/img/WhatsApp Image 2026-03-27 at 2.50.01 PM (1).jpeg',
             imgLight: '/img/WhatsApp Image 2026-03-27 at 2.50.01 PM.jpeg'
@@ -93,15 +100,16 @@ export default function Services() {
             id: 'svc-token',
             category: 'VISION',
             title: 'Computer Vision Development',
+            href: '/services/generative-ai-development',
             desc: 'We build computer vision systems that detect patterns, classify objects, and monitor environments in real time.',
             imgDark: '/img/Gemini_Generated_Image_rj9cz8rj9cz8rj9c.png',
             imgLight: '/img/Gemini_Generated_Image_t1fqh4t1fqh4t1fq (1).png'
         },
-
         {
             id: 'svc-ico-strategy',
             category: 'STRATEGY',
             title: 'AI/ML Strategy Consulting',
+            href: '/services/ai-agent-development-company',
             desc: 'We guide organizations in defining structured AI and machine learning strategies, identifying priority use cases.',
             imgDark: '/img/WhatsApp Image 2026-03-27 at 7.57.24 PM (1).jpeg',
             imgLight: '/img/WhatsApp Image 2026-03-27 at 7.57.24 PM.jpeg'
@@ -110,6 +118,7 @@ export default function Services() {
             id: 'svc-adaptive',
             category: 'FLEXIBILITY',
             title: 'Adaptive AI Development',
+            href: '/services/llm-development',
             desc: 'We create AI systems that adjust based on new data and changing operational needs to maintain performance.',
             imgDark: '/img/WhatsApp Image 2026-03-27 at 5.23.58 PM (1).jpeg',
             imgLight: '/img/WhatsApp Image 2026-03-27 at 5.23.58 PM.jpeg'
@@ -183,7 +192,7 @@ export default function Services() {
                                     <span className="card-category">{s.category}</span>
                                     <h3>{s.title}</h3>
                                     <p>{s.desc}</p>
-                                    <a href="#" className="card-link">Learn More <span>→</span></a>
+                                    <a href={s.href} className="card-link">Learn More <span>→</span></a>
                                 </div>
                             </div>
                         ))}
