@@ -8,6 +8,7 @@ export default function ContactForm() {
         lastName: '',
         email: '',
         message: '',
+        website: '', // honeypot — never shown to real users
     });
     const [status, setStatus] = useState('idle'); // idle, loading, success, error
     const [errorMessage, setErrorMessage] = useState('');
@@ -37,7 +38,7 @@ export default function ContactForm() {
 
             toast.success('Message sent successfully!');
             setStatus('success');
-            setFormData({ firstName: '', lastName: '', email: '', message: '' });
+            setFormData({ firstName: '', lastName: '', email: '', message: '', website: '' });
         } catch (err) {
             console.error('Submission error:', err);
             toast.error(err.message || 'Failed to send message');
@@ -64,6 +65,17 @@ export default function ContactForm() {
 
     return (
         <form onSubmit={handleSubmit} className="reveal-up" style={{ display: 'flex', flexDirection: 'column', gap: '20px' }}>
+            {/* Honeypot field — hidden from real users, bots will fill it */}
+            <input
+                type="text"
+                name="website"
+                value={formData.website}
+                onChange={handleChange}
+                tabIndex={-1}
+                autoComplete="off"
+                aria-hidden="true"
+                style={{ position: 'absolute', left: '-9999px', width: '1px', height: '1px', overflow: 'hidden', opacity: 0, pointerEvents: 'none' }}
+            />
             <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '20px' }}>
                 <input
                     type="text"
