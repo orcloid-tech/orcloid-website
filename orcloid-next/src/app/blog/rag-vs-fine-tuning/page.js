@@ -2,12 +2,16 @@ import Navbar from '@/components/Navbar';
 import Footer from '@/components/Footer';
 import MouseGlow from '@/components/MouseGlow';
 import ScrollReveal from '@/components/ScrollReveal';
+import Script from 'next/script';
 import Link from 'next/link';
 
 export const metadata = {
     title: 'RAG vs Fine-Tuning: Choosing the Right AI Architecture | ORCLOID',
     description: 'A practical comparison of Retrieval-Augmented Generation and fine-tuning for customising LLMs. Understand when to use each approach, cost trade-offs, and how to decide for your use case.',
     keywords: 'RAG vs fine-tuning, retrieval augmented generation, LLM fine-tuning, RAG architecture, when to use RAG, when to fine-tune LLM',
+    alternates: {
+        canonical: '/blog/rag-vs-fine-tuning',
+    },
 };
 
 export default function BlogPost() {
@@ -26,8 +30,8 @@ export default function BlogPost() {
                         </div>
                     </header>
                     <div className="reveal-up" style={{ fontSize: '1.1rem', lineHeight: '1.8', color: 'var(--white)' }}>
-                        <p style={{ marginBottom: '24px' }}>When businesses want to deploy AI that knows their specific domain — their products, their processes, their terminology — they face a choice between two primary approaches: Retrieval-Augmented Generation (RAG) and fine-tuning. Both can make an LLM more useful for a specific context, but they work differently, cost differently, and suit different use cases.</p>
-                        <p style={{ marginBottom: '24px' }}>Understanding the distinction is essential for making the right architectural decision early — a choice made incorrectly can cost significant time and money to reverse.</p>
+                        <p style={{ marginBottom: '24px' }}>When businesses want to deploy AI that knows their specific domain — their products, their processes, their terminology — they face a choice between two primary approaches: <Link href="/services/rag-development" style={{ color: 'var(--teal)', textDecoration: 'underline' }}>retrieval-augmented generation</Link> (RAG) and fine-tuning. Both can make an LLM more useful for a specific context, but they work differently, cost differently, and suit different use cases.</p>
+                        <p style={{ marginBottom: '24px' }}>Understanding the distinction is essential for making the right architectural decision early — a choice made incorrectly can cost significant time and money to reverse. For broader context on how these systems are used in production, see our overview of <Link href="/blog/llm-enterprise-applications" style={{ color: 'var(--teal)', textDecoration: 'underline' }}>enterprise LLM applications</Link>.</p>
 
                         <h2 style={{ fontSize: '1.8rem', color: 'var(--teal)', marginTop: '40px', marginBottom: '16px' }}>What is RAG?</h2>
                         <p style={{ marginBottom: '24px' }}>Retrieval-Augmented Generation works by storing your knowledge in a searchable vector database, then retrieving the most relevant chunks of that knowledge at query time and injecting them into the model's context window before it generates a response.</p>
@@ -55,7 +59,7 @@ export default function BlogPost() {
 
                         <h2 style={{ fontSize: '1.8rem', color: 'var(--teal)', marginTop: '40px', marginBottom: '16px' }}>The Practical Answer: Often Both</h2>
                         <p style={{ marginBottom: '24px' }}>Many production AI systems use both techniques together — a fine-tuned model that has internalised domain style and terminology, augmented by RAG for current, specific factual information. This combination captures the benefits of both approaches while mitigating their individual weaknesses.</p>
-                        <p style={{ marginBottom: '24px' }}>At ORCLOID, our AI development team helps businesses design the right architecture for their specific use case — whether that is a pure RAG system for an internal knowledge base, a fine-tuned model for specialised output requirements, or a combined approach for production-grade AI applications. If you are planning an LLM deployment and unsure which path to take, we can help you evaluate the options clearly.</p>
+                        <p style={{ marginBottom: '24px' }}>At ORCLOID, our AI development team helps businesses design the right architecture for their specific use case — whether that is a pure <Link href="/services/rag-development" style={{ color: 'var(--teal)', textDecoration: 'underline' }}>RAG system</Link> for an internal knowledge base, a fine-tuned model for specialised output requirements, or a combined approach for production-grade AI applications. If you are planning an <Link href="/services/llm-development" style={{ color: 'var(--teal)', textDecoration: 'underline' }}>LLM deployment</Link> and unsure which path to take, we can help you evaluate the options clearly.</p>
 
                         <div style={{ marginTop: '60px', padding: '40px', background: 'var(--bg-card)', borderRadius: '16px', border: '1px solid var(--glass-border)', textAlign: 'center' }}>
                             <h3 style={{ color: 'var(--white)', marginBottom: '16px' }}>Planning an LLM Deployment?</h3>
@@ -68,6 +72,40 @@ export default function BlogPost() {
                     </div>
                 </article>
             </div>
+            
+        <Script
+          id="blogposting-schema"
+          type="application/ld+json"
+          strategy="afterInteractive"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify({
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "RAG vs Fine-Tuning: Choosing the Right AI Architecture",
+  "description": "A practical comparison of Retrieval-Augmented Generation and fine-tuning for customising LLMs. Understand when to use each approach, cost trade-offs, and how to decide for your use case.",
+  "datePublished": "2026-04-02",
+  "dateModified": "2026-04-02",
+  "author": {
+    "@type": "Organization",
+    "name": "Orcloid Technologies",
+    "url": "https://orcloid.com"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Orcloid Technologies",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://orcloid.com/orcloid-logo.png"
+    }
+  },
+  "url": "https://orcloid.com/blog/rag-vs-fine-tuning",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://orcloid.com/blog/rag-vs-fine-tuning"
+  },
+  "articleSection": "Artificial Intelligence",
+  "image": "https://orcloid.com/og-image.png"
+}) }}
+        />
             <Footer />
         </>
     );

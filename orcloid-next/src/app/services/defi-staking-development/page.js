@@ -10,6 +10,9 @@ export const metadata = {
     title: 'DeFi Staking Development Company | Staking Platform Development',
     description: 'ORCLOID builds secure and high-yield DeFi staking platforms. From smart contract development to staking dashboards, we deliver complete staking protocol solutions for blockchain projects.',
     keywords: 'defi staking development, staking platform development, staking smart contract, proof of stake development, crypto staking platform, staking protocol development',
+    alternates: {
+        canonical: '/services/defi-staking-development',
+    },
 };
 
 export default function DeFiStakingDevelopment() {

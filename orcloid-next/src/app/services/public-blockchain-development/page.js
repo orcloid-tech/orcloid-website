@@ -9,6 +9,9 @@ export const metadata = {
     title: 'Public Blockchain Development Company | Open Protocol Solutions | ORCLOID',
     description: 'ORCLOID provides specialized public blockchain development services to help businesses launch open, decentralized networks with transparent ledgers and global accessibility.',
     keywords: 'public blockchain development, public blockchain development company, decentralized networks, permissionless blockchain',
+    alternates: {
+        canonical: '/services/public-blockchain-development',
+    },
 };
 
 export default function PublicBlockchainDevelopment() {

@@ -9,6 +9,9 @@ export const metadata = {
     title: 'DCA Bot Development Company | Automated Recurring Investing | ORCLOID',
     description: 'ORCLOID specializes in DCA bot development, building high-performance automated investing systems that help users accumulate digital wealth through scheduled and rule-based dollar-cost averaging.',
     keywords: 'dca bot development, dollar cost averaging bot, automated investing software, crypto dca platform',
+    alternates: {
+        canonical: '/services/dca-bot-development',
+    },
 };
 
 export default function DCABotDevelopment() {

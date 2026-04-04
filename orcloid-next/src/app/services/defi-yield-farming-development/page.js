@@ -10,6 +10,9 @@ export const metadata = {
     title: 'DeFi Yield Farming Development | Yield Farming Platform Development',
     description: 'ORCLOID develops custom DeFi yield farming platforms with optimised smart contracts, liquidity incentive programmes, and auto-compounding vaults. Launch your yield farming protocol today.',
     keywords: 'defi yield farming development, yield farming platform, yield farming smart contract, liquidity mining development, farming protocol development, defi farming dapp',
+    alternates: {
+        canonical: '/services/defi-yield-farming-development',
+    },
 };
 
 export default function DeFiYieldFarmingDevelopment() {

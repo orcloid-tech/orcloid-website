@@ -9,6 +9,9 @@ export const metadata = {
     title: 'Centralized Crypto Exchange Development Company | Custom CEX Software | ORCLOID',
     description: 'ORCLOID specializes in centralized exchange development, building high-performance CEX platforms with ultra-fast order matching engines, hot/cold wallet security, and deep liquidity.',
     keywords: 'centralized exchange development, cex development company, custom crypto exchange software, white-label exchange',
+    alternates: {
+        canonical: '/services/centralized-exchange-development',
+    },
 };
 
 export default function CentralizedExchangeDevelopment() {

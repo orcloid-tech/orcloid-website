@@ -10,6 +10,9 @@ export const metadata = {
     title: 'Binary Option Trading Software | Crypto Binary Options Platform',
     description: 'ORCLOID develops binary option trading software for cryptocurrency markets. Build a feature-rich binary options trading platform with real-time pricing, multiple asset classes, and robust compliance tools.',
     keywords: 'binary option trading software, crypto binary options platform, binary options exchange development, digital options trading platform, binary trading software',
+    alternates: {
+        canonical: '/solutions/binary-option-trading',
+    },
 };
 
 export default function BinaryOptionTrading() {

@@ -4,11 +4,15 @@ import MouseGlow from '@/components/MouseGlow';
 import ScrollReveal from '@/components/ScrollReveal';
 import ContactForm from '@/components/ContactForm';
 import Link from 'next/link';
+import Script from 'next/script';
 
 export const metadata = {
     title: 'Cryptocurrency Exchange Development Company | ORCLOID',
     description: 'ORCLOID provides cryptocurrency exchange development services to help businesses launch custom crypto trading platforms with advanced features and secure systems.',
     keywords: 'cryptocurrency exchange development, cryptocurrency exchange development company',
+    alternates: {
+        canonical: '/services/cryptocurrency-exchange-development-company',
+    },
 };
 
 export default function CryptoExchangeDevelopment() {
@@ -559,6 +563,51 @@ export default function CryptoExchangeDevelopment() {
                 </div>
             </section>
 
+            <Script
+                id="faq-schema"
+                type="application/ld+json"
+                strategy="afterInteractive"
+                dangerouslySetInnerHTML={{
+                    __html: JSON.stringify({
+                        "@context": "https://schema.org",
+                        "@type": "FAQPage",
+                        "mainEntity": [
+                            {
+                                "@type": "Question",
+                                "name": "How long does it take to develop a cryptocurrency exchange?",
+                                "acceptedAnswer": {
+                                    "@type": "Answer",
+                                    "text": "A white-label crypto exchange can be launched in 4–8 weeks. A fully custom-built exchange with proprietary matching engine, liquidity management, and compliance modules typically takes 3–6 months from requirements to production launch."
+                                }
+                            },
+                            {
+                                "@type": "Question",
+                                "name": "What types of crypto exchanges can ORCLOID build?",
+                                "acceptedAnswer": {
+                                    "@type": "Answer",
+                                    "text": "We build centralised exchanges (CEX), decentralised exchanges (DEX), P2P exchanges, OTC trading desks, derivative exchanges, perpetual swap platforms, and white-label exchange solutions."
+                                }
+                            },
+                            {
+                                "@type": "Question",
+                                "name": "Does the exchange include a matching engine?",
+                                "acceptedAnswer": {
+                                    "@type": "Answer",
+                                    "text": "Yes. Our custom exchanges include a high-performance order matching engine capable of processing thousands of trades per second, along with a full order book, market depth API, and trade history."
+                                }
+                            },
+                            {
+                                "@type": "Question",
+                                "name": "What security measures are included in the exchange?",
+                                "acceptedAnswer": {
+                                    "@type": "Answer",
+                                    "text": "Our exchanges include multi-layer security: 2FA, anti-phishing measures, cold/hot wallet segregation, DDoS protection, rate limiting, IP whitelisting, and regular third-party security audits."
+                                }
+                            }
+                        ]
+                    })
+                }}
+            />
             <Footer />
         </>
     );

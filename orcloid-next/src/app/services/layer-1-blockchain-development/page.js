@@ -9,6 +9,9 @@ export const metadata = {
     title: 'Layer 1 Blockchain Development Company | Core Protocol Experts | ORCLOID',
     description: 'ORCLOID specializes in building high-performance Layer 1 blockchain protocols from scratch, including custom consensus, virtual machines, and decentralized networking layers.',
     keywords: 'layer 1 blockchain development, layer 1 blockchain development company, protocol engineering, blockchain consensus',
+    alternates: {
+        canonical: '/services/layer-1-blockchain-development',
+    },
 };
 
 export default function Layer1BlockchainDevelopment() {

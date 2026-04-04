@@ -9,6 +9,9 @@ export const metadata = {
     title: 'Crypto Wallet Development Company | ORCLOID',
     description: 'ORCLOID is a top-tier crypto wallet development company, building secure, scalable, and user-friendly digital wallets for startups and enterprises.',
     keywords: 'crypto wallet development, crypto wallet development company, secure digital wallet, blockchain wallet',
+    alternates: {
+        canonical: '/services/crypto-wallet-development',
+    },
 };
 
 export default function CryptoWalletDevelopment() {

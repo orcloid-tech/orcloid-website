@@ -2,12 +2,16 @@ import Navbar from '@/components/Navbar';
 import Footer from '@/components/Footer';
 import MouseGlow from '@/components/MouseGlow';
 import ScrollReveal from '@/components/ScrollReveal';
+import Script from 'next/script';
 import Link from 'next/link';
 
 export const metadata = {
     title: 'How Generative AI is Accelerating Product Development | ORCLOID',
     description: 'From code generation to design and documentation, generative AI is compressing product development timelines. Learn how forward-thinking teams are using it to ship faster.',
     keywords: 'generative AI product development, AI code generation, generative AI software development, AI accelerated development, generative AI tools developers',
+    alternates: {
+        canonical: '/blog/generative-ai-product-development',
+    },
 };
 
 export default function BlogPost() {
@@ -26,11 +30,11 @@ export default function BlogPost() {
                         </div>
                     </header>
                     <div className="reveal-up" style={{ fontSize: '1.1rem', lineHeight: '1.8', color: 'var(--white)' }}>
-                        <p style={{ marginBottom: '24px' }}>The most tangible impact of generative AI in 2025 and 2026 is not in consumer-facing products — it is in the development teams building those products. Teams using generative AI tools consistently ship features faster, with fewer defects, and with smaller teams than those that do not. The competitive advantage is already measurable.</p>
+                        <p style={{ marginBottom: '24px' }}>The most tangible impact of <Link href="/services/generative-ai-development" style={{ color: 'var(--teal)', textDecoration: 'underline' }}>generative AI development</Link> in 2025 and 2026 is not in consumer-facing products — it is in the development teams building those products. Teams using generative AI tools consistently ship features faster, with fewer defects, and with smaller teams than those that do not. The competitive advantage is already measurable.</p>
 
                         <h2 style={{ fontSize: '1.8rem', color: 'var(--teal)', marginTop: '40px', marginBottom: '16px' }}>Code Generation and Completion</h2>
-                        <p style={{ marginBottom: '24px' }}>AI-assisted coding tools do not just autocomplete lines — they generate entire functions, components, and modules from natural language descriptions. A developer who describes what a function needs to do receives a working implementation to review and refine, rather than writing it from scratch. GitHub data on Copilot usage shows 55% of code on some repositories being written by AI, with developers reporting 25-40% productivity improvements on measurable tasks.</p>
-                        <p style={{ marginBottom: '24px' }}>The productivity gain is highest on boilerplate-heavy work — data models, API routes, test cases, database migrations — where the pattern is clear but the writing is tedious. Senior developers gain the most because they can spend more time on architecture and design rather than implementation.</p>
+                        <p style={{ marginBottom: '24px' }}>AI-assisted coding tools do not just autocomplete lines — they generate entire functions, components, and modules from natural language descriptions. A developer who describes what a function needs to do receives a working implementation to review and refine, rather than writing it from scratch. GitHub data on Copilot usage shows 55% of code on some repositories being written by AI, with developers reporting 25-40% productivity improvements on measurable tasks. Teams building <Link href="/services/ai-agent-development-company" style={{ color: 'var(--teal)', textDecoration: 'underline' }}>AI agent</Link> pipelines are seeing similar compounding gains across automated workflows.</p>
+                        <p style={{ marginBottom: '24px' }}>The productivity gain is highest on boilerplate-heavy work — data models, API routes, test cases, database migrations — where the pattern is clear but the writing is tedious. Senior developers gain the most because they can spend more time on architecture and design rather than implementation. For teams investing in <Link href="/services/llm-development" style={{ color: 'var(--teal)', textDecoration: 'underline' }}>large language models</Link> as a core part of their product, this freed-up capacity is especially valuable.</p>
 
                         <h2 style={{ fontSize: '1.8rem', color: 'var(--teal)', marginTop: '40px', marginBottom: '16px' }}>Automated Test Generation</h2>
                         <p style={{ marginBottom: '24px' }}>Writing tests is widely acknowledged as high-value but consistently under-prioritised. Generative AI changes this economics — given a function or component, an AI can generate comprehensive unit test suites in seconds. Teams using AI-generated tests are seeing test coverage increase dramatically without a proportional increase in developer time, improving code quality and reducing regression bugs.</p>
@@ -56,6 +60,40 @@ export default function BlogPost() {
                     </div>
                 </article>
             </div>
+            
+        <Script
+          id="blogposting-schema"
+          type="application/ld+json"
+          strategy="afterInteractive"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify({
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "Building Products with Generative AI: A Developer Guide",
+  "description": "A practical guide for product teams building with generative AI — covering model selection, prompt engineering, RAG architectures, evaluation, and common pitfalls to avoid.",
+  "datePublished": "2026-03-31",
+  "dateModified": "2026-03-31",
+  "author": {
+    "@type": "Organization",
+    "name": "Orcloid Technologies",
+    "url": "https://orcloid.com"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Orcloid Technologies",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://orcloid.com/orcloid-logo.png"
+    }
+  },
+  "url": "https://orcloid.com/blog/generative-ai-product-development",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://orcloid.com/blog/generative-ai-product-development"
+  },
+  "articleSection": "Artificial Intelligence",
+  "image": "https://orcloid.com/og-image.png"
+}) }}
+        />
             <Footer />
         </>
     );

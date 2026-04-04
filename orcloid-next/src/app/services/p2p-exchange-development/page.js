@@ -9,6 +9,9 @@ export const metadata = {
     title: 'P2P Exchange Development Company | Secure Escrow Trading | ORCLOID',
     description: 'ORCLOID specializes in P2P exchange development, building secure, decentralized-style peer-to-peer trading platforms with smart escrow, dispute resolution, and multi-payment support.',
     keywords: 'p2p exchange development, p2p crypto exchange company, peer-to-peer exchange services, white-label p2p exchange',
+    alternates: {
+        canonical: '/services/p2p-exchange-development',
+    },
 };
 
 export default function P2PExchangeDevelopment() {

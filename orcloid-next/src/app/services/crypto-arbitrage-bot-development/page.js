@@ -9,6 +9,9 @@ export const metadata = {
     title: 'Crypto Arbitrage Bot Development Company | Cross-Exchange Arbitrage | ORCLOID',
     description: 'ORCLOID specializes in crypto arbitrage bot development, building ultra-fast bots for Triangular, Spatial, and Flash Loan arbitrage across global CEX and DEX platforms.',
     keywords: 'crypto arbitrage bot development, crypto arbitrage bot development company, cross-exchange arbitrage, triangular arbitrage bot',
+    alternates: {
+        canonical: '/services/crypto-arbitrage-bot-development',
+    },
 };
 
 export default function CryptoArbitrageBotDevelopment() {

@@ -1,5 +1,6 @@
 'use client';
 import { useEffect, useRef } from 'react';
+import Image from 'next/image';
 
 export default function Services() {
     const gridRef = useRef(null);
@@ -161,15 +162,19 @@ export default function Services() {
                         {services.map((s) => (
                             <div className="service-card reveal-up" id={s.id} key={s.id}>
                                 <div className="card-visual">
-                                    <img
+                                    <Image
                                         src={s.imgDark}
                                         className="card-img card-img-dark"
                                         alt={s.title}
+                                        fill
+                                        sizes="(max-width: 600px) 100vw, (max-width: 1024px) 50vw, 400px"
                                     />
-                                    <img
+                                    <Image
                                         src={s.imgLight}
                                         className="card-img card-img-light"
                                         alt={s.title}
+                                        fill
+                                        sizes="(max-width: 600px) 100vw, (max-width: 1024px) 50vw, 400px"
                                     />
                                     <div className="card-overlay"></div>
                                 </div>

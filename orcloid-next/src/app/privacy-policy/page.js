@@ -7,6 +7,9 @@ import ScrollReveal from '@/components/ScrollReveal';
 export const metadata = {
     title: 'Privacy Policy – Data Protection & Security Practices',
     description: 'Learn how ORCLOID collects, uses, and protects your personal data. Our privacy policy explains security measures, data usage, and compliance standards.',
+    alternates: {
+        canonical: '/privacy-policy',
+    },
 };
 
 export default function PrivacyPolicy() {
