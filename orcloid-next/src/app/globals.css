@@ -49,8 +49,8 @@ html {
   font-size: 16px;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
-  overflow-x: hidden;
-  /* Prevent horizontal scroll */
+  /* overflow-x: clip instead of hidden — iOS Safari bug: overflow-x:hidden on html blocks vertical scrolling */
+  overflow-x: clip;
   width: 100%;
 }
 
@@ -4268,11 +4268,11 @@ body:hover #mouse-glow {
   -webkit-backdrop-filter: blur(var(--glass-blur));
 }
 
-/* --- Prevent horizontal scroll on all pages --- */
+/* --- Prevent horizontal overflow on all pages (clip is safe on iOS, hidden on html can block vertical scroll) --- */
 .hero,
 section {
   max-width: 100%;
-  overflow-x: hidden;
+  overflow-x: clip;
 }
 
 /* --- Tablet (768px–1024px): tighten inner card padding --- */
