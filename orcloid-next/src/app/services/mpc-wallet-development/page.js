@@ -9,6 +9,9 @@ export const metadata = {
     title: 'MPC Wallet Development Company | ORCLOID',
     description: 'ORCLOID specializes in MPC wallet development, using Multi-Party Computation to eliminate single points of failure in digital asset storage, providing unmatched security and institutional-grade protection.',
     keywords: 'mpc wallet development, multi-party computation wallet, secure crypto storage, threshold signature scheme, institutional wallet',
+    alternates: {
+        canonical: '/services/mpc-wallet-development',
+    },
 };
 
 export default function MPCWalletDevelopment() {

@@ -9,6 +9,9 @@ export const metadata = {
     title: 'Multicurrency Wallet Development Company | ORCLOID',
     description: 'ORCLOID offers specialized multicurrency wallet development services, building secure, unified digital asset storage solutions that support hundreds of cryptocurrencies and tokens across multiple blockchains.',
     keywords: 'multicurrency wallet development, multi-asset wallet, cross-chain wallet, universal crypto wallet',
+    alternates: {
+        canonical: '/services/multicurrency-wallet-development',
+    },
 };
 
 export default function MulticurrencyWalletDevelopment() {

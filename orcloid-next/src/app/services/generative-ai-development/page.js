@@ -399,6 +399,51 @@ export default function GenerativeAiDevelopment() {
                 </div>
             </section>
 
+            <Script
+                id="faq-schema-generative-ai"
+                type="application/ld+json"
+                strategy="afterInteractive"
+                dangerouslySetInnerHTML={{
+                    __html: JSON.stringify({
+                        "@context": "https://schema.org",
+                        "@type": "FAQPage",
+                        "mainEntity": [
+                            {
+                                "@type": "Question",
+                                "name": "What is generative AI development?",
+                                "acceptedAnswer": {
+                                    "@type": "Answer",
+                                    "text": "Generative AI development involves building applications powered by AI models that can create text, images, code, audio, or video. This includes LLM-based chatbots, content generation tools, AI copilots, image synthesis pipelines, and multimodal AI systems."
+                                }
+                            },
+                            {
+                                "@type": "Question",
+                                "name": "Which generative AI models does ORCLOID work with?",
+                                "acceptedAnswer": {
+                                    "@type": "Answer",
+                                    "text": "We work with leading models including OpenAI GPT series, Anthropic Claude, Google Gemini, Meta LLaMA, Mistral, and open-source models. We help you select the right model for your use case based on cost, latency, capability, and data privacy requirements."
+                                }
+                            },
+                            {
+                                "@type": "Question",
+                                "name": "Can you build a custom AI chatbot for my business?",
+                                "acceptedAnswer": {
+                                    "@type": "Answer",
+                                    "text": "Yes. We build production-ready AI chatbots grounded in your business knowledge using RAG (Retrieval-Augmented Generation), fine-tuning, or a combination of both — integrated with your website, CRM, or internal tools."
+                                }
+                            },
+                            {
+                                "@type": "Question",
+                                "name": "How do you handle data privacy in generative AI projects?",
+                                "acceptedAnswer": {
+                                    "@type": "Answer",
+                                    "text": "We offer on-premise or private cloud deployment options for sensitive use cases, work with enterprise API agreements that exclude training data usage, and can implement self-hosted open-source models to keep all data within your infrastructure."
+                                }
+                            }
+                        ]
+                    })
+                }}
+            />
             <Footer />
         </>
     );

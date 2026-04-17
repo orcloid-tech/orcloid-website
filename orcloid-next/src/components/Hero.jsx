@@ -29,10 +29,10 @@ export default function Hero() {
 
     const splitWords = (text, baseDelay, extraClass = "") => {
         return text.split(' ').map((word, index) => (
-            <span 
-                key={index} 
-                className={`reveal-char ${extraClass}`} 
-                style={{ 
+            <span
+                key={index}
+                className={`reveal-char ${extraClass}`}
+                style={{
                     transitionDelay: `${baseDelay + (index * 0.15)}s`,
                     marginRight: '0.3em'
                 }}

@@ -49,8 +49,8 @@ html {
   font-size: 16px;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
-  overflow-x: hidden;
-  /* Prevent horizontal scroll */
+  /* overflow-x: clip instead of hidden — iOS Safari bug: overflow-x:hidden on html blocks vertical scrolling */
+  overflow-x: clip;
   width: 100%;
 }
 
@@ -4269,4 +4269,152 @@ body:hover #mouse-glow {
   .logo-item {
     font-size: 0.9rem;
   }
+}
+
+/* ====================================================================
+   SOLUTION PAGES — CROSS-BROWSER & MOBILE RESPONSIVE
+   ==================================================================== */
+
+/* --- iOS Safari: -webkit-backdrop-filter for glass cards --- */
+.service-card,
+.glass-card,
+[style*="var(--glass-bg)"],
+[style*="var(--bg-card)"] {
+  -webkit-backdrop-filter: blur(var(--glass-blur));
+}
+
+/* --- Prevent horizontal overflow on all pages (clip is safe on iOS, hidden on html can block vertical scroll) --- */
+.hero,
+section {
+  max-width: 100%;
+  overflow-x: clip;
+}
+
+/* --- Tablet (768px–1024px): tighten inner card padding --- */
+@media (max-width: 1024px) {
+  /* Service cards in 2-col layout */
+  .service-card[style],
+  div.service-card {
+    padding: 30px !important;
+  }
+}
+
+/* --- Mobile (max 768px): section & card improvements --- */
+@media (max-width: 768px) {
+  /* Reduce large inline card padding */
+  .service-card {
+    padding: 24px !important;
+  }
+
+  /* Tighten process step cards */
+  div[style*="borderRadius: '20px'"],
+  div[style*="border-radius: 20px"] {
+    padding: 24px !important;
+  }
+
+  /* Hero container spacing on mobile */
+  .hero .container {
+    margin-top: 60px !important;
+    padding-top: 20px;
+  }
+
+  /* Section titles in solution pages */
+  .section-title {
+    font-size: clamp(1.6rem, 5.5vw, 2.2rem) !important;
+  }
+
+  /* Reduce why-choose-us container padding */
+  .container[style*="maxWidth: '1000px'"],
+  .container[style*="max-width: 1000px"] {
+    padding: 0 20px !important;
+  }
+}
+
+/* --- Small mobile (max 480px): fine-tune typography & spacing --- */
+@media (max-width: 480px) {
+  /* Feature/benefit pill grids */
+  div[style*="minmax(200px"] {
+    grid-template-columns: 1fr 1fr !important;
+    gap: 12px !important;
+  }
+
+  /* Tighten feature card padding */
+  div[style*="padding: '40px'"] {
+    padding: 24px !important;
+  }
+
+  /* Reduce contact form wrapper padding */
+  div[style*="padding: '40px', borderRadius: '24px'"] {
+    padding: 24px !important;
+  }
+
+  /* Hero badge sizing */
+  .hero-badge {
+    font-size: 0.75rem !important;
+    padding: 6px 14px !important;
+  }
+
+  /* CTA section title */
+  .section-title[style] {
+    font-size: clamp(1.5rem, 6vw, 2rem) !important;
+  }
+}
+
+/* --- Cross-browser: touch-action for interactive elements --- */
+a,
+button,
+[role="button"],
+.btn-primary,
+.btn-secondary {
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
+}
+
+/* --- Cross-browser: smooth font rendering on all platforms --- */
+body {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+}
+
+/* --- Firefox: scrollbar styling --- */
+* {
+  scrollbar-width: thin;
+  scrollbar-color: var(--teal-dim) var(--bg-deep);
+}
+
+/* --- Safari: fix for position sticky inside overflow:hidden --- */
+.navbar {
+  -webkit-transform: translateZ(0);
+  transform: translateZ(0);
+}
+
+/* --- IE/Edge legacy: fallback for CSS variables (graceful degradation) --- */
+@supports not (--css: variables) {
+  body {
+    background: #020817;
+    color: #f1f5f9;
+  }
+  .hero-title {
+    color: #f1f5f9;
+  }
+  .accent-text {
+    color: #2DD4BF;
+  }
+}
+/* --- Services index page: card hover --- */
+.services-index-card {
+  padding: 28px;
+  background: var(--bg-card);
+  border-radius: 16px;
+  border: 1px solid var(--glass-border);
+  height: 100%;
+  transition: border-color 0.2s, transform 0.2s;
+  cursor: pointer;
+  text-decoration: none;
+  display: block;
+}
+.services-index-card:hover {
+  border-color: var(--teal);
+  transform: translateY(-3px);
 }

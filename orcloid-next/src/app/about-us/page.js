@@ -3,11 +3,15 @@ import Footer from '@/components/Footer';
 import MouseGlow from '@/components/MouseGlow';
 import ScrollReveal from '@/components/ScrollReveal';
 import ContactForm from '@/components/ContactForm';
+import Script from 'next/script';
 
 export const metadata = {
     title: 'About Us | ORCLOID',
     description: 'ORCLOID is a team of visionary experts and creators, shaping the future of fintech and digital solutions with practical and effective approaches.',
     keywords: 'about us, about ORCLOID',
+    alternates: {
+        canonical: '/about-us',
+    },
 };
 
 export default function AboutUs() {
@@ -176,6 +180,51 @@ export default function AboutUs() {
                 </div>
             </section>
 
+            <Script
+                id="about-page-schema"
+                type="application/ld+json"
+                strategy="afterInteractive"
+                dangerouslySetInnerHTML={{
+                    __html: JSON.stringify({
+                        "@context": "https://schema.org",
+                        "@type": "AboutPage",
+                        name: "About Orcloid Technologies",
+                        url: "https://orcloid.com/about-us",
+                        description: "ORCLOID is a technology company specialising in AI development, blockchain development, crypto exchange solutions, DeFi protocols, and fintech products for businesses worldwide.",
+                        mainEntity: {
+                            "@type": "Organization",
+                            name: "Orcloid Technologies",
+                            url: "https://orcloid.com",
+                            logo: "https://orcloid.com/orcloid-logo.png",
+                            foundingDate: "2024",
+                            description: "ORCLOID is a team of visionary engineers and creators building next-generation fintech, AI, and blockchain products for startups and enterprises.",
+                            contactPoint: {
+                                "@type": "ContactPoint",
+                                email: "hello@orcloid.com",
+                                contactType: "customer service",
+                                availableLanguage: "English",
+                            },
+                            sameAs: [
+                                "https://www.linkedin.com/company/orcloid",
+                                "https://x.com/orcloid",
+                                "https://www.instagram.com/orcloid",
+                            ],
+                            knowsAbout: [
+                                "AI Agent Development",
+                                "Generative AI Development",
+                                "LLM Development",
+                                "RAG Development",
+                                "Blockchain Development",
+                                "Cryptocurrency Exchange Development",
+                                "DeFi Development",
+                                "Neo Bank Development",
+                                "Crypto Wallet Development",
+                                "Algorithmic Trading Software",
+                            ],
+                        },
+                    }),
+                }}
+            />
             <Footer />
         </>
     );

@@ -9,6 +9,9 @@ export const metadata = {
     title: 'Decentralized Exchange (DEX) Development Company | AMM Protocol Solutions | ORCLOID',
     description: 'ORCLOID specializes in decentralized exchange (DEX) development, building high-performance AMM protocols with secure liquidity pools, yield farming, and non-custodial trading.',
     keywords: 'dex development, decentralized exchange development company, amm development, uniswap fork development, pancake swap clone',
+    alternates: {
+        canonical: '/services/decentralized-exchange-development',
+    },
 };
 
 export default function DecentralizedExchangeDevelopment() {

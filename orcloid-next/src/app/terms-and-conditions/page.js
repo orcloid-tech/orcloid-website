@@ -7,6 +7,9 @@ import ScrollReveal from '@/components/ScrollReveal';
 export const metadata = {
     title: 'Terms & Conditions - Service Usage Policy',
     description: 'Read ORCLOID’s terms and conditions covering software usage, licensing, refunds, liability, and user responsibilities before using our services.',
+    alternates: {
+        canonical: '/terms-and-conditions',
+    },
 };
 
 export default function TermsAndConditions() {

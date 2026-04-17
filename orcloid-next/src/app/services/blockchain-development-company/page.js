@@ -4,11 +4,15 @@ import MouseGlow from '@/components/MouseGlow';
 import ScrollReveal from '@/components/ScrollReveal';
 import ContactForm from '@/components/ContactForm';
 import Link from 'next/link';
+import Script from 'next/script';
 
 export const metadata = {
     title: 'Blockchain Development Company | ORCLOID',
     description: 'ORCLOID is a leading full stack blockchain development services including private, public, smart contracts, dApps, and token creation for startups and enterprises.',
     keywords: 'blockchain development, blockchain development company',
+    alternates: {
+        canonical: '/services/blockchain-development-company',
+    },
 };
 
 export default function BlockchainDevelopment() {
@@ -363,6 +367,51 @@ export default function BlockchainDevelopment() {
                 </div>
             </section>
 
+            <Script
+                id="faq-schema"
+                type="application/ld+json"
+                strategy="afterInteractive"
+                dangerouslySetInnerHTML={{
+                    __html: JSON.stringify({
+                        "@context": "https://schema.org",
+                        "@type": "FAQPage",
+                        "mainEntity": [
+                            {
+                                "@type": "Question",
+                                "name": "What blockchain platforms does ORCLOID develop on?",
+                                "acceptedAnswer": {
+                                    "@type": "Answer",
+                                    "text": "We develop on Ethereum, Hyperledger Fabric, Polygon, Binance Smart Chain, Solana, Avalanche, and can build custom Layer 1 or Layer 2 blockchains from scratch depending on your project requirements."
+                                }
+                            },
+                            {
+                                "@type": "Question",
+                                "name": "How much does blockchain development cost?",
+                                "acceptedAnswer": {
+                                    "@type": "Answer",
+                                    "text": "Blockchain development costs vary widely — a simple smart contract deployment may start at a few thousand dollars, while a full enterprise blockchain network with custom consensus, wallet integrations, and API layers can range from $50,000 to $500,000+. Contact us for a tailored estimate."
+                                }
+                            },
+                            {
+                                "@type": "Question",
+                                "name": "What is the difference between private and public blockchain development?",
+                                "acceptedAnswer": {
+                                    "@type": "Answer",
+                                    "text": "Public blockchains are permissionless and fully decentralised (e.g. Ethereum). Private blockchains restrict access to authorised participants, offering higher throughput, lower costs, and data privacy — making them ideal for enterprise use cases like supply chain, finance, and healthcare."
+                                }
+                            },
+                            {
+                                "@type": "Question",
+                                "name": "Can ORCLOID integrate blockchain with existing systems?",
+                                "acceptedAnswer": {
+                                    "@type": "Answer",
+                                    "text": "Yes. We specialise in blockchain integration with legacy ERP, CRM, and banking systems via REST APIs, webhooks, and custom middleware — ensuring your blockchain solution works seamlessly alongside existing infrastructure."
+                                }
+                            }
+                        ]
+                    })
+                }}
+            />
             <Footer />
         </>
     );

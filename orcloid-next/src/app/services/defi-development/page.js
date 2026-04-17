@@ -4,11 +4,15 @@ import MouseGlow from '@/components/MouseGlow';
 import ScrollReveal from '@/components/ScrollReveal';
 import ContactForm from '@/components/ContactForm';
 import Link from 'next/link';
+import Script from 'next/script';
 
 export const metadata = {
     title: 'DeFi Development Company | Decentralized Finance Solutions | ORCLOID',
     description: 'ORCLOID is a premier DeFi development company, building secure, high-performance decentralized finance protocols, including yield farming, staking, and custom smart contract ecosystems.',
     keywords: 'defi development, decentralized finance services, yield farming development, staking platform development, defi protocol development',
+    alternates: {
+        canonical: '/services/defi-development',
+    },
 };
 
 export default function DeFiDevelopment() {
@@ -311,6 +315,51 @@ export default function DeFiDevelopment() {
                 </div>
             </section>
 
+            <Script
+                id="faq-schema-defi"
+                type="application/ld+json"
+                strategy="afterInteractive"
+                dangerouslySetInnerHTML={{
+                    __html: JSON.stringify({
+                        "@context": "https://schema.org",
+                        "@type": "FAQPage",
+                        "mainEntity": [
+                            {
+                                "@type": "Question",
+                                "name": "What is DeFi development?",
+                                "acceptedAnswer": {
+                                    "@type": "Answer",
+                                    "text": "DeFi (Decentralised Finance) development involves building financial applications on blockchain networks — including DEXs, lending protocols, yield farming platforms, staking pools, and liquidity management systems — without relying on traditional banks or intermediaries."
+                                }
+                            },
+                            {
+                                "@type": "Question",
+                                "name": "What smart contract languages does ORCLOID use for DeFi?",
+                                "acceptedAnswer": {
+                                    "@type": "Answer",
+                                    "text": "We primarily use Solidity for Ethereum and EVM-compatible chains, Rust for Solana and NEAR, and Move for Aptos and Sui. We follow security best practices and conduct audits for all smart contract deployments."
+                                }
+                            },
+                            {
+                                "@type": "Question",
+                                "name": "How do you ensure DeFi smart contract security?",
+                                "acceptedAnswer": {
+                                    "@type": "Answer",
+                                    "text": "We follow a rigorous security process: static analysis with Slither and MythX, manual code review, internal audit, and recommending third-party audits from firms like CertiK or Trail of Bits before mainnet deployment."
+                                }
+                            },
+                            {
+                                "@type": "Question",
+                                "name": "Can ORCLOID build a complete DeFi protocol from scratch?",
+                                "acceptedAnswer": {
+                                    "@type": "Answer",
+                                    "text": "Yes. We offer end-to-end DeFi protocol development — from tokenomics design and smart contract architecture through to frontend integration, liquidity bootstrapping, and post-launch support."
+                                }
+                            }
+                        ]
+                    })
+                }}
+            />
             <Footer />
         </>
     );

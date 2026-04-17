@@ -5,12 +5,15 @@ import ScrollReveal from '@/components/ScrollReveal';
 import ContactForm from '@/components/ContactForm';
 import StatsBar from '@/components/StatsBar';
 import Link from 'next/link';
-import Image from 'next/image';
+import Script from 'next/script';
 
 export const metadata = {
     title: 'LLM Development Company | Large Language Model Solutions',
     description: 'ORCLOID is a leadng LLM development company specializing in custom model training, fine-tuning (Llama, Falcon, GPT), and enterprise language solutions.',
     keywords: 'llm development, llm development company, large language model solutions, fine-tuning llm, custom llm training',
+    alternates: {
+        canonical: '/services/llm-development',
+    },
 };
 
 export default function LlmDevelopment() {
@@ -323,6 +326,51 @@ export default function LlmDevelopment() {
                 </div>
             </section>
 
+            <Script
+                id="faq-schema-llm"
+                type="application/ld+json"
+                strategy="afterInteractive"
+                dangerouslySetInnerHTML={{
+                    __html: JSON.stringify({
+                        "@context": "https://schema.org",
+                        "@type": "FAQPage",
+                        "mainEntity": [
+                            {
+                                "@type": "Question",
+                                "name": "What is LLM development?",
+                                "acceptedAnswer": {
+                                    "@type": "Answer",
+                                    "text": "LLM development involves fine-tuning, deploying, and integrating large language models into business applications. This includes selecting the right base model, preparing training data, fine-tuning for domain-specific tasks, building inference pipelines, and connecting LLMs to existing systems."
+                                }
+                            },
+                            {
+                                "@type": "Question",
+                                "name": "Should I fine-tune an LLM or use RAG for my use case?",
+                                "acceptedAnswer": {
+                                    "@type": "Answer",
+                                    "text": "RAG is better for dynamic, frequently-updated knowledge bases and when source attribution matters. Fine-tuning is better for stable domain knowledge, specific output formats, or when you need a lighter, faster model. Many production systems use both together."
+                                }
+                            },
+                            {
+                                "@type": "Question",
+                                "name": "Can ORCLOID help deploy LLMs on our own infrastructure?",
+                                "acceptedAnswer": {
+                                    "@type": "Answer",
+                                    "text": "Yes. We offer self-hosted LLM deployment using open-source models (LLaMA, Mistral, Mixtral) on AWS, GCP, Azure, or on-premise GPU clusters — giving you full data ownership and no per-token API costs."
+                                }
+                            },
+                            {
+                                "@type": "Question",
+                                "name": "What is the cost of LLM development?",
+                                "acceptedAnswer": {
+                                    "@type": "Answer",
+                                    "text": "LLM development costs depend on the scope: API-based integrations start from $5,000–$15,000, RAG system builds range from $10,000–$50,000, and full fine-tuning projects with infrastructure setup can range from $30,000–$200,000+ depending on data size and model complexity."
+                                }
+                            }
+                        ]
+                    })
+                }}
+            />
             <Footer />
         </>
     );

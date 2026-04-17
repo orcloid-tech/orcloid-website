@@ -5,12 +5,14 @@ import ScrollReveal from '@/components/ScrollReveal';
 import ContactForm from '@/components/ContactForm';
 import StatsBar from '@/components/StatsBar';
 import Link from 'next/link';
-import Image from 'next/image';
 
 export const metadata = {
     title: 'RAG Development Company | Retrieval-Augmented Generation Solutions',
     description: 'ORCLOID is a leadng RAG development company specializing in connecting AI models to your business data for accurate, context-aware responses.',
     keywords: 'rag development, rag development company, retrieval augmented generation, vector database development, custom rag solutions',
+    alternates: {
+        canonical: '/services/rag-development',
+    },
 };
 
 export default function RagDevelopment() {

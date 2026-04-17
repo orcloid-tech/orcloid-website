@@ -7,6 +7,9 @@ import ContactForm from '@/components/ContactForm';
 export const metadata = {
     title: 'Contact Us | ORCLOID',
     description: 'Get in touch with ORCLOID to start discussing your project. We work closely with startups and enterprises to accelerate digital growth.',
+    alternates: {
+        canonical: '/contact-us',
+    },
 };
 
 export default function ContactUs() {

@@ -9,6 +9,9 @@ export const metadata = {
     title: 'Crypto Trading Bot Development Company | Automated Trading Solutions | ORCLOID',
     description: 'ORCLOID is a top crypto trading bot development company, building high-performance automated trading systems with strategies like Grid, DCA, and AI integration for global exchanges.',
     keywords: 'crypto trading bot development, crypto trading bot development company, automated trading solutions, AI trading bot development',
+    alternates: {
+        canonical: '/services/crypto-trading-bot-development',
+    },
 };
 
 export default function CryptoTradingBotDevelopment() {
