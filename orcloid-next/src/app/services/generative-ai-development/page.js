@@ -5,6 +5,7 @@ import ScrollReveal from '@/components/ScrollReveal';
 import ContactForm from '@/components/ContactForm';
 import StatsBar from '@/components/StatsBar';
 import Link from 'next/link';
+import Script from 'next/script';
 
 export const metadata = {
     title: 'Generative AI Development Services',
