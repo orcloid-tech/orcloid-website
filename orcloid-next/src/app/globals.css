@@ -246,6 +246,21 @@ body:hover #mouse-glow {
   transition: filter 0.3s ease;
 }
 
+/* Theme Logo Toggles */
+.light-theme-logo {
+  display: none !important;
+}
+.dark-theme-logo {
+  display: block !important;
+}
+
+[data-theme="light"] .light-theme-logo {
+  display: block !important;
+}
+[data-theme="light"] .dark-theme-logo {
+  display: none !important;
+}
+
 .nav-logo:hover .nav-logo-img {
   filter: drop-shadow(0 0 20px rgba(45, 212, 191, 0.5));
 }

@@ -81,7 +81,8 @@ export default function Hero() {
                     <div className="orb-ring orb-ring-2"></div>
                     <div className="orb-ring orb-ring-3"></div>
                     <div className="orb-core" id="orb-core" ref={orbRef}>
-                        <Image src="/orcloid-logo.png" alt="ORCLOID Logo" className="orb-logo" width={240} height={240} />
+                        <Image src="/orcloid-logo-light.jpg" alt="ORCLOID Logo" className="orb-logo light-theme-logo" width={240} height={240} />
+                        <Image src="/orcloid-logo-dark.jpg" alt="ORCLOID Logo" className="orb-logo dark-theme-logo" width={240} height={240} />
                     </div>
                     <div className="orbit-icon orbit-icon-1" title="Brainstorming & Strategy">
                         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.2">
