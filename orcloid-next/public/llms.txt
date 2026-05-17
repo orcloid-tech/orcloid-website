@@ -1,0 +1,22 @@
+# Orcloid Technologies
+
+> ORCLOID is a trusted AI development company delivering AI solutions for fintech and enterprises to streamline workflows and boost efficiency.
+
+Orcloid Technologies specialises in AI development, blockchain development, crypto exchange solutions, DeFi protocols, and fintech products. We provide comprehensive technology solutions tailored for modern business needs.
+
+## Services
+
+- [AI Agent Development](https://orcloid.com/services/ai-agent-development-company): Enterprise AI agent solutions to automate and enhance business workflows.
+- [Blockchain Development](https://orcloid.com/services/blockchain-development-company): Robust and secure Web3, smart contracts, and dApps development.
+- [Crypto Exchange Development](https://orcloid.com/services/cryptocurrency-exchange-development-company): Custom, highly secure cryptocurrency exchange platforms.
+- [DeFi Development](https://orcloid.com/services/defi-development): Innovative Decentralized Finance protocol development and integration.
+- [LLM Development](https://orcloid.com/services/llm-development): Custom Large Language Model fine-tuning and specialized AI development.
+- [Generative AI Development](https://orcloid.com/services/generative-ai-development): Next-generation generative AI models and applications for enterprise use cases.
+- [White Label Crypto Exchange](https://orcloid.com/solutions/white-label-crypto-exchange): Ready-to-deploy, scalable cryptocurrency exchange solutions.
+- [Neo Bank App Development](https://orcloid.com/solutions/neo-bank-app): Modern, secure, and user-friendly digital banking application development.
+
+## Optional
+
+- [LinkedIn](https://www.linkedin.com/company/orcloid): Professional network updates and company news.
+- [X (Twitter)](https://x.com/orcloid): Latest announcements and ecosystem updates.
+- [Instagram](https://www.instagram.com/orcloid): Company culture and visual updates.
