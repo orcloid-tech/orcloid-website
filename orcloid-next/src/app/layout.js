@@ -65,6 +65,9 @@ export const metadata = {
       "ORCLOID is a trusted AI development company delivering AI solutions for fintech and enterprises to streamline workflows and boost efficiency.",
     images: ["/og-image.png"],
   },
+  verification: {
+    google: "y0EyE9BRwwHJwujaba2LTZ1aq2Q5W72WWw0XTBNzjMQ",
+  },
   alternates: {
     canonical: "/",
   },
