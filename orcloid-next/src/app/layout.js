@@ -72,10 +72,7 @@ export const metadata = {
     canonical: "/",
   },
   icons: {
-    icon: [
-      { url: '/orcloid-logo-light.jpg', media: '(prefers-color-scheme: light)' },
-      { url: '/orcloid-logo-dark.jpg', media: '(prefers-color-scheme: dark)' },
-    ],
+    icon: '/favicon.ico',
   },
 };
 
