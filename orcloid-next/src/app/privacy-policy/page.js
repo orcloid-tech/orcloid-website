@@ -1,8 +1,8 @@
-import ParticleCanvas from '@/components/ParticleCanvas';
 import MouseGlow from '@/components/MouseGlow';
 import Navbar from '@/components/Navbar';
 import Footer from '@/components/Footer';
 import ScrollReveal from '@/components/ScrollReveal';
+import LegalLayout from '@/components/LegalLayout';
 
 export const metadata = {
     title: 'Privacy Policy – Data Protection & Security Practices',
@@ -13,15 +13,14 @@ export default function PrivacyPolicy() {
     return (
         <>
             <MouseGlow />
-            <ParticleCanvas />
             <ScrollReveal />
             <Navbar />
 
-            <main className="legal-page">
-                <div className="legal-container reveal-up">
-                    <h1 className="legal-title"><span className="accent-text">ORCLOID – Privacy Policy</span></h1>
-
-                    <div className="legal-content">
+            <LegalLayout
+                eyebrow="ORCLOID · Legal"
+                title="Privacy Policy"
+                subtitle="How we collect, use, and protect your information."
+            >
                         <p>
                             ORCLOID is committed to protecting the privacy and trust of everyone who visits or interacts with our website. This Privacy Policy explains how we collect, use, store, and safeguard information obtained through our digital platforms. We handle all data responsibly and use it only for legitimate business and operational purposes.
                         </p>
@@ -122,9 +121,7 @@ export default function PrivacyPolicy() {
                         <p>
                             ORCLOID may update this Privacy Policy periodically to reflect changes in legal requirements, technology, or business practices. Any updates will be posted on this page.
                         </p>
-                    </div>
-                </div>
-            </main>
+            </LegalLayout>
 
             <Footer />
         </>

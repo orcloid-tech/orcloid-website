@@ -149,7 +149,7 @@ export default function Layer1BlockchainDevelopment() {
                     </div>
                     <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(300px, 1fr))', gap: '30px', marginTop: '60px' }}>
                         {blockchainServices.map((svc, i) => (
-                            <div key={i} className="service-card reveal-up" style={{ padding: '30px', background: 'rgba(255,255,255,0.02)', borderRadius: '16px', border: '1px solid var(--glass-border)' }}>
+                            <div key={i} className="service-card reveal-up" style={{ padding: '30px', background: 'rgba(255, 255, 255,0.02)', borderRadius: '16px', border: '1px solid var(--glass-border)' }}>
                                 <h3 style={{ fontSize: '1.25rem', marginBottom: '15px', color: 'var(--white)' }}>{svc.title}</h3>
                                 <p style={{ color: 'var(--silver)', fontSize: '0.95rem', lineHeight: '1.6' }}>{svc.desc}</p>
                             </div>
@@ -170,7 +170,7 @@ export default function Layer1BlockchainDevelopment() {
                     </div>
 
                     <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(320px, 1fr))', gap: '40px', marginTop: '60px' }}>
-                        <div className="reveal-up" style={{ background: 'rgba(2, 8, 23, 0.5)', padding: '40px', borderRadius: '24px', border: '1px solid var(--glass-border)' }}>
+                        <div className="reveal-up" style={{ background: 'rgba(0, 0, 0, 0.5)', padding: '40px', borderRadius: '24px', border: '1px solid var(--glass-border)' }}>
                             <div style={{ width: '60px', height: '60px', borderRadius: '16px', background: 'var(--teal-dim)', display: 'flex', alignItems: 'center', justifyContent: 'center', marginBottom: '24px' }}>
                                 <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="var(--teal)" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg>
                             </div>
@@ -185,7 +185,7 @@ export default function Layer1BlockchainDevelopment() {
                             </ul>
                         </div>
                         
-                        <div className="reveal-up" style={{ background: 'rgba(2, 8, 23, 0.5)', padding: '40px', borderRadius: '24px', border: '1px solid var(--glass-border)', transitionDelay: '100ms' }}>
+                        <div className="reveal-up" style={{ background: 'rgba(0, 0, 0, 0.5)', padding: '40px', borderRadius: '24px', border: '1px solid var(--glass-border)', transitionDelay: '100ms' }}>
                             <div style={{ width: '60px', height: '60px', borderRadius: '16px', background: 'var(--blue-dim)', display: 'flex', alignItems: 'center', justifyContent: 'center', marginBottom: '24px' }}>
                                 <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="var(--blue)" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
                             </div>
@@ -200,7 +200,7 @@ export default function Layer1BlockchainDevelopment() {
                             </ul>
                         </div>
 
-                        <div className="reveal-up" style={{ background: 'rgba(2, 8, 23, 0.5)', padding: '40px', borderRadius: '24px', border: '1px solid var(--glass-border)', transitionDelay: '200ms' }}>
+                        <div className="reveal-up" style={{ background: 'rgba(0, 0, 0, 0.5)', padding: '40px', borderRadius: '24px', border: '1px solid var(--glass-border)', transitionDelay: '200ms' }}>
                             <div style={{ width: '60px', height: '60px', borderRadius: '16px', background: 'rgba(234, 179, 8, 0.15)', display: 'flex', alignItems: 'center', justifyContent: 'center', marginBottom: '24px' }}>
                                 <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#eab308" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
                             </div>
@@ -230,7 +230,7 @@ export default function Layer1BlockchainDevelopment() {
                     </div>
 
                     <div style={{ display: 'flex', flexDirection: 'column', gap: '40px', marginTop: '60px' }}>
-                        <div className="reveal-up" style={{ padding: '30px', background: 'rgba(255,255,255,0.02)', borderRadius: '16px', border: '1px solid var(--glass-border)' }}>
+                        <div className="reveal-up" style={{ padding: '30px', background: 'rgba(255, 255, 255,0.02)', borderRadius: '16px', border: '1px solid var(--glass-border)' }}>
                             <h3 style={{ fontSize: '1.5rem', marginBottom: '15px', color: 'var(--white)' }}>Genesis & Consensus Hub</h3>
                             <p style={{ color: 'var(--silver)', marginBottom: '15px' }}>We develop the initial state and heartbeat of your L1 protocol, ensuring it can synchronize correctly across thousands of globally distributed nodes.</p>
                             <ul style={{ listStyle: 'square', paddingLeft: '20px', color: 'var(--teal)', display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(280px, 1fr))', gap: '10px' }}>
@@ -242,7 +242,7 @@ export default function Layer1BlockchainDevelopment() {
                             </ul>
                         </div>
 
-                        <div className="reveal-up" style={{ padding: '30px', background: 'rgba(255,255,255,0.02)', borderRadius: '16px', border: '1px solid var(--glass-border)' }}>
+                        <div className="reveal-up" style={{ padding: '30px', background: 'rgba(255, 255, 255,0.02)', borderRadius: '16px', border: '1px solid var(--glass-border)' }}>
                             <h3 style={{ fontSize: '1.5rem', marginBottom: '15px', color: 'var(--white)' }}>Execution & Smart Contract Infrastructure</h3>
                             <p style={{ color: 'var(--silver)', marginBottom: '15px' }}>Our infrastructure solutions power the smart logic of your protocol with customvirtual machines and parallelized engines.</p>
                             <ul style={{ listStyle: 'square', paddingLeft: '20px', color: 'var(--teal)', display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(280px, 1fr))', gap: '10px' }}>
@@ -254,7 +254,7 @@ export default function Layer1BlockchainDevelopment() {
                             </ul>
                         </div>
 
-                        <div className="reveal-up" style={{ padding: '30px', background: 'rgba(255,255,255,0.02)', borderRadius: '16px', border: '1px solid var(--glass-border)' }}>
+                        <div className="reveal-up" style={{ padding: '30px', background: 'rgba(255, 255, 255,0.02)', borderRadius: '16px', border: '1px solid var(--glass-border)' }}>
                             <h3 style={{ fontSize: '1.5rem', marginBottom: '15px', color: 'var(--white)' }}>Data Storage & Archival Services</h3>
                             <p style={{ color: 'var(--silver)', marginBottom: '15px' }}>We manage the massive data growth of a Layer 1 with efficient storage and indexing solutions.</p>
                             <ul style={{ listStyle: 'square', paddingLeft: '20px', color: 'var(--teal)', display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(280px, 1fr))', gap: '10px' }}>
@@ -266,7 +266,7 @@ export default function Layer1BlockchainDevelopment() {
                             </ul>
                         </div>
 
-                        <div className="reveal-up" style={{ padding: '30px', background: 'rgba(255,255,255,0.02)', borderRadius: '16px', border: '1px solid var(--glass-border)' }}>
+                        <div className="reveal-up" style={{ padding: '30px', background: 'rgba(255, 255, 255,0.02)', borderRadius: '16px', border: '1px solid var(--glass-border)' }}>
                             <h3 style={{ fontSize: '1.5rem', marginBottom: '15px', color: 'var(--white)' }}>Core Developer Connectivity Layers</h3>
                             <p style={{ color: 'var(--silver)', marginBottom: '15px' }}>We bridge the deep protocol with the external world of DApps and users.</p>
                             <ul style={{ listStyle: 'square', paddingLeft: '20px', color: 'var(--blue)', display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(280px, 1fr))', gap: '10px' }}>
@@ -384,7 +384,7 @@ export default function Layer1BlockchainDevelopment() {
                         </Link>
                     </div>
 
-                    <div className="reveal-up" style={{ background: 'rgba(255,255,255,0.02)', padding: '40px', borderRadius: '24px', border: '1px solid var(--glass-border)' }}>
+                    <div className="reveal-up" style={{ background: 'rgba(255, 255, 255,0.02)', padding: '40px', borderRadius: '24px', border: '1px solid var(--glass-border)' }}>
                         <h2 className="section-title" style={{ fontSize: '1.8rem', marginBottom: '20px' }}>Ecosystem Drivers of a <span className="accent-text">Layer 1 Protocol Network</span></h2>
                         <p className="section-desc" style={{ maxWidth: '100%', marginBottom: '30px' }}>
                             A Layer 1 is more than just code—it’s an economy. By implementing the right ecosystem drivers, you ensure that your protocol creates massive value for all stakeholders and remains competitive in the global market.
@@ -437,7 +437,7 @@ export default function Layer1BlockchainDevelopment() {
                             { name: 'Marcus Chen, Web3 Investor', text: 'We backed a protocol built by ORCLOID and the technical execution was flawless. They solved the "blockchain trilemma" for our specific use case by designing a hybrid consensus model that didn\'t sacrifice decentralization for speed. The block explorer and developer tools they built as part of the infrastructure are still the gold standard in the project.' },
                             { name: 'Julian M., DAO Lead', text: 'The governance infrastructure integrated into our L1 core by ORCLOID is one of the most transparent in the market. They helped us build on-chain voting that our community uses to guide the protocol\'s future. Every technical hurdle was managed professionally, and their grasp of tokenomics helped us launch a truly sustainable ecosystem.' }
                         ].map((item, i) => (
-                            <div key={i} className="reveal-up" style={{ padding: '30px', background: 'rgba(255,255,255,0.02)', borderRadius: '16px', border: '1px solid var(--glass-border)' }}>
+                            <div key={i} className="reveal-up" style={{ padding: '30px', background: 'rgba(255, 255, 255,0.02)', borderRadius: '16px', border: '1px solid var(--glass-border)' }}>
                                 <div style={{ display: 'flex', gap: '5px', color: '#eab308', marginBottom: '15px' }}>
                                     {[1,2,3,4,5].map(star => <svg key={star} width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>)}
                                 </div>
@@ -472,11 +472,11 @@ export default function Layer1BlockchainDevelopment() {
                             { title: 'DevOps & Infrastructure', items: ['Docker', 'Kubernetes', 'Ansible (for node ops)', 'Grafana/Prometheus (monitoring)', 'Terraform'] },
                             { title: 'Developer Tooling', items: ['Custom CLI toolkits', 'NodeJS/Python SDKs', 'Blockscout (Explorer)', 'Truffle/Hardhat (EVM-compatible)'] }
                         ].map((category, i) => (
-                            <div key={i} className="reveal-up" style={{ padding: '24px', background: 'rgba(2, 8, 23, 0.4)', borderRadius: '16px', border: '1px solid var(--glass-border)' }}>
+                            <div key={i} className="reveal-up" style={{ padding: '24px', background: 'rgba(0, 0, 0, 0.4)', borderRadius: '16px', border: '1px solid var(--glass-border)' }}>
                                 <h3 style={{ fontSize: '1.2rem', marginBottom: '16px', color: 'var(--teal)' }}>{category.title}</h3>
                                 <div style={{ display: 'flex', flexWrap: 'wrap', gap: '8px' }}>
                                     {category.items.map((tech, j) => (
-                                        <span key={j} style={{ padding: '6px 12px', background: 'rgba(255,255,255,0.05)', borderRadius: '6px', fontSize: '0.85rem', color: 'var(--silver)' }}>{tech}</span>
+                                        <span key={j} style={{ padding: '6px 12px', background: 'rgba(255, 255, 255,0.05)', borderRadius: '6px', fontSize: '0.85rem', color: 'var(--silver)' }}>{tech}</span>
                                     ))}
                                 </div>
                             </div>
@@ -534,7 +534,7 @@ export default function Layer1BlockchainDevelopment() {
                             { q: '4. Which language is best for Layer 1 development?', a: 'Rust is currently the industry standard for L1 development (used by Polkadot, Solana, and Near) due to its memory safety and extreme performance. Go (Golang) is also highly popular (used by Cosmos and Ethereum) for its excellent concurrency support. We typically recommend Rust for new, high-performance L1 projects.' },
                             { q: '5. How long does it take to launch a new Layer 1 mainnet?', a: 'A custom-built L1 typically takes 10 to 18 months from research to mainnet launch. Using modular frameworks like Substrate can shorten this to 5 to 8 months. The timeline includes intense phases for consensus design, multiple testnet cycles, and rigorous security audits by third-party firms.' }
                         ].map((faq, i) => (
-                            <div key={i} className="reveal-up" style={{ background: 'rgba(255,255,255,0.02)', padding: '24px', borderRadius: '16px', border: '1px solid var(--glass-border)' }}>
+                            <div key={i} className="reveal-up" style={{ background: 'rgba(255, 255, 255,0.02)', padding: '24px', borderRadius: '16px', border: '1px solid var(--glass-border)' }}>
                                 <h3 style={{ fontSize: '1.15rem', color: 'var(--white)', marginBottom: '12px' }}>{faq.q}</h3>
                                 {faq.a.split('\n').map((paragraph, idx) => (
                                     <p key={idx} style={{ color: 'var(--silver)', fontSize: '0.95rem', lineHeight: '1.6', marginBottom: idx < faq.a.split('\n').length - 1 ? '10px' : '0' }}>

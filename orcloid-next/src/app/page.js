@@ -28,7 +28,6 @@ export default function Home() {
       <StatsBar />
       <TrustedSection />
       <Services />
-      <CtaBanner />
       <Benefits />
       <IndustriesMarquee />
       <Process />
@@ -37,6 +36,7 @@ export default function Home() {
       <TechStack />
       <WhyChoose />
       <Faq />
+      <CtaBanner />
       <Footer />
     </>
   );

@@ -1,25 +1,27 @@
 'use client';
+import { BrainCircuit, Target, MessagesSquare, BadgeCheck } from 'lucide-react';
+
 export default function WhyChoose() {
     const reasons = [
         {
             title: 'Strong Technical Expertise',
             desc: 'Our team comprises highly skilled AI engineers and data scientists with deep expertise in machine learning, neural networks, and natural language processing.',
-            icon: <><path d="M14.7 6.3a1 1 0 000 1.4l1.6 1.6a1 1 0 001.4 0l3.77-3.77a6 6 0 01-7.94 7.94l-6.91 6.91a2.12 2.12 0 01-3-3l6.91-6.91a6 6 0 017.94-7.94l-3.77 3.77z" /><path d="M12 12l9 9" /><path d="M16 12l5 5" /><path d="M11 17l5 5" /></>
+            Icon: BrainCircuit,
         },
         {
             title: 'Industry-Focused Solutions',
             desc: 'We don\'t just build AI; we build business solutions. Our approach ensures that every AI implementation directly addresses specific industry challenges and goals.',
-            icon: <><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5" /><path d="M12 12v10" stroke="var(--teal)" strokeDasharray="2 2" /></>
+            Icon: Target,
         },
         {
             title: 'Transparent Communication',
             desc: 'We believe in full transparency throughout the development lifecycle, providing regular updates, clear documentation, and honest technical guidance.',
-            icon: <><path d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2z" /><path d="M8 9h8m-8 4h5" stroke="var(--teal)" /></>
+            Icon: MessagesSquare,
         },
         {
             title: 'Proven Delivery Track Record',
             desc: 'With over 110 successful projects delivered, we have a demonstrated ability to execute complex AI transitions and deliver measurable business value on time.',
-            icon: <><path d="M22 11.08V12a10 10 0 11-5.93-9.14" /><path d="M22 4L12 14.01l-3-3" stroke="var(--teal)" /></>
+            Icon: BadgeCheck,
         }
     ];
 
@@ -54,7 +56,7 @@ export default function WhyChoose() {
                                 left: '-20%',
                                 width: '140%',
                                 height: '140%',
-                                background: 'radial-gradient(circle at center, rgba(20, 184, 166, 0.08) 0%, transparent 70%)',
+                                background: 'radial-gradient(circle at center, rgba(109, 0, 26, 0.08) 0%, transparent 70%)',
                                 opacity: 0,
                                 transition: 'opacity 0.4s ease'
                             }}></div>
@@ -71,22 +73,20 @@ export default function WhyChoose() {
                             }}>0{index + 1}</div>
 
                             <div className="card-icon" style={{
-                                width: '60px',
-                                height: '60px',
-                                background: 'rgba(20, 184, 166, 0.1)',
-                                borderRadius: '16px',
+                                width: '64px',
+                                height: '64px',
+                                background: '#ffffff',
+                                borderRadius: '0',
                                 display: 'flex',
                                 alignItems: 'center',
                                 justifyContent: 'center',
                                 marginBottom: '25px',
-                                color: 'var(--teal)',
+                                color: '#6d001a',
                                 transition: 'all 0.4s ease',
                                 position: 'relative',
                                 zIndex: 1
                             }}>
-                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" style={{ width: '32px', height: '32px' }}>
-                                    {reason.icon}
-                                </svg>
+                                <reason.Icon size={32} strokeWidth={1.6} aria-hidden="true" />
                             </div>
                             <h3 style={{ fontSize: '1.4rem', marginBottom: '15px', position: 'relative', zIndex: 2, color: 'var(--white)' }}>{reason.title}</h3>
                             <p style={{ fontSize: '0.95rem', color: 'var(--silver)', lineHeight: '1.6', position: 'relative', zIndex: 2 }}>{reason.desc}</p>
@@ -98,15 +98,15 @@ export default function WhyChoose() {
             <style jsx>{`
                 .benefit-card:hover {
                     transform: translateY(-10px);
-                    border-color: rgba(20, 184, 166, 0.3);
+                    border-color: rgba(109, 0, 26, 0.3);
                 }
                 .benefit-card:hover .card-glow {
                     opacity: 1;
                 }
                 .benefit-card:hover .card-icon {
-                    background: var(--teal);
-                    color: white;
-                    transform: scale(1.1) rotate(5deg);
+                    background: #000000;
+                    color: #ffffff;
+                    transform: translateY(-5px);
                 }
                 .benefit-card:hover .benefit-number {
                     opacity: 0.1;
