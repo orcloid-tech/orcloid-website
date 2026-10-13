@@ -152,7 +152,7 @@ export default function PublicBlockchainDevelopment() {
                     </div>
                     <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(300px, 1fr))', gap: '30px', marginTop: '60px' }}>
                         {blockchainServices.map((svc, i) => (
-                            <div key={i} className="service-card reveal-up" style={{ padding: '30px', background: 'rgba(255,255,255,0.02)', borderRadius: '16px', border: '1px solid var(--glass-border)' }}>
+                            <div key={i} className="service-card reveal-up" style={{ padding: '30px', background: 'rgba(255, 255, 255,0.02)', borderRadius: '16px', border: '1px solid var(--glass-border)' }}>
                                 <h3 style={{ fontSize: '1.25rem', marginBottom: '15px', color: 'var(--white)' }}>{svc.title}</h3>
                                 <p style={{ color: 'var(--silver)', fontSize: '0.95rem', lineHeight: '1.6' }}>{svc.desc}</p>
                             </div>
@@ -173,7 +173,7 @@ export default function PublicBlockchainDevelopment() {
                     </div>
 
                     <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(320px, 1fr))', gap: '40px', marginTop: '60px' }}>
-                        <div className="reveal-up" style={{ background: 'rgba(2, 8, 23, 0.5)', padding: '40px', borderRadius: '24px', border: '1px solid var(--glass-border)' }}>
+                        <div className="reveal-up" style={{ background: 'rgba(0, 0, 0, 0.5)', padding: '40px', borderRadius: '24px', border: '1px solid var(--glass-border)' }}>
                             <div style={{ width: '60px', height: '60px', borderRadius: '16px', background: 'var(--teal-dim)', display: 'flex', alignItems: 'center', justifyContent: 'center', marginBottom: '24px' }}>
                                 <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="var(--teal)" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg>
                             </div>
@@ -188,7 +188,7 @@ export default function PublicBlockchainDevelopment() {
                             </ul>
                         </div>
                         
-                        <div className="reveal-up" style={{ background: 'rgba(2, 8, 23, 0.5)', padding: '40px', borderRadius: '24px', border: '1px solid var(--glass-border)', transitionDelay: '100ms' }}>
+                        <div className="reveal-up" style={{ background: 'rgba(0, 0, 0, 0.5)', padding: '40px', borderRadius: '24px', border: '1px solid var(--glass-border)', transitionDelay: '100ms' }}>
                             <div style={{ width: '60px', height: '60px', borderRadius: '16px', background: 'var(--blue-dim)', display: 'flex', alignItems: 'center', justifyContent: 'center', marginBottom: '24px' }}>
                                 <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="var(--blue)" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
                             </div>
@@ -203,7 +203,7 @@ export default function PublicBlockchainDevelopment() {
                             </ul>
                         </div>
 
-                        <div className="reveal-up" style={{ background: 'rgba(2, 8, 23, 0.5)', padding: '40px', borderRadius: '24px', border: '1px solid var(--glass-border)', transitionDelay: '200ms' }}>
+                        <div className="reveal-up" style={{ background: 'rgba(0, 0, 0, 0.5)', padding: '40px', borderRadius: '24px', border: '1px solid var(--glass-border)', transitionDelay: '200ms' }}>
                             <div style={{ width: '60px', height: '60px', borderRadius: '16px', background: 'rgba(234, 179, 8, 0.15)', display: 'flex', alignItems: 'center', justifyContent: 'center', marginBottom: '24px' }}>
                                 <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#eab308" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
                             </div>
@@ -233,7 +233,7 @@ export default function PublicBlockchainDevelopment() {
                     </div>
 
                     <div style={{ display: 'flex', flexDirection: 'column', gap: '40px', marginTop: '60px' }}>
-                        <div className="reveal-up" style={{ padding: '30px', background: 'rgba(255,255,255,0.02)', borderRadius: '16px', border: '1px solid var(--glass-border)' }}>
+                        <div className="reveal-up" style={{ padding: '30px', background: 'rgba(255, 255, 255,0.02)', borderRadius: '16px', border: '1px solid var(--glass-border)' }}>
                             <h3 style={{ fontSize: '1.5rem', marginBottom: '15px', color: 'var(--white)' }}>Custom Consensus & Settlement Layers</h3>
                             <p style={{ color: 'var(--silver)', marginBottom: '15px' }}>We develop and integrate secure consensus engines that allow thousands of nodes to agree on the network state without central control.</p>
                             <ul style={{ listStyle: 'square', paddingLeft: '20px', color: 'var(--teal)', display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(280px, 1fr))', gap: '10px' }}>
@@ -245,7 +245,7 @@ export default function PublicBlockchainDevelopment() {
                             </ul>
                         </div>
 
-                        <div className="reveal-up" style={{ padding: '30px', background: 'rgba(255,255,255,0.02)', borderRadius: '16px', border: '1px solid var(--glass-border)' }}>
+                        <div className="reveal-up" style={{ padding: '30px', background: 'rgba(255, 255, 255,0.02)', borderRadius: '16px', border: '1px solid var(--glass-border)' }}>
                             <h3 style={{ fontSize: '1.5rem', marginBottom: '15px', color: 'var(--white)' }}>Developer SDKs & Tooling Infrastructure</h3>
                             <p style={{ color: 'var(--silver)', marginBottom: '15px' }}>Our infrastructure solutions help third-party developers build on your network with ease.</p>
                             <ul style={{ listStyle: 'square', paddingLeft: '20px', color: 'var(--teal)', display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(280px, 1fr))', gap: '10px' }}>
@@ -257,7 +257,7 @@ export default function PublicBlockchainDevelopment() {
                             </ul>
                         </div>
 
-                        <div className="reveal-up" style={{ padding: '30px', background: 'rgba(255,255,255,0.02)', borderRadius: '16px', border: '1px solid var(--glass-border)' }}>
+                        <div className="reveal-up" style={{ padding: '30px', background: 'rgba(255, 255, 255,0.02)', borderRadius: '16px', border: '1px solid var(--glass-border)' }}>
                             <h3 style={{ fontSize: '1.5rem', marginBottom: '15px', color: 'var(--white)' }}>Ecosystem Assets & Token Standards</h3>
                             <p style={{ color: 'var(--silver)', marginBottom: '15px' }}>We provide the standards and assets needed to launch a complete on-chain economy.</p>
                             <ul style={{ listStyle: 'square', paddingLeft: '20px', color: 'var(--teal)', display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(280px, 1fr))', gap: '10px' }}>
@@ -269,7 +269,7 @@ export default function PublicBlockchainDevelopment() {
                             </ul>
                         </div>
 
-                        <div className="reveal-up" style={{ padding: '30px', background: 'rgba(255,255,255,0.02)', borderRadius: '16px', border: '1px solid var(--glass-border)' }}>
+                        <div className="reveal-up" style={{ padding: '30px', background: 'rgba(255, 255, 255,0.02)', borderRadius: '16px', border: '1px solid var(--glass-border)' }}>
                             <h3 style={{ fontSize: '1.5rem', marginBottom: '15px', color: 'var(--white)' }}>Network Connectivity & Bridge Infrastructure</h3>
                             <p style={{ color: 'var(--silver)', marginBottom: '15px' }}>Our bridge solutions help your public network communicate with the rest of the Web3 world.</p>
                             <ul style={{ listStyle: 'square', paddingLeft: '20px', color: 'var(--blue)', display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(280px, 1fr))', gap: '10px' }}>
@@ -387,7 +387,7 @@ export default function PublicBlockchainDevelopment() {
                         </Link>
                     </div>
 
-                    <div className="reveal-up" style={{ background: 'rgba(255,255,255,0.02)', padding: '40px', borderRadius: '24px', border: '1px solid var(--glass-border)' }}>
+                    <div className="reveal-up" style={{ background: 'rgba(255, 255, 255,0.02)', padding: '40px', borderRadius: '24px', border: '1px solid var(--glass-border)' }}>
                         <h2 className="section-title" style={{ fontSize: '1.8rem', marginBottom: '20px' }}>Governance Models of a <span className="accent-text">Public Blockchain Platform</span></h2>
                         <p className="section-desc" style={{ maxWidth: '100%', marginBottom: '30px' }}>
                             Successful public blockchains thrive on fair and efficient governance. By implementing the right decentralized models, you can empower your community and ensure the long-term health of the protocol.
@@ -440,7 +440,7 @@ export default function PublicBlockchainDevelopment() {
                             { name: 'Dr. Arthur S., DeFi Researcher', text: 'We partnered with ORCLOID for our decentralized DApp launchpad. They built the developer SDKs and smart contract templates that allowed us to onboard over 50 projects in our first quarter. Their commitment to security and auditing gave our ecosystem participants the peace of mind they needed to build on our open network.' },
                             { name: 'S. Patel, DAO Lead', text: 'The DAO infrastructure ORCLOID built for our public blockchain governance is one of the most transparent in the space. They helped us implement complex voting logic and a treasury management dashboard that our community loves. Communication was clear throughout, and they truly understood our mission of decentralization.' }
                         ].map((item, i) => (
-                            <div key={i} className="reveal-up" style={{ padding: '30px', background: 'rgba(255,255,255,0.02)', borderRadius: '16px', border: '1px solid var(--glass-border)' }}>
+                            <div key={i} className="reveal-up" style={{ padding: '30px', background: 'rgba(255, 255, 255,0.02)', borderRadius: '16px', border: '1px solid var(--glass-border)' }}>
                                 <div style={{ display: 'flex', gap: '5px', color: '#eab308', marginBottom: '15px' }}>
                                     {[1,2,3,4,5].map(star => <svg key={star} width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>)}
                                 </div>
@@ -475,11 +475,11 @@ export default function PublicBlockchainDevelopment() {
                             { title: 'Explorer & Indexing', items: ['The Graph', 'SubQuery', 'Blockscout', 'Custom Node-JS Explorers'] },
                             { title: 'Interoperability Tools', items: ['IBC Protocol', 'LayerZero', 'Axelar', 'Polkadot XCM', 'Chainlink CCIP'] }
                         ].map((category, i) => (
-                            <div key={i} className="reveal-up" style={{ padding: '24px', background: 'rgba(2, 8, 23, 0.4)', borderRadius: '16px', border: '1px solid var(--glass-border)' }}>
+                            <div key={i} className="reveal-up" style={{ padding: '24px', background: 'rgba(0, 0, 0, 0.4)', borderRadius: '16px', border: '1px solid var(--glass-border)' }}>
                                 <h3 style={{ fontSize: '1.2rem', marginBottom: '16px', color: 'var(--teal)' }}>{category.title}</h3>
                                 <div style={{ display: 'flex', flexWrap: 'wrap', gap: '8px' }}>
                                     {category.items.map((tech, j) => (
-                                        <span key={j} style={{ padding: '6px 12px', background: 'rgba(255,255,255,0.05)', borderRadius: '6px', fontSize: '0.85rem', color: 'var(--silver)' }}>{tech}</span>
+                                        <span key={j} style={{ padding: '6px 12px', background: 'rgba(255, 255, 255,0.05)', borderRadius: '6px', fontSize: '0.85rem', color: 'var(--silver)' }}>{tech}</span>
                                     ))}
                                 </div>
                             </div>
@@ -537,7 +537,7 @@ export default function PublicBlockchainDevelopment() {
                             { q: '4. What are the legal considerations for a public blockchain?', a: 'Public blockchains often involve native tokens, which may be subject to regulations like securities laws in certain regions (like the SEC in the US). It is vital to design your tokenomics carefully and seek legal advice regarding your jurisdiction. We help you build a compliant technical framework while you manage the legal and regulatory side of your project.' },
                             { q: '5. How long does a public blockchain take to launch?', a: 'Because of the high security and decentralization requirements, a custom public protocol typically takes 6–12 months to move from research to mainnet launch. This includes multiple testnet phases, public audits, and community onboarding of the initial validator set.' }
                         ].map((faq, i) => (
-                            <div key={i} className="reveal-up" style={{ background: 'rgba(255,255,255,0.02)', padding: '24px', borderRadius: '16px', border: '1px solid var(--glass-border)' }}>
+                            <div key={i} className="reveal-up" style={{ background: 'rgba(255, 255, 255,0.02)', padding: '24px', borderRadius: '16px', border: '1px solid var(--glass-border)' }}>
                                 <h3 style={{ fontSize: '1.15rem', color: 'var(--white)', marginBottom: '12px' }}>{faq.q}</h3>
                                 {faq.a.split('\n').map((paragraph, idx) => (
                                     <p key={idx} style={{ color: 'var(--silver)', fontSize: '0.95rem', lineHeight: '1.6', marginBottom: idx < faq.a.split('\n').length - 1 ? '10px' : '0' }}>

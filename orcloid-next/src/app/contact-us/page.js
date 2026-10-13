@@ -1,3 +1,4 @@
+import Image from 'next/image';
 import Navbar from '@/components/Navbar';
 import Footer from '@/components/Footer';
 import MouseGlow from '@/components/MouseGlow';
@@ -32,11 +33,27 @@ export default function ContactUs() {
                 </div>
             </section>
 
-            {/* Form Section */}
-            <section style={{ padding: '0 0 100px 0' }}>
-                <div className="container" style={{ maxWidth: '750px', margin: '0 auto' }}>
-                    <div className="reveal-up" style={{ background: 'var(--glass-bg)', padding: '50px 40px', borderRadius: '24px', border: '1px solid var(--glass-border)' }}>
-                        <ContactForm />
+            {/* Image + form */}
+            <section className="cf-section">
+                <div className="container">
+                    <div className="cf-layout reveal-up">
+                        <div className="cf-visual">
+                            <Image
+                                src="/img/contact-support.png"
+                                alt="Smiling ORCLOID support professional wearing a headset"
+                                className="cf-visual-img"
+                                width={1190}
+                                height={1322}
+                                sizes="(max-width: 900px) 100vw, 520px"
+                                priority
+                            />
+                        </div>
+                        <div className="cf-card">
+                            <h2 className="cf-heading">
+                                Let’s turn your <span className="cf-heading-accent">vision into reality!</span>
+                            </h2>
+                            <ContactForm />
+                        </div>
                     </div>
                 </div>
             </section>

@@ -61,7 +61,7 @@ export default function ParticleCanvas() {
                         ctx.beginPath();
                         ctx.moveTo(particles[i].x, particles[i].y);
                         ctx.lineTo(particles[j].x, particles[j].y);
-                        ctx.strokeStyle = `rgba(45, 212, 191, ${opacity})`;
+                        ctx.strokeStyle = `rgba(109, 0, 26, ${opacity})`;
                         ctx.lineWidth = 0.5;
                         ctx.stroke();
                     }

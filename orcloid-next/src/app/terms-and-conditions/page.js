@@ -1,8 +1,8 @@
-import ParticleCanvas from '@/components/ParticleCanvas';
 import MouseGlow from '@/components/MouseGlow';
 import Navbar from '@/components/Navbar';
 import Footer from '@/components/Footer';
 import ScrollReveal from '@/components/ScrollReveal';
+import LegalLayout from '@/components/LegalLayout';
 
 export const metadata = {
     title: 'Terms & Conditions - Service Usage Policy',
@@ -16,15 +16,14 @@ export default function TermsAndConditions() {
     return (
         <>
             <MouseGlow />
-            <ParticleCanvas />
             <ScrollReveal />
             <Navbar />
 
-            <main className="legal-page">
-                <div className="legal-container reveal-up">
-                    <h1 className="legal-title"><span className="accent-text">ORCLOID – Terms & Conditions</span></h1>
-
-                    <div className="legal-content">
+            <LegalLayout
+                eyebrow="ORCLOID · Legal"
+                title="Terms &amp; Conditions"
+                subtitle="The terms that apply when you use ORCLOID products and services."
+            >
                         <p>
                             These Terms & Conditions explain how ORCLOID software products and services may be used. When you purchase, download, install, or use any product from ORCLOID, you are entering into a legal agreement with us. Please read this page carefully before proceeding.
                         </p>
@@ -173,9 +172,7 @@ export default function TermsAndConditions() {
                         <p>
                             The agreement will be governed by applicable laws.
                         </p>
-                    </div>
-                </div>
-            </main>
+            </LegalLayout>
 
             <Footer />
         </>

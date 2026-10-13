@@ -9,8 +9,7 @@ export default function Footer() {
                 <div className="footer-top">
                     <div className="footer-brand">
                         <Link href="/#hero" className="footer-logo">
-                            <Image src="/logo.png" alt="ORCLOID" className="footer-logo-img light-theme-logo" width={48} height={48} />
-                            <Image src="/logo.png" alt="ORCLOID" className="footer-logo-img dark-theme-logo" width={48} height={48} />
+                            <Image src="/orcloid-emblem.png" alt="ORCLOID" className="footer-logo-img" width={48} height={48} />
                             <span className="logo-text">ORCLOID</span>
                         </Link>
                         <p className="footer-tagline">ORCLOID helps businesses grow and adapt through reliable AI Development Solutions. We make complex technology easier to understand and provide customized solutions for startups and entrepreneurs. Our team focuses on building practical AI-driven strategies that support long-term business success.</p>

@@ -148,7 +148,7 @@ export default function DeFiLendingPlatformDevelopment() {
                     </div>
                     <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(300px, 1fr))', gap: '30px', marginTop: '60px' }}>
                         {lendingServices.map((svc, i) => (
-                            <div key={i} className="service-card reveal-up" style={{ padding: '30px', background: 'rgba(255,255,255,0.02)', borderRadius: '16px', border: '1px solid var(--glass-border)' }}>
+                            <div key={i} className="service-card reveal-up" style={{ padding: '30px', background: 'rgba(255, 255, 255,0.02)', borderRadius: '16px', border: '1px solid var(--glass-border)' }}>
                                 <h3 style={{ fontSize: '1.25rem', marginBottom: '15px', color: 'var(--white)' }}>{svc.title}</h3>
                                 <p style={{ color: 'var(--silver)', fontSize: '0.95rem', lineHeight: '1.6' }}>{svc.desc}</p>
                             </div>
@@ -169,7 +169,7 @@ export default function DeFiLendingPlatformDevelopment() {
                     </div>
 
                     <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(320px, 1fr))', gap: '40px', marginTop: '60px' }}>
-                        <div className="reveal-up" style={{ background: 'rgba(2, 8, 23, 0.5)', padding: '40px', borderRadius: '24px', border: '1px solid var(--glass-border)' }}>
+                        <div className="reveal-up" style={{ background: 'rgba(0, 0, 0, 0.5)', padding: '40px', borderRadius: '24px', border: '1px solid var(--glass-border)' }}>
                             <div style={{ width: '60px', height: '60px', borderRadius: '16px', background: 'var(--teal-dim)', display: 'flex', alignItems: 'center', justifyContent: 'center', marginBottom: '24px' }}>
                                 <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="var(--teal)" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg>
                             </div>
@@ -184,7 +184,7 @@ export default function DeFiLendingPlatformDevelopment() {
                             </ul>
                         </div>
                         
-                        <div className="reveal-up" style={{ background: 'rgba(2, 8, 23, 0.5)', padding: '40px', borderRadius: '24px', border: '1px solid var(--glass-border)', transitionDelay: '100ms' }}>
+                        <div className="reveal-up" style={{ background: 'rgba(0, 0, 0, 0.5)', padding: '40px', borderRadius: '24px', border: '1px solid var(--glass-border)', transitionDelay: '100ms' }}>
                             <div style={{ width: '60px', height: '60px', borderRadius: '16px', background: 'var(--blue-dim)', display: 'flex', alignItems: 'center', justifyContent: 'center', marginBottom: '24px' }}>
                                 <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="var(--blue)" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
                             </div>
@@ -199,7 +199,7 @@ export default function DeFiLendingPlatformDevelopment() {
                             </ul>
                         </div>
 
-                        <div className="reveal-up" style={{ background: 'rgba(2, 8, 23, 0.5)', padding: '40px', borderRadius: '24px', border: '1px solid var(--glass-border)', transitionDelay: '200ms' }}>
+                        <div className="reveal-up" style={{ background: 'rgba(0, 0, 0, 0.5)', padding: '40px', borderRadius: '24px', border: '1px solid var(--glass-border)', transitionDelay: '200ms' }}>
                             <div style={{ width: '60px', height: '60px', borderRadius: '16px', background: 'rgba(234, 179, 8, 0.15)', display: 'flex', alignItems: 'center', justifyContent: 'center', marginBottom: '24px' }}>
                                 <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#eab308" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
                             </div>
@@ -229,7 +229,7 @@ export default function DeFiLendingPlatformDevelopment() {
                     </div>
 
                     <div style={{ display: 'flex', flexDirection: 'column', gap: '40px', marginTop: '60px' }}>
-                        <div className="reveal-up" style={{ padding: '30px', background: 'rgba(255,255,255,0.02)', borderRadius: '16px', border: '1px solid var(--glass-border)' }}>
+                        <div className="reveal-up" style={{ padding: '30px', background: 'rgba(255, 255, 255,0.02)', borderRadius: '16px', border: '1px solid var(--glass-border)' }}>
                             <h3 style={{ fontSize: '1.5rem', marginBottom: '15px', color: 'var(--white)' }}>Dynamic Solvency Analyzers</h3>
                             <p style={{ color: 'var(--silver)', marginBottom: '15px' }}>Our analyzer nodes monitor thousands of loan positions simultaneously to ensure the market remains fully collateralized, even during periods of heavy volatility.</p>
                             <ul style={{ listStyle: 'square', paddingLeft: '20px', color: 'var(--teal)', display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(280px, 1fr))', gap: '10px' }}>
@@ -240,7 +240,7 @@ export default function DeFiLendingPlatformDevelopment() {
                                 <li><span style={{ color: 'var(--silver)' }}>Protocol state database & sync node distribution</span></li>
                             </ul>
                         </div>
-                        <div className="reveal-up" style={{ padding: '30px', background: 'rgba(255,255,255,0.02)', borderRadius: '16px', border: '1px solid var(--glass-border)' }}>
+                        <div className="reveal-up" style={{ padding: '30px', background: 'rgba(255, 255, 255,0.02)', borderRadius: '16px', border: '1px solid var(--glass-border)' }}>
                             <h3 style={{ fontSize: '1.5rem', marginBottom: '15px', color: 'var(--white)' }}>High-Frequency Price Oracles</h3>
                             <p style={{ color: 'var(--silver)', marginBottom: '15px' }}>A lending platform is only as good as its price data. We build secure oracle bridges that provide millisecond-fast price feeds for all target assets.</p>
                             <ul style={{ listStyle: 'square', paddingLeft: '20px', color: 'var(--teal)', display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(280px, 1fr))', gap: '10px' }}>
@@ -293,7 +293,7 @@ export default function DeFiLendingPlatformDevelopment() {
                     
                     <div style={{ display: 'flex', flexDirection: 'column', gap: '20px' }}>
                         {faqData.map((faq, i) => (
-                            <div key={i} className="reveal-up" style={{ background: 'rgba(255,255,255,0.02)', padding: '24px', borderRadius: '16px', border: '1px solid var(--glass-border)' }}>
+                            <div key={i} className="reveal-up" style={{ background: 'rgba(255, 255, 255,0.02)', padding: '24px', borderRadius: '16px', border: '1px solid var(--glass-border)' }}>
                                 <h3 style={{ fontSize: '1.15rem', color: 'var(--white)', marginBottom: '12px' }}>{faq.q}</h3>
                                 <p style={{ color: 'var(--silver)', fontSize: '0.95rem', lineHeight: '1.6', marginBottom: 0 }}>{faq.a}</p>
                             </div>

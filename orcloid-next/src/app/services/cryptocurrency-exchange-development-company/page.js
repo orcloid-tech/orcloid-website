@@ -153,7 +153,7 @@ export default function CryptoExchangeDevelopment() {
                     </div>
                     <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(300px, 1fr))', gap: '30px', marginTop: '60px' }}>
                         {exchangeServices.map((svc, i) => (
-                            <div key={i} className="service-card reveal-up" style={{ padding: '30px', background: 'rgba(255,255,255,0.02)', borderRadius: '16px', border: '1px solid var(--glass-border)' }}>
+                            <div key={i} className="service-card reveal-up" style={{ padding: '30px', background: 'rgba(255, 255, 255,0.02)', borderRadius: '16px', border: '1px solid var(--glass-border)' }}>
                                 <h3 style={{ fontSize: '1.25rem', marginBottom: '15px', color: 'var(--white)' }}>{svc.title}</h3>
                                 <p style={{ color: 'var(--silver)', fontSize: '0.95rem', lineHeight: '1.6' }}>{svc.desc}</p>
                             </div>
@@ -174,7 +174,7 @@ export default function CryptoExchangeDevelopment() {
                     </div>
 
                     <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(320px, 1fr))', gap: '40px', marginTop: '60px' }}>
-                        <div className="reveal-up" style={{ background: 'rgba(2, 8, 23, 0.5)', padding: '40px', borderRadius: '24px', border: '1px solid var(--glass-border)' }}>
+                        <div className="reveal-up" style={{ background: 'rgba(0, 0, 0, 0.5)', padding: '40px', borderRadius: '24px', border: '1px solid var(--glass-border)' }}>
                             <div style={{ width: '60px', height: '60px', borderRadius: '16px', background: 'var(--teal-dim)', display: 'flex', alignItems: 'center', justifyContent: 'center', marginBottom: '24px' }}>
                                 <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="var(--teal)" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg>
                             </div>
@@ -189,7 +189,7 @@ export default function CryptoExchangeDevelopment() {
                             </ul>
                         </div>
                         
-                        <div className="reveal-up" style={{ background: 'rgba(2, 8, 23, 0.5)', padding: '40px', borderRadius: '24px', border: '1px solid var(--glass-border)', transitionDelay: '100ms' }}>
+                        <div className="reveal-up" style={{ background: 'rgba(0, 0, 0, 0.5)', padding: '40px', borderRadius: '24px', border: '1px solid var(--glass-border)', transitionDelay: '100ms' }}>
                             <div style={{ width: '60px', height: '60px', borderRadius: '16px', background: 'var(--blue-dim)', display: 'flex', alignItems: 'center', justifyContent: 'center', marginBottom: '24px' }}>
                                 <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="var(--blue)" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
                             </div>
@@ -204,7 +204,7 @@ export default function CryptoExchangeDevelopment() {
                             </ul>
                         </div>
 
-                        <div className="reveal-up" style={{ background: 'rgba(2, 8, 23, 0.5)', padding: '40px', borderRadius: '24px', border: '1px solid var(--glass-border)', transitionDelay: '200ms' }}>
+                        <div className="reveal-up" style={{ background: 'rgba(0, 0, 0, 0.5)', padding: '40px', borderRadius: '24px', border: '1px solid var(--glass-border)', transitionDelay: '200ms' }}>
                             <div style={{ width: '60px', height: '60px', borderRadius: '16px', background: 'rgba(234, 179, 8, 0.15)', display: 'flex', alignItems: 'center', justifyContent: 'center', marginBottom: '24px' }}>
                                 <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#eab308" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
                             </div>
@@ -234,7 +234,7 @@ export default function CryptoExchangeDevelopment() {
                     </div>
 
                     <div style={{ display: 'flex', flexDirection: 'column', gap: '40px', marginTop: '60px' }}>
-                        <div className="reveal-up" style={{ padding: '30px', background: 'rgba(255,255,255,0.02)', borderRadius: '16px', border: '1px solid var(--glass-border)' }}>
+                        <div className="reveal-up" style={{ padding: '30px', background: 'rgba(255, 255, 255,0.02)', borderRadius: '16px', border: '1px solid var(--glass-border)' }}>
                             <h3 style={{ fontSize: '1.5rem', marginBottom: '15px', color: 'var(--white)' }}>Cryptocurrency Wallet Development & Integration</h3>
                             <p style={{ color: 'var(--silver)', marginBottom: '15px' }}>We develop and integrate secure wallet systems that allow users to store, send, and receive digital assets easily.</p>
                             <ul style={{ listStyle: 'square', paddingLeft: '20px', color: 'var(--teal)', display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(280px, 1fr))', gap: '10px' }}>
@@ -246,7 +246,7 @@ export default function CryptoExchangeDevelopment() {
                             </ul>
                         </div>
 
-                        <div className="reveal-up" style={{ padding: '30px', background: 'rgba(255,255,255,0.02)', borderRadius: '16px', border: '1px solid var(--glass-border)' }}>
+                        <div className="reveal-up" style={{ padding: '30px', background: 'rgba(255, 255, 255,0.02)', borderRadius: '16px', border: '1px solid var(--glass-border)' }}>
                             <h3 style={{ fontSize: '1.5rem', marginBottom: '15px', color: 'var(--white)' }}>Payment Gateway Development</h3>
                             <p style={{ color: 'var(--silver)', marginBottom: '15px' }}>Our payment gateway solutions help exchanges handle crypto and fiat transactions smoothly.</p>
                             <ul style={{ listStyle: 'square', paddingLeft: '20px', color: 'var(--teal)', display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(280px, 1fr))', gap: '10px' }}>
@@ -258,7 +258,7 @@ export default function CryptoExchangeDevelopment() {
                             </ul>
                         </div>
 
-                        <div className="reveal-up" style={{ padding: '30px', background: 'rgba(255,255,255,0.02)', borderRadius: '16px', border: '1px solid var(--glass-border)' }}>
+                        <div className="reveal-up" style={{ padding: '30px', background: 'rgba(255, 255, 255,0.02)', borderRadius: '16px', border: '1px solid var(--glass-border)' }}>
                             <h3 style={{ fontSize: '1.5rem', marginBottom: '15px', color: 'var(--white)' }}>Token Development</h3>
                             <p style={{ color: 'var(--silver)', marginBottom: '15px' }}>We provide token development services for businesses that want to launch their own digital assets on blockchain networks.</p>
                             <ul style={{ listStyle: 'square', paddingLeft: '20px', color: 'var(--teal)', display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(280px, 1fr))', gap: '10px' }}>
@@ -270,7 +270,7 @@ export default function CryptoExchangeDevelopment() {
                             </ul>
                         </div>
 
-                        <div className="reveal-up" style={{ padding: '30px', background: 'rgba(255,255,255,0.02)', borderRadius: '16px', border: '1px solid var(--glass-border)' }}>
+                        <div className="reveal-up" style={{ padding: '30px', background: 'rgba(255, 255, 255,0.02)', borderRadius: '16px', border: '1px solid var(--glass-border)' }}>
                             <h3 style={{ fontSize: '1.5rem', marginBottom: '15px', color: 'var(--white)' }}>Trading Bot Solutions</h3>
                             <p style={{ color: 'var(--silver)', marginBottom: '15px' }}>Our trading bot solutions help automate trading activities and support users in managing their strategies efficiently.</p>
                             <ul style={{ listStyle: 'square', paddingLeft: '20px', color: 'var(--blue)', display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(280px, 1fr))', gap: '10px' }}>
@@ -388,7 +388,7 @@ export default function CryptoExchangeDevelopment() {
                         </Link>
                     </div>
 
-                    <div className="reveal-up" style={{ background: 'rgba(255,255,255,0.02)', padding: '40px', borderRadius: '24px', border: '1px solid var(--glass-border)' }}>
+                    <div className="reveal-up" style={{ background: 'rgba(255, 255, 255,0.02)', padding: '40px', borderRadius: '24px', border: '1px solid var(--glass-border)' }}>
                         <h2 className="section-title" style={{ fontSize: '1.8rem', marginBottom: '20px' }}>Revenue Models of a <span className="accent-text">Cryptocurrency Exchange Platform</span></h2>
                         <p className="section-desc" style={{ maxWidth: '100%', marginBottom: '30px' }}>
                             Are you planning to launch a cryptocurrency exchange often looking for different ways to generate revenue from their trading platform? A well-structured crypto exchange can earn income through trading services, premium features, and transaction processing. By implementing the right revenue models, exchange owners can create multiple income streams while offering valuable services to traders.
@@ -441,7 +441,7 @@ export default function CryptoExchangeDevelopment() {
                             { name: 'Mohammed Isrambi , UAE', text: 'We partnered with ORCLOID to build our NFT marketplace, and the team delivered exactly what we needed. The platform is easy to navigate, supports NFT minting and trading, and performs well even with increasing user activity. Their developers understood our requirements and offered helpful suggestions that improved the final product.' },
                             { name: 'Stephen, Brazil', text: 'They developed a decentralized exchange platform for our project, and we are very satisfied with the outcome. The exchange platform allows users to trade directly from their wallets while maintaining strong security standards. Their team showed strong knowledge of blockchain technology and delivered a reliable trading platform.' }
                         ].map((item, i) => (
-                            <div key={i} className="reveal-up" style={{ padding: '30px', background: 'rgba(255,255,255,0.02)', borderRadius: '16px', border: '1px solid var(--glass-border)' }}>
+                            <div key={i} className="reveal-up" style={{ padding: '30px', background: 'rgba(255, 255, 255,0.02)', borderRadius: '16px', border: '1px solid var(--glass-border)' }}>
                                 <div style={{ display: 'flex', gap: '5px', color: '#eab308', marginBottom: '15px' }}>
                                     {[1,2,3,4,5].map(star => <svg key={star} width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>)}
                                 </div>
@@ -476,11 +476,11 @@ export default function CryptoExchangeDevelopment() {
                             { title: 'Security Tools', items: ['SSL Encryption', 'Multi-Signature Wallets', 'Two-Factor Authentication (2FA)', 'DDoS Protection', 'Firewall Systems'] },
                             { title: 'Payment & Wallet Integration', items: ['MetaMask', 'WalletConnect', 'Coinbase Wallet', 'Trust Wallet', 'Stripe / Fiat Gateway APIs'] }
                         ].map((category, i) => (
-                            <div key={i} className="reveal-up" style={{ padding: '24px', background: 'rgba(2, 8, 23, 0.4)', borderRadius: '16px', border: '1px solid var(--glass-border)' }}>
+                            <div key={i} className="reveal-up" style={{ padding: '24px', background: 'rgba(0, 0, 0, 0.4)', borderRadius: '16px', border: '1px solid var(--glass-border)' }}>
                                 <h3 style={{ fontSize: '1.2rem', marginBottom: '16px', color: 'var(--teal)' }}>{category.title}</h3>
                                 <div style={{ display: 'flex', flexWrap: 'wrap', gap: '8px' }}>
                                     {category.items.map((tech, j) => (
-                                        <span key={j} style={{ padding: '6px 12px', background: 'rgba(255,255,255,0.05)', borderRadius: '6px', fontSize: '0.85rem', color: 'var(--silver)' }}>{tech}</span>
+                                        <span key={j} style={{ padding: '6px 12px', background: 'rgba(255, 255, 255,0.05)', borderRadius: '6px', fontSize: '0.85rem', color: 'var(--silver)' }}>{tech}</span>
                                     ))}
                                 </div>
                             </div>
@@ -539,7 +539,7 @@ export default function CryptoExchangeDevelopment() {
                             { q: '4. How much does it cost to launch a cryptocurrency exchange?', a: 'The cost to launch a crypto exchange ranges from $15,000 to $30,000+, depending on platform type, tech stack, and features.\n\nTypical cost factors include:\n- Platform design and user interface\n- Wallet integration and KYC verification\n- Liquidity setup and trading engine\n- Hosting, server infrastructure, and ongoing maintenance' },
                             { q: '5. How much traffic can a crypto exchange get in its first month?', a: 'The number of visitors a new crypto exchange receives in its first month depends on marketing efforts, SEO, and community engagement. With strong pre-launch promotion and social media campaigns, a crypto exchange can attract 1,000 to 10,000+ visitors in the first month. Some platforms even reach 5,000+ users in the first week, while exchanges with limited promotion may see fewer than 100 visitors initially.' }
                         ].map((faq, i) => (
-                            <div key={i} className="reveal-up" style={{ background: 'rgba(255,255,255,0.02)', padding: '24px', borderRadius: '16px', border: '1px solid var(--glass-border)' }}>
+                            <div key={i} className="reveal-up" style={{ background: 'rgba(255, 255, 255,0.02)', padding: '24px', borderRadius: '16px', border: '1px solid var(--glass-border)' }}>
                                 <h3 style={{ fontSize: '1.15rem', color: 'var(--white)', marginBottom: '12px' }}>{faq.q}</h3>
                                 {faq.a.split('\n').map((paragraph, idx) => (
                                     <p key={idx} style={{ color: 'var(--silver)', fontSize: '0.95rem', lineHeight: '1.6', marginBottom: idx < faq.a.split('\n').length - 1 ? '10px' : '0' }}>

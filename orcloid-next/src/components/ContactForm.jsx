@@ -49,14 +49,10 @@ export default function ContactForm() {
 
     if (status === 'success') {
         return (
-            <div className="reveal-up" style={{ textAlign: 'center', padding: '40px', background: 'var(--bg-deep)', borderRadius: '16px', border: '1px solid var(--teal)' }}>
-                <h3 style={{ color: 'var(--teal)', marginBottom: '10px' }}>Message Sent!</h3>
-                <p style={{ color: 'var(--white)' }}>Thank you for reaching out. Our team will get back to you shortly.</p>
-                <button
-                    onClick={() => setStatus('idle')}
-                    className="btn-secondary"
-                    style={{ marginTop: '20px' }}
-                >
+            <div className="cf-success">
+                <h3>Message Sent!</h3>
+                <p>Thank you for reaching out. Our team will get back to you shortly.</p>
+                <button type="button" onClick={() => setStatus('idle')} className="cf-submit cf-submit-alt">
                     Send Another Message
                 </button>
             </div>
@@ -64,8 +60,8 @@ export default function ContactForm() {
     }
 
     return (
-        <form onSubmit={handleSubmit} className="reveal-up" style={{ display: 'flex', flexDirection: 'column', gap: '20px' }}>
-            {/* Honeypot field — hidden from real users, bots will fill it */}
+        <form onSubmit={handleSubmit} className="cf" noValidate={false}>
+            {/* Honeypot field: hidden from real users, bots will fill it */}
             <input
                 type="text"
                 name="website"
@@ -76,56 +72,71 @@ export default function ContactForm() {
                 aria-hidden="true"
                 style={{ position: 'absolute', left: '-9999px', width: '1px', height: '1px', overflow: 'hidden', opacity: 0, pointerEvents: 'none' }}
             />
-            <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '20px' }}>
+            <div className="cf-row">
+                <div className="cf-field">
+                    <label htmlFor="cf-first">First Name</label>
+                    <input
+                        id="cf-first"
+                        type="text"
+                        name="firstName"
+                        placeholder="John"
+                        autoComplete="given-name"
+                        value={formData.firstName}
+                        onChange={handleChange}
+                        required
+                    />
+                </div>
+                <div className="cf-field">
+                    <label htmlFor="cf-last">Last Name</label>
+                    <input
+                        id="cf-last"
+                        type="text"
+                        name="lastName"
+                        placeholder="Doe"
+                        autoComplete="family-name"
+                        value={formData.lastName}
+                        onChange={handleChange}
+                        required
+                    />
+                </div>
+            </div>
+
+            <div className="cf-field">
+                <label htmlFor="cf-email">Email Address</label>
                 <input
-                    type="text"
-                    name="firstName"
-                    placeholder="First Name"
-                    value={formData.firstName}
+                    id="cf-email"
+                    type="email"
+                    name="email"
+                    placeholder="you@company.com"
+                    autoComplete="email"
+                    value={formData.email}
                     onChange={handleChange}
                     required
-                    style={{ width: '100%', padding: '16px', borderRadius: '8px', background: 'var(--bg-deep)', border: '1px solid var(--glass-border)', color: 'var(--white)' }}
-                />
-                <input
-                    type="text"
-                    name="lastName"
-                    placeholder="Last Name"
-                    value={formData.lastName}
-                    onChange={handleChange}
-                    required
-                    style={{ width: '100%', padding: '16px', borderRadius: '8px', background: 'var(--bg-deep)', border: '1px solid var(--glass-border)', color: 'var(--white)' }}
                 />
             </div>
-            <input
-                type="email"
-                name="email"
-                placeholder="Email Address"
-                value={formData.email}
-                onChange={handleChange}
-                required
-                style={{ width: '100%', padding: '16px', borderRadius: '8px', background: 'var(--bg-deep)', border: '1px solid var(--glass-border)', color: 'var(--white)' }}
-            />
-            <textarea
-                name="message"
-                placeholder="Your Message"
-                rows="5"
-                value={formData.message}
-                onChange={handleChange}
-                required
-                style={{ width: '100%', padding: '16px', borderRadius: '8px', background: 'var(--bg-deep)', border: '1px solid var(--glass-border)', color: 'var(--white)', resize: 'vertical' }}
-            ></textarea>
+
+            <div className="cf-field">
+                <label htmlFor="cf-message">Your Message</label>
+                <textarea
+                    id="cf-message"
+                    name="message"
+                    placeholder="Tell us about your project"
+                    rows="5"
+                    value={formData.message}
+                    onChange={handleChange}
+                    required
+                ></textarea>
+            </div>
 
             {status === 'error' && (
-                <p style={{ color: '#ef4444', fontSize: '0.9rem' }}>{errorMessage}</p>
+                <p className="cf-error" role="alert">{errorMessage}</p>
             )}
 
-            <button
-                type="submit"
-                disabled={status === 'loading'}
-                className="btn-primary btn-large"
-                style={{ width: '100%', border: 'none', cursor: status === 'loading' ? 'not-allowed' : 'pointer', justifySelf: 'center', margin: '20px auto 0', opacity: status === 'loading' ? 0.7 : 1 }}
-            >
-                {status === 'loading' ? 'Sending...' : 'Send Message'}
+            <button type="submit" disabled={status === 'loading'} className="cf-submit">
+                <span>{status === 'loading' ? 'Sending...' : 'Send Message'}</span>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                    <path d="M5 12h14M12 5l7 7-7 7" />
+                </svg>
             </button>
         </form>
     );

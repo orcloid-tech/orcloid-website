@@ -346,7 +346,7 @@ export default function AiAgentDevelopment() {
                                     </div>
                                 </div>
 
-                                <div style={{ marginTop: '40px', padding: '30px', background: 'rgba(255,255,255,0.03)', borderRadius: '20px' }}>
+                                <div style={{ marginTop: '40px', padding: '30px', background: 'rgba(255, 255, 255,0.03)', borderRadius: '20px' }}>
                                     <h4 style={{ color: 'var(--white)', marginBottom: '20px', textAlign: 'center' }}>Results Delivered</h4>
                                     <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(280px, 1fr))', gap: '20px' }}>
                                         {[
@@ -356,7 +356,7 @@ export default function AiAgentDevelopment() {
                                             'Decreased manual workload significantly',
                                             'Better data consistency across systems'
                                         ].map((stat, i) => (
-                                            <div key={i} style={{ display: 'flex', alignItems: 'center', gap: '15px', padding: '15px', background: 'rgba(255,255,255,0.02)', borderRadius: '12px', border: '1px solid rgba(255,255,255,0.05)' }}>
+                                            <div key={i} style={{ display: 'flex', alignItems: 'center', gap: '15px', padding: '15px', background: 'rgba(255, 255, 255,0.02)', borderRadius: '12px', border: '1px solid rgba(255, 255, 255,0.05)' }}>
                                                 <div style={{ minWidth: '32px', height: '32px', background: 'var(--teal-dim)', borderRadius: '50%', display: 'flex', alignItems: 'center', justifyContent: 'center', color: 'var(--teal)' }}>
                                                     <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="3" strokeLinecap="round" strokeLinejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
                                                 </div>

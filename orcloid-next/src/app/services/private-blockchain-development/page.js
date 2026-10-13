@@ -152,7 +152,7 @@ export default function PrivateBlockchainDevelopment() {
                     </div>
                     <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(300px, 1fr))', gap: '30px', marginTop: '60px' }}>
                         {blockchainServices.map((svc, i) => (
-                            <div key={i} className="service-card reveal-up" style={{ padding: '30px', background: 'rgba(255,255,255,0.02)', borderRadius: '16px', border: '1px solid var(--glass-border)' }}>
+                            <div key={i} className="service-card reveal-up" style={{ padding: '30px', background: 'rgba(255, 255, 255,0.02)', borderRadius: '16px', border: '1px solid var(--glass-border)' }}>
                                 <h3 style={{ fontSize: '1.25rem', marginBottom: '15px', color: 'var(--white)' }}>{svc.title}</h3>
                                 <p style={{ color: 'var(--silver)', fontSize: '0.95rem', lineHeight: '1.6' }}>{svc.desc}</p>
                             </div>
@@ -173,7 +173,7 @@ export default function PrivateBlockchainDevelopment() {
                     </div>
 
                     <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(320px, 1fr))', gap: '40px', marginTop: '60px' }}>
-                        <div className="reveal-up" style={{ background: 'rgba(2, 8, 23, 0.5)', padding: '40px', borderRadius: '24px', border: '1px solid var(--glass-border)' }}>
+                        <div className="reveal-up" style={{ background: 'rgba(0, 0, 0, 0.5)', padding: '40px', borderRadius: '24px', border: '1px solid var(--glass-border)' }}>
                             <div style={{ width: '60px', height: '60px', borderRadius: '16px', background: 'var(--teal-dim)', display: 'flex', alignItems: 'center', justifyContent: 'center', marginBottom: '24px' }}>
                                 <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="var(--teal)" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg>
                             </div>
@@ -188,7 +188,7 @@ export default function PrivateBlockchainDevelopment() {
                             </ul>
                         </div>
                         
-                        <div className="reveal-up" style={{ background: 'rgba(2, 8, 23, 0.5)', padding: '40px', borderRadius: '24px', border: '1px solid var(--glass-border)', transitionDelay: '100ms' }}>
+                        <div className="reveal-up" style={{ background: 'rgba(0, 0, 0, 0.5)', padding: '40px', borderRadius: '24px', border: '1px solid var(--glass-border)', transitionDelay: '100ms' }}>
                             <div style={{ width: '60px', height: '60px', borderRadius: '16px', background: 'var(--blue-dim)', display: 'flex', alignItems: 'center', justifyContent: 'center', marginBottom: '24px' }}>
                                 <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="var(--blue)" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
                             </div>
@@ -203,7 +203,7 @@ export default function PrivateBlockchainDevelopment() {
                             </ul>
                         </div>
 
-                        <div className="reveal-up" style={{ background: 'rgba(2, 8, 23, 0.5)', padding: '40px', borderRadius: '24px', border: '1px solid var(--glass-border)', transitionDelay: '200ms' }}>
+                        <div className="reveal-up" style={{ background: 'rgba(0, 0, 0, 0.5)', padding: '40px', borderRadius: '24px', border: '1px solid var(--glass-border)', transitionDelay: '200ms' }}>
                             <div style={{ width: '60px', height: '60px', borderRadius: '16px', background: 'rgba(234, 179, 8, 0.15)', display: 'flex', alignItems: 'center', justifyContent: 'center', marginBottom: '24px' }}>
                                 <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#eab308" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
                             </div>
@@ -233,7 +233,7 @@ export default function PrivateBlockchainDevelopment() {
                     </div>
 
                     <div style={{ display: 'flex', flexDirection: 'column', gap: '40px', marginTop: '60px' }}>
-                        <div className="reveal-up" style={{ padding: '30px', background: 'rgba(255,255,255,0.02)', borderRadius: '16px', border: '1px solid var(--glass-border)' }}>
+                        <div className="reveal-up" style={{ padding: '30px', background: 'rgba(255, 255, 255,0.02)', borderRadius: '16px', border: '1px solid var(--glass-border)' }}>
                             <h3 style={{ fontSize: '1.5rem', marginBottom: '15px', color: 'var(--white)' }}>Node Operations & Governance Frameworks</h3>
                             <p style={{ color: 'var(--silver)', marginBottom: '15px' }}>We develop and manage the node infrastructure that forms the backbone of your private network, with clear rules for network participation.</p>
                             <ul style={{ listStyle: 'square', paddingLeft: '20px', color: 'var(--teal)', display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(280px, 1fr))', gap: '10px' }}>
@@ -245,7 +245,7 @@ export default function PrivateBlockchainDevelopment() {
                             </ul>
                         </div>
 
-                        <div className="reveal-up" style={{ padding: '30px', background: 'rgba(255,255,255,0.02)', borderRadius: '16px', border: '1px solid var(--glass-border)' }}>
+                        <div className="reveal-up" style={{ padding: '30px', background: 'rgba(255, 255, 255,0.02)', borderRadius: '16px', border: '1px solid var(--glass-border)' }}>
                             <h3 style={{ fontSize: '1.5rem', marginBottom: '15px', color: 'var(--white)' }}>Identity & Permissioning Gateways</h3>
                             <p style={{ color: 'var(--silver)', marginBottom: '15px' }}>Our permissioning solutions ensure that your private blockchain remains exclusive and secure.</p>
                             <ul style={{ listStyle: 'square', paddingLeft: '20px', color: 'var(--teal)', display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(280px, 1fr))', gap: '10px' }}>
@@ -257,7 +257,7 @@ export default function PrivateBlockchainDevelopment() {
                             </ul>
                         </div>
 
-                        <div className="reveal-up" style={{ padding: '30px', background: 'rgba(255,255,255,0.02)', borderRadius: '16px', border: '1px solid var(--glass-border)' }}>
+                        <div className="reveal-up" style={{ padding: '30px', background: 'rgba(255, 255, 255,0.02)', borderRadius: '16px', border: '1px solid var(--glass-border)' }}>
                             <h3 style={{ fontSize: '1.5rem', marginBottom: '15px', color: 'var(--white)' }}>Private Smart Contract Engineering</h3>
                             <p style={{ color: 'var(--silver)', marginBottom: '15px' }}>We write the logic that automates your unique business processes while keeping the data private.</p>
                             <ul style={{ listStyle: 'square', paddingLeft: '20px', color: 'var(--teal)', display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(280px, 1fr))', gap: '10px' }}>
@@ -269,7 +269,7 @@ export default function PrivateBlockchainDevelopment() {
                             </ul>
                         </div>
 
-                        <div className="reveal-up" style={{ padding: '30px', background: 'rgba(255,255,255,0.02)', borderRadius: '16px', border: '1px solid var(--glass-border)' }}>
+                        <div className="reveal-up" style={{ padding: '30px', background: 'rgba(255, 255, 255,0.02)', borderRadius: '16px', border: '1px solid var(--glass-border)' }}>
                             <h3 style={{ fontSize: '1.5rem', marginBottom: '15px', color: 'var(--white)' }}>Enterprise Connectivity Tools</h3>
                             <p style={{ color: 'var(--silver)', marginBottom: '15px' }}>We bridge the gap between your blockchain and your existing enterprise IT landscape.</p>
                             <ul style={{ listStyle: 'square', paddingLeft: '20px', color: 'var(--blue)', display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(280px, 1fr))', gap: '10px' }}>
@@ -387,7 +387,7 @@ export default function PrivateBlockchainDevelopment() {
                         </Link>
                     </div>
 
-                    <div className="reveal-up" style={{ background: 'rgba(255,255,255,0.02)', padding: '40px', borderRadius: '24px', border: '1px solid var(--glass-border)' }}>
+                    <div className="reveal-up" style={{ background: 'rgba(255, 255, 255,0.02)', padding: '40px', borderRadius: '24px', border: '1px solid var(--glass-border)' }}>
                         <h2 className="section-title" style={{ fontSize: '1.8rem', marginBottom: '20px' }}>Efficiency Models of a <span className="accent-text">Private Blockchain Network</span></h2>
                         <p className="section-desc" style={{ maxWidth: '100%', marginBottom: '30px' }}>
                             Private blockchains don\'t just generate revenue—they create massive value through cost reduction and operational excellence. By implementing the right efficiency models, organizations can achieve a high ROI on their blockchain investment.
@@ -440,7 +440,7 @@ export default function PrivateBlockchainDevelopment() {
                             { name: 'David Schmidt, Fintech Consultant', text: 'Building a private settlement layer for our banking consortium was a high-stakes project. ORCLOID delivered a secure Quorum-based network that handled our transaction volume flawlessly. Their focus on multi-signature security and private transaction support gave our stakeholders the confidence they needed to go live.' },
                             { name: 'Elena Rossi, Operations Manager', text: 'The white label private blockchain from ORCLOID allowed us to launch our internal resource tracking system months ahead of schedule. The admin dashboard is intuitive, and our team adapted to the new system quickly. Their continued support has been vital as we scale the network across more departments.' }
                         ].map((item, i) => (
-                            <div key={i} className="reveal-up" style={{ padding: '30px', background: 'rgba(255,255,255,0.02)', borderRadius: '16px', border: '1px solid var(--glass-border)' }}>
+                            <div key={i} className="reveal-up" style={{ padding: '30px', background: 'rgba(255, 255, 255,0.02)', borderRadius: '16px', border: '1px solid var(--glass-border)' }}>
                                 <div style={{ display: 'flex', gap: '5px', color: '#eab308', marginBottom: '15px' }}>
                                     {[1,2,3,4,5].map(star => <svg key={star} width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>)}
                                 </div>
@@ -475,11 +475,11 @@ export default function PrivateBlockchainDevelopment() {
                             { title: 'Enterprise Integration', items: ['RESTful APIs', 'gRPC', 'Custom Middleware', 'Kafka / RabbitMQ', 'Webhooks'] },
                             { title: 'Storage & Databases', items: ['CouchDB', 'LevelDB', 'PostgreSQL', 'IPFS (Private)'] }
                         ].map((category, i) => (
-                            <div key={i} className="reveal-up" style={{ padding: '24px', background: 'rgba(2, 8, 23, 0.4)', borderRadius: '16px', border: '1px solid var(--glass-border)' }}>
+                            <div key={i} className="reveal-up" style={{ padding: '24px', background: 'rgba(0, 0, 0, 0.4)', borderRadius: '16px', border: '1px solid var(--glass-border)' }}>
                                 <h3 style={{ fontSize: '1.2rem', marginBottom: '16px', color: 'var(--teal)' }}>{category.title}</h3>
                                 <div style={{ display: 'flex', flexWrap: 'wrap', gap: '8px' }}>
                                     {category.items.map((tech, j) => (
-                                        <span key={j} style={{ padding: '6px 12px', background: 'rgba(255,255,255,0.05)', borderRadius: '6px', fontSize: '0.85rem', color: 'var(--silver)' }}>{tech}</span>
+                                        <span key={j} style={{ padding: '6px 12px', background: 'rgba(255, 255, 255,0.05)', borderRadius: '6px', fontSize: '0.85rem', color: 'var(--silver)' }}>{tech}</span>
                                     ))}
                                 </div>
                             </div>
@@ -537,7 +537,7 @@ export default function PrivateBlockchainDevelopment() {
                             { q: '4. How long does it take to deploy a private blockchain network?', a: 'A standard Proof of Concept (PoC) can be deployed in 4–6 weeks. A full production-ready private network with custom smart contracts and integration with legacy systems typically takes 3–5 months, depending on the complexity of the business logic and the number of participating nodes.' },
                             { q: '5. Is private blockchain truly secure?', a: 'Yes, because it is permissioned, the attack surface is much smaller than public networks. However, security in private blockchain depends on proper configuration of node permissions, encrypted communication between nodes, and secure smart contract engineering. We conduct rigorous security audits and pen-testing on every network we deploy to ensure enterprise-grade protection.' }
                         ].map((faq, i) => (
-                            <div key={i} className="reveal-up" style={{ background: 'rgba(255,255,255,0.02)', padding: '24px', borderRadius: '16px', border: '1px solid var(--glass-border)' }}>
+                            <div key={i} className="reveal-up" style={{ background: 'rgba(255, 255, 255,0.02)', padding: '24px', borderRadius: '16px', border: '1px solid var(--glass-border)' }}>
                                 <h3 style={{ fontSize: '1.15rem', color: 'var(--white)', marginBottom: '12px' }}>{faq.q}</h3>
                                 {faq.a.split('\n').map((paragraph, idx) => (
                                     <p key={idx} style={{ color: 'var(--silver)', fontSize: '0.95rem', lineHeight: '1.6', marginBottom: idx < faq.a.split('\n').length - 1 ? '10px' : '0' }}>

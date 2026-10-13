@@ -10,14 +10,71 @@ export default function MouseGlow() {
     const [hidden, setHidden] = useState(false);
     // CSS-driven visual state
     const [hoverState, setHoverState] = useState(false);
+    // true while the pointer is over a dark or burgundy background
+    const [onDark, setOnDark] = useState(false);
+    const onDarkRef = useRef(false);
+    const lastCheck = useRef(0);
 
     useEffect(() => {
         if (typeof window === 'undefined' || window.matchMedia('(pointer: coarse)').matches) return;
+
+        // relative luminance of an rgb()/rgba() colour string, or null if transparent
+        const luminanceOf = (css) => {
+            const m = css.match(/rgba?(([^)]+))/);
+            if (!m) return null;
+            const parts = m[1].split(/[ ,/]+/).filter(Boolean).map(Number);
+            const [r, g, b] = parts;
+            const a = parts.length > 3 ? parts[3] : 1;
+            if (a < 0.5) return null;
+            const lin = (v) => {
+                const c = v / 255;
+                return c <= 0.03928 ? c / 12.92 : Math.pow((c + 0.055) / 1.055, 2.4);
+            };
+            return 0.2126 * lin(r) + 0.7152 * lin(g) + 0.0722 * lin(b);
+        };
+
+        // average luminance of the colours in a gradient string
+        const gradientLuminance = (css) => {
+            const colors = css.match(/rgba?([^)]+)/g);
+            if (!colors) return null;
+            const values = colors.map(luminanceOf).filter((v) => v !== null);
+            if (!values.length) return null;
+            return values.reduce((sum, v) => sum + v, 0) / values.length;
+        };
+
+        // walk up from the element under the pointer to the first real background
+        const isDarkAt = (x, y) => {
+            let el = document.elementFromPoint(x, y);
+            while (el && el !== document.documentElement) {
+                const cs = getComputedStyle(el);
+                if (cs.backgroundImage && cs.backgroundImage.includes('gradient')) {
+                    const g = gradientLuminance(cs.backgroundImage);
+                    if (g !== null) return g < 0.2;
+                }
+                const lum = luminanceOf(cs.backgroundColor);
+                if (lum !== null) return lum < 0.2;
+                el = el.parentElement;
+            }
+            const bodyLum = luminanceOf(getComputedStyle(document.body).backgroundColor);
+            return bodyLum !== null ? bodyLum < 0.2 : false;
+        };
+
+        const updateTone = (x, y) => {
+            const now = performance.now();
+            if (now - lastCheck.current < 60) return; // throttle
+            lastCheck.current = now;
+            const dark = isDarkAt(x, y);
+            if (dark !== onDarkRef.current) {
+                onDarkRef.current = dark;
+                setOnDark(dark);
+            }
+        };
 
         const onMouseMove = (e) => {
             pos.current.mx = e.clientX;
             pos.current.my = e.clientY;
             setHidden(false);
+            updateTone(e.clientX, e.clientY);
 
             // Instant Dot Update
             if (dotRef.current) {
@@ -51,7 +108,10 @@ export default function MouseGlow() {
         const observer = new MutationObserver(attachHover);
         observer.observe(document.body, { childList: true, subtree: true });
 
+        const onScroll = () => updateTone(pos.current.mx, pos.current.my);
+
         window.addEventListener('mousemove', onMouseMove);
+        window.addEventListener('scroll', onScroll, { passive: true });
         document.addEventListener('mouseleave', onWindowLeave);
         document.addEventListener('mouseenter', onWindowEnter);
 
@@ -72,6 +132,7 @@ export default function MouseGlow() {
 
         return () => {
             window.removeEventListener('mousemove', onMouseMove);
+            window.removeEventListener('scroll', onScroll);
             document.removeEventListener('mouseleave', onWindowLeave);
             document.removeEventListener('mouseenter', onWindowEnter);
             cancelAnimationFrame(frameId);
@@ -100,16 +161,16 @@ export default function MouseGlow() {
                 .cursor-dot {
                     width: 8px;
                     height: 8px;
-                    background: #2DD4BF;
+                    background: #6d001a;
                     border-radius: 50%;
-                    box-shadow: 0 0 10px #2DD4BF;
+                    box-shadow: 0 0 10px #6d001a;
                     opacity: 1;
                 }
 
                 .cursor-ring {
                     width: 32px;
                     height: 32px;
-                    border: 1px solid rgba(45, 212, 191, 0.4);
+                    border: 1px solid rgba(109, 0, 26, 0.4);
                     border-radius: 50%;
                     transition: border-color 0.2s, background 0.2s; 
                     box-sizing: border-box;
@@ -118,8 +179,28 @@ export default function MouseGlow() {
                 /* Visual change on hover */
                 .ring-active {
                     border-color: transparent;
-                    background: rgba(45, 212, 191, 0.15);
-                    box-shadow: 0 0 20px rgba(45, 212, 191, 0.1);
+                    background: rgba(109, 0, 26, 0.15);
+                    box-shadow: 0 0 20px rgba(109, 0, 26, 0.1);
+                }
+
+                /* White cursor over black / burgundy backgrounds */
+                .cursor-dot.on-dark {
+                    background: #ffffff;
+                    box-shadow: 0 0 10px rgba(255, 255, 255, 0.8);
+                }
+
+                .cursor-ring.on-dark {
+                    border-color: rgba(255, 255, 255, 0.6);
+                }
+
+                .cursor-ring.on-dark.ring-active {
+                    border-color: transparent;
+                    background: rgba(255, 255, 255, 0.18);
+                    box-shadow: 0 0 20px rgba(255, 255, 255, 0.15);
+                }
+
+                .cursor-dot, .cursor-ring {
+                    transition: background 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
                 }
 
                 /* Hidden State */
@@ -133,11 +214,11 @@ export default function MouseGlow() {
 
             <div
                 ref={dotRef}
-                className={`cursor-dot ${hidden ? 'hidden' : ''}`}
+                className={`cursor-dot ${hidden ? 'hidden' : ''} ${onDark ? 'on-dark' : ''}`}
             />
             <div
                 ref={ringRef}
-                className={`cursor-ring ${hidden ? 'hidden' : ''} ${hoverState ? 'ring-active' : ''}`}
+                className={`cursor-ring ${hidden ? 'hidden' : ''} ${hoverState ? 'ring-active' : ''} ${onDark ? 'on-dark' : ''}`}
             />
         </>
     );

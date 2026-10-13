@@ -176,8 +176,7 @@ export default function Navbar() {
         <nav id="navbar" className={`navbar${scrolled ? ' scrolled' : ''}`}>
             <div className="nav-inner">
                 <Link href="/#hero" className="nav-logo" id="nav-logo" onClick={(e) => handleNavClick(e, '#hero')}>
-                    <Image src="/logo.png" alt="ORCLOID" className="nav-logo-img light-theme-logo" width={42} height={42} />
-                    <Image src="/logo.png" alt="ORCLOID" className="nav-logo-img dark-theme-logo" width={42} height={42} />
+                    <Image src="/orcloid-emblem.png" alt="ORCLOID" className="nav-logo-img" width={42} height={42} />
                     <span className="logo-text">ORCLOID</span>
                 </Link>
 

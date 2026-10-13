@@ -1,23 +1,25 @@
+import Image from 'next/image';
+
 export default function TrustedSection() {
     return (
         <section id="trusted" className="trusted-section">
             <div className="container">
-                <div className="section-header reveal-up split-header">
-                    <div className="header-left">
-                        <span className="section-tag">Who We Are</span>
-                        <h2 className="section-title">Your Globally Trusted Partner in <br /><span className="accent-text">AI Development</span> for <br />Smart Businesses</h2>
+                <div className="about-intro reveal-up">
+                    <div className="about-intro-left">
+                        <span className="about-eyebrow">Who We Are</span>
+                        <h2 className="about-title">Your Globally Trusted Partner in <span className="about-accent">AI Development</span> for Smart Businesses</h2>
                     </div>
-                    <div className="header-right">
-                        <p className="section-desc">
+                    <div className="about-intro-right">
+                        <p className="about-lead">
                             At ORCLOID, we help businesses unlock the real value of artificial intelligence through practical and results-focused solutions. Our team collaborates closely with organizations to understand their objectives and deliver AI systems that improve efficiency and support smarter decision-making.
                         </p>
-                        <p className="section-desc" style={{ marginTop: '1.2rem' }}>
+                        <p className="about-copy">
                             From strategy planning to full-scale deployment, we manage the complete AI development lifecycle with clarity and accountability, helping companies grow confidently in today’s competitive market.
                         </p>
                     </div>
                 </div>
 
-                <div className="trusted-block reveal-up" id="trusted-ecosystems">
+                <div className="trusted-block trusted-block-reverse reveal-up" id="trusted-ecosystems">
                     <div className="trusted-block-content">
                         <div className="block-accent-tag">Market Perspective</div>
                         <h3>The Strategic Advantage of AI-First Operations</h3>
@@ -39,15 +41,13 @@ export default function TrustedSection() {
 
                     <div className="trusted-block-visual">
                         <div className="visual-glow-ring"></div>
-                        <img
-                            src="/ai-brain-network.png"
-                            alt="AI Brain Network"
+                        <Image
+                            src="/ai-industry-network-brain.png"
+                            alt="AI brain connected to industries: finance, transport, healthcare, manufacturing, retail, automotive, energy and education"
                             className="trusted-brain-img trusted-img-dark"
-                        />
-                        <img
-                            src="/ai-brain-network-light.png"
-                            alt="AI Brain Network"
-                            className="trusted-brain-img trusted-img-light"
+                            width={1254}
+                            height={1254}
+                            sizes="(max-width: 900px) 90vw, 520px"
                         />
 
 
