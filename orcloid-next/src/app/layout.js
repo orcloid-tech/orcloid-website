@@ -1,22 +1,41 @@
-import { Plus_Jakarta_Sans, Inter } from 'next/font/google';
+import { Instrument_Sans, Instrument_Serif, JetBrains_Mono } from 'next/font/google';
 import Script from 'next/script';
 import { Toaster } from 'react-hot-toast';
+import SmoothScroll from '@/components/SmoothScroll';
+import SceneCanvas from '@/components/fx/SceneCanvas';
+import Cursor from '@/components/fx/Cursor';
+import 'lenis/dist/lenis.css';
 import './globals.css';
+import './brand.css';
+import './fx.css';
 
-// Headings: Plus Jakarta Sans. Body text: Inter. Everything reads these two CSS variables.
-const display = Plus_Jakarta_Sans({
+// Instrument Sans for headings and body, Instrument Serif (italic) for accent words,
+// JetBrains Mono for small labels and index numbers.
+const sans = Instrument_Sans({
   subsets: ['latin'],
-  variable: '--font-display',
-  weight: ['400', '500', '600', '700', '800'],
-  display: 'swap',
-});
-
-const body = Inter({
-  subsets: ['latin'],
-  variable: '--font-body',
+  variable: '--font-sans',
   weight: ['400', '500', '600', '700'],
   display: 'swap',
 });
+
+const serif = Instrument_Serif({
+  subsets: ['latin'],
+  variable: '--font-serif',
+  weight: '400',
+  style: ['normal', 'italic'],
+  display: 'swap',
+});
+
+const mono = JetBrains_Mono({
+  subsets: ['latin'],
+  variable: '--font-mono',
+  weight: ['400', '500'],
+  display: 'swap',
+});
+
+// Runs before paint: applies the saved theme (no flash) and turns on entrance animations
+// only when the visitor has not asked for reduced motion.
+const bootScript = `(function(){try{var d=document.documentElement;var t=localStorage.getItem('orcloid-theme');if(t!=='dark'&&t!=='light'){t='light';}d.setAttribute('data-theme',t);if(!window.matchMedia('(prefers-reduced-motion: reduce)').matches){d.classList.add('o-motion');if(sessionStorage.getItem('orcloid-intro')){d.classList.add('o-seen');}}}catch(e){}})();`;
 
 export const metadata = {
   metadataBase: new URL("https://orcloid.com"),
@@ -41,6 +60,7 @@ export const metadata = {
     siteName: "Orcloid Technologies",
     locale: "en_IN",
     type: "website",
+    images: [{ url: "/brand/og-image.jpg", width: 1200, height: 630, alt: "Orcloid Technologies" }],
   },
   alternates: {
     canonical: "/",
@@ -53,8 +73,17 @@ export const metadata = {
 
 export default function RootLayout({ children }) {
   return (
-    <html lang="en" data-theme="light" data-scroll-behavior="smooth" className={`${display.variable} ${body.variable}`}>
+    <html lang="en" data-theme="light" suppressHydrationWarning className={`${sans.variable} ${serif.variable} ${mono.variable}`}>
+      <head>
+        <script dangerouslySetInnerHTML={{ __html: bootScript }} />
+        <noscript>
+          <style>{`html.o-motion [data-reveal],html.o-motion [data-split],html.o-motion [data-clip]{visibility:visible!important;opacity:1!important}`}</style>
+        </noscript>
+      </head>
       <body>
+        <SmoothScroll />
+        <SceneCanvas />
+        <Cursor />
         {/* Google Analytics */}
         <Script
           strategy="afterInteractive"

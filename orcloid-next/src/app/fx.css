@@ -1,0 +1,383 @@
+/* ====================================================================
+   ORCLOID — effects layer: WebGL canvas, cursor, page curtain, HUD,
+   3D tilt, manifesto zoom. Site-wide.
+   ==================================================================== */
+
+/* The canvas sits behind all content (z-index -1 paints above the page
+   background but under every section), so sections with their own
+   background cover it and transparent ones let it through. */
+.o-fx {
+  position: fixed;
+  inset: 0;
+  width: 100vw;
+  height: 100vh;
+  z-index: -1;
+  pointer-events: none;
+  display: block;
+}
+
+/* ------------------------------------------------------------------
+   Cursor
+   ------------------------------------------------------------------ */
+.o-cursor-ring,
+.o-cursor-dot {
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 4000;
+  pointer-events: none;
+  border-radius: 50%;
+  opacity: 0;
+  transition: opacity .3s ease;
+}
+
+.o-cursor-ring.is-on,
+.o-cursor-dot.is-on { opacity: 1; }
+
+.o-cursor-dot {
+  width: 6px;
+  height: 6px;
+  margin: -3px 0 0 -3px;
+  background: var(--o-blue);
+}
+
+.o-cursor-ring {
+  width: 40px;
+  height: 40px;
+  margin: -20px 0 0 -20px;
+  border: 1px solid color-mix(in srgb, var(--o-blue) 70%, transparent);
+  display: grid;
+  place-items: center;
+  transition: opacity .3s ease, width .45s var(--o-ease), height .45s var(--o-ease), margin .45s var(--o-ease), background-color .35s, border-color .35s;
+}
+
+.o-cursor-ring.is-hover {
+  width: 64px;
+  height: 64px;
+  margin: -32px 0 0 -32px;
+  background: color-mix(in srgb, var(--o-blue) 12%, transparent);
+  border-color: var(--o-blue);
+}
+
+.o-cursor-ring.has-label {
+  width: 86px;
+  height: 86px;
+  margin: -43px 0 0 -43px;
+  background: var(--o-blue);
+  border-color: var(--o-blue);
+}
+
+.o-cursor-ring.has-label::after {
+  content: attr(data-label);
+  font-family: var(--font-mono), monospace;
+  font-size: 11px;
+  letter-spacing: .1em;
+  text-transform: uppercase;
+  color: #fff;
+}
+
+.o-cursor-ring.is-down { width: 30px; height: 30px; margin: -15px 0 0 -15px; }
+
+@media (pointer: coarse) {
+  .o-cursor-ring, .o-cursor-dot { display: none; }
+}
+
+/* ------------------------------------------------------------------
+   Page curtain (client-side navigation)
+   ------------------------------------------------------------------ */
+.o-curtain {
+  position: fixed;
+  inset: 0;
+  z-index: 2600;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 18px;
+  background:
+    linear-gradient(var(--o-line) 1px, transparent 1px) 0 0 / 64px 64px,
+    linear-gradient(90deg, var(--o-line) 1px, transparent 1px) 0 0 / 64px 64px,
+    var(--o-bg);
+  clip-path: inset(0 0 0 0);
+  overflow: hidden;
+}
+
+.o-curtain img { width: 64px; height: auto; animation: o-curtain-spin 1.2s var(--o-ease) both; }
+
+@keyframes o-curtain-spin {
+  from { transform: rotate(-120deg) scale(.4); opacity: 0; }
+  to { transform: none; opacity: 1; }
+}
+
+.o-curtain-title {
+  font-family: var(--font-mono), monospace;
+  font-size: 13px;
+  letter-spacing: .16em;
+  text-transform: uppercase;
+  color: var(--o-ink);
+}
+
+.o-curtain-bar { width: 160px; height: 1px; background: var(--o-line-2); overflow: hidden; }
+.o-curtain-bar i { display: block; height: 100%; background: var(--o-grad); transform-origin: left; transform: scaleX(0); }
+
+.o-curtain-scan {
+  position: absolute;
+  left: 0;
+  right: 0;
+  height: 120px;
+  top: -120px;
+  background: linear-gradient(180deg, transparent, rgba(29, 107, 243, .16) 80%, rgba(18, 168, 247, .6) 100%);
+  animation: o-scan 1.1s var(--o-ease-io) forwards;
+}
+
+@keyframes o-scan { to { top: 100%; } }
+
+/* ------------------------------------------------------------------
+   Inner pages: GSAP owns the reveal classes; cards get depth
+   ------------------------------------------------------------------ */
+.o-gs.reveal-up,
+.o-gs.reveal-left,
+.o-gs.reveal-right,
+.o-gs.reveal-char { transition: none !important; }
+
+.o-tilt { transform-style: preserve-3d; will-change: transform; }
+
+.o-home .o-tilt::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  pointer-events: none;
+  background: radial-gradient(500px circle at var(--gx, 50%) var(--gy, 50%), rgba(255, 255, 255, .16), transparent 45%);
+  opacity: 0;
+  transition: opacity .4s;
+  z-index: 2;
+}
+
+.o-home .o-tilt:hover::after { opacity: 1; }
+
+/* ------------------------------------------------------------------
+   WebGL on: let the scene show through the home page
+   ------------------------------------------------------------------ */
+.o-webgl .o-home,
+.o-webgl .o-ticker { background: transparent; }
+
+.o-webgl .o-services,
+.o-webgl .o-industries,
+.o-webgl .o-faq {
+  background: color-mix(in srgb, var(--o-bg-soft) 45%, transparent);
+}
+
+.o-webgl .o-svc,
+.o-webgl .o-sol,
+.o-webgl .o-tech-box,
+.o-webgl .o-model {
+  background: color-mix(in srgb, var(--o-surface) 82%, transparent);
+  -webkit-backdrop-filter: blur(10px);
+  backdrop-filter: blur(10px);
+}
+
+.o-webgl .o-svc--end { background: var(--o-grad); -webkit-backdrop-filter: none; backdrop-filter: none; }
+.o-webgl .o-cta { background: rgba(3, 8, 24, .72); }
+.o-webgl .o-cta-bg img { display: none; }
+.o-webgl .o-footer { background: rgba(2, 4, 10, .9); }
+[data-theme="dark"].o-webgl .o-footer { background: rgba(0, 0, 0, .82); }
+
+/* hero: the particles draw the mark, the HTML keeps the instrument overlay */
+.o-webgl .o-orbit-rings,
+.o-webgl .o-orbit-core { display: none; }
+.o-webgl .o-orbit-glow { opacity: .35; }
+
+.o-orbit-frame {
+  position: absolute;
+  inset: 6%;
+  pointer-events: none;
+  font-family: var(--font-mono), monospace;
+  font-size: 10.5px;
+  letter-spacing: .08em;
+  color: var(--o-ink-3);
+}
+
+.o-orbit-frame i {
+  position: absolute;
+  width: 22px;
+  height: 22px;
+  border-color: color-mix(in srgb, var(--o-blue) 65%, transparent);
+  border-style: solid;
+  border-width: 0;
+}
+
+.o-orbit-frame i:nth-child(1) { left: 0; top: 0; border-left-width: 1.5px; border-top-width: 1.5px; }
+.o-orbit-frame i:nth-child(2) { right: 0; top: 0; border-right-width: 1.5px; border-top-width: 1.5px; }
+.o-orbit-frame i:nth-child(3) { left: 0; bottom: 0; border-left-width: 1.5px; border-bottom-width: 1.5px; }
+.o-orbit-frame i:nth-child(4) { right: 0; bottom: 0; border-right-width: 1.5px; border-bottom-width: 1.5px; }
+
+.o-orbit-tag { position: absolute; left: 32px; top: 4px; }
+.o-orbit-tag::before {
+  content: "";
+  display: inline-block;
+  width: 6px;
+  height: 6px;
+  margin-right: 8px;
+  border-radius: 50%;
+  background: #22c55e;
+  box-shadow: 0 0 0 3px rgba(34, 197, 94, .2);
+  animation: o-blink 1.6s steps(2) infinite;
+}
+
+@keyframes o-blink { 50% { opacity: .2; } }
+
+.o-orbit-read { position: absolute; right: 32px; bottom: 4px; white-space: pre; font-variant-numeric: tabular-nums; }
+
+/* ------------------------------------------------------------------
+   Home HUD
+   ------------------------------------------------------------------ */
+.o-hud {
+  position: fixed;
+  inset: 0;
+  z-index: 900;
+  pointer-events: none;
+  font-family: var(--font-mono), monospace;
+  font-size: 10.5px;
+  letter-spacing: .1em;
+  text-transform: uppercase;
+  color: var(--o-ink-3);
+  transition: opacity .5s;
+}
+
+.o-hud.is-end { opacity: 0; }
+
+.o-hud-read {
+  position: absolute;
+  left: 26px;
+  bottom: 24px;
+  display: flex;
+  gap: 16px;
+  align-items: center;
+  padding: 8px 14px;
+  border-radius: 999px;
+  border: 1px solid var(--o-line);
+  background: var(--o-glass);
+  -webkit-backdrop-filter: blur(10px);
+  backdrop-filter: blur(10px);
+}
+
+.o-hud-name { color: var(--o-ink); min-width: 80px; }
+.o-hud-pct b { color: var(--o-accent); font-weight: 500; }
+
+.o-hud-rail {
+  position: absolute;
+  right: 22px;
+  top: 50%;
+  transform: translateY(-50%);
+  display: flex;
+  gap: 10px;
+}
+
+.o-hud-track { position: relative; width: 1px; background: var(--o-line-2); }
+.o-hud-track i { position: absolute; inset: 0; background: var(--o-grad); transform-origin: top; transform: scaleY(0); }
+
+.o-hud-rail ul { display: flex; flex-direction: column; gap: 4px; }
+
+.o-hud-rail button {
+  pointer-events: auto;
+  position: relative;
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  width: 30px;
+  height: 14px;
+  border: 0;
+  background: none;
+  cursor: pointer;
+  padding: 0;
+}
+
+.o-hud-rail button span {
+  display: block;
+  width: 10px;
+  height: 1.5px;
+  background: var(--o-ink-3);
+  opacity: .5;
+  transition: width .5s var(--o-ease), background-color .3s, opacity .3s;
+}
+
+.o-hud-rail li.is-active button span { width: 26px; background: var(--o-blue); opacity: 1; }
+.o-hud-rail button:hover span { width: 20px; opacity: 1; }
+
+.o-hud-rail button::after {
+  content: attr(data-label);
+  position: absolute;
+  right: 38px;
+  white-space: nowrap;
+  font: inherit;
+  color: var(--o-ink);
+  opacity: 0;
+  transform: translateX(6px);
+  transition: opacity .3s, transform .4s var(--o-ease);
+}
+
+.o-hud-rail button:hover::after,
+.o-hud-rail li.is-active button::after { opacity: 1; transform: none; }
+.o-hud-rail li.is-active button::after { color: var(--o-accent); }
+
+@media (max-width: 1100px) {
+  .o-hud { display: none; }
+}
+
+/* ------------------------------------------------------------------
+   Manifesto zoom
+   ------------------------------------------------------------------ */
+.o-zoom { position: relative; overflow: hidden; }
+
+.o-zoom-pin {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  gap: 28px;
+  padding: 0 var(--o-gutter);
+}
+
+.o-zoom-words {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  font-size: clamp(3.4rem, 11.5vw, 11.5rem);
+  line-height: .92;
+  font-weight: 600;
+  letter-spacing: -.065em;
+  color: var(--o-ink);
+  will-change: transform;
+}
+
+.o-zoom-w {
+  display: block;
+  overflow: hidden;
+  padding: 0 .04em .06em;
+}
+
+.o-zoom-w > span { display: inline-block; }
+
+.o-zoom-w:last-child > span {
+  background: var(--o-grad);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.o-zoom-w b { font-weight: inherit; }
+
+.o-zoom-sub {
+  max-width: 440px;
+  color: var(--o-ink-2);
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .o-curtain { display: none !important; }
+}

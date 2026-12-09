@@ -1,10 +1,8 @@
 'use client';
-import { useEffect, useState, useCallback, useRef } from 'react';
-import Image from 'next/image';
+import { useEffect, useRef, useState } from 'react';
 import Link from 'next/link';
-import { usePathname, useRouter } from 'next/navigation';
-import ThemeToggle from './ThemeToggle';
-import { ChevronDown, ChevronRight, Menu, X } from 'lucide-react';
+import { usePathname } from 'next/navigation';
+import { ChevronDown, Plus, ArrowUpRight } from 'lucide-react';
 
 const navData = [
     {
@@ -105,186 +103,211 @@ const navData = [
     { label: 'Contact Us', href: '/contact-us' },
 ];
 
-export default function Navbar() {
-    const [scrolled, setScrolled] = useState(false);
-    const [menuOpen, setMenuOpen] = useState(false);
-    const [activeSection, setActiveSection] = useState('hero');
-    const [mobileDropdown, setMobileDropdown] = useState(null);
-    const [mobileSubDropdown, setMobileSubDropdown] = useState(null);
-    const pathname = usePathname();
-    const router = useRouter();
+function Arrow() {
+    return (
+        <span className="o-btn-icon" aria-hidden="true">
+            <ArrowUpRight strokeWidth={2.2} />
+            <ArrowUpRight strokeWidth={2.2} />
+        </span>
+    );
+}
 
+export function Logo({ className = '' }) {
+    return (
+        <Link href="/" className={`o-logo ${className}`} aria-label="Orcloid Technologies — home">
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img src="/brand/orcloid-logo-light.png" alt="" className="o-logo-light" width="900" height="256" />
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img src="/brand/orcloid-logo-dark.png" alt="" className="o-logo-dark" width="900" height="256" />
+        </Link>
+    );
+}
+
+function ThemeButton() {
+    const toggle = () => {
+        const root = document.documentElement;
+        const next = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+        root.classList.add('o-theme-fade');
+        root.setAttribute('data-theme', next);
+        try { localStorage.setItem('orcloid-theme', next); } catch { }
+        window.setTimeout(() => root.classList.remove('o-theme-fade'), 500);
+    };
+    return (
+        <button type="button" className="o-theme" onClick={toggle} aria-label="Switch colour theme" title="Switch theme">
+            <svg className="o-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" aria-hidden="true">
+                <circle cx="12" cy="12" r="4.2" />
+                <path d="M12 2.5v2M12 19.5v2M4.6 4.6 6 6M18 18l1.4 1.4M2.5 12h2M19.5 12h2M4.6 19.4 6 18M18 6l1.4-1.4" />
+            </svg>
+            <svg className="o-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                <path d="M20.5 14.2A8.5 8.5 0 1 1 9.8 3.5a6.8 6.8 0 0 0 10.7 10.7Z" />
+            </svg>
+        </button>
+    );
+}
+
+export default function Navbar() {
+    const pathname = usePathname();
+    const [scrolled, setScrolled] = useState(false);
+    const [hidden, setHidden] = useState(false);
+    const [open, setOpen] = useState(false);
+    const [openItem, setOpenItem] = useState(null);
+    const lastY = useRef(0);
+
+    // glassy bar once the page moves; slide away when scrolling down, back when scrolling up
     useEffect(() => {
         const onScroll = () => {
-            setScrolled(window.scrollY > 50);
-
-            if (pathname === '/') {
-                const sections = document.querySelectorAll('section[id]');
-                const scrollPos = window.scrollY + 200;
-                sections.forEach((section) => {
-                    const top = section.offsetTop;
-                    const height = section.offsetHeight;
-                    const id = section.getAttribute('id');
-                    if (scrollPos >= top && scrollPos < top + height) {
-                        setActiveSection(id);
-                    }
-                });
+            const y = window.scrollY;
+            setScrolled(y > 24);
+            const delta = y - lastY.current;
+            if (Math.abs(delta) > 6) {
+                setHidden(delta > 0 && y > 320);
+                lastY.current = y;
             }
         };
-
-        window.addEventListener('scroll', onScroll);
+        onScroll();
+        window.addEventListener('scroll', onScroll, { passive: true });
         return () => window.removeEventListener('scroll', onScroll);
+    }, []);
+
+    // close menus on navigation
+    useEffect(() => {
+        setOpen(false);
+        setOpenItem(null);
     }, [pathname]);
 
-    const handleNavClick = useCallback((e, targetId, href) => {
-        if (targetId && targetId.startsWith('#')) {
-            if (pathname === '/') {
-                const el = document.querySelector(targetId);
-                if (el) {
-                    e.preventDefault();
-                    setMenuOpen(false);
-                    const offsetTop = el.getBoundingClientRect().top + window.pageYOffset - 80;
-                    window.scrollTo({ top: offsetTop, behavior: 'smooth' });
-                }
-            } else {
-                // If on another page, just let the link handle it (which goes to /#id)
-                setMenuOpen(false);
-            }
+    // freeze page scroll under the mobile sheet
+    useEffect(() => {
+        const lenis = window.__lenis;
+        if (open) {
+            lenis?.stop();
+            document.body.style.overflow = 'hidden';
         } else {
-            setMenuOpen(false);
+            lenis?.start();
+            document.body.style.overflow = '';
         }
-    }, [pathname]);
-
-    const toggleMobileDropdown = (index) => {
-        setMobileDropdown(mobileDropdown === index ? null : index);
-        setMobileSubDropdown(null);
-    };
-
-    const toggleMobileSubDropdown = (index) => {
-        setMobileSubDropdown(mobileSubDropdown === index ? null : index);
-    };
+    }, [open]);
 
     return (
-        <nav id="navbar" className={`navbar${scrolled ? ' scrolled' : ''}`}>
-            <div className="nav-inner">
-                <Link href="/#hero" className="nav-logo" id="nav-logo" onClick={(e) => handleNavClick(e, '#hero')}>
-                    <Image src="/orcloid-emblem.png" alt="ORCLOID" className="nav-logo-img" width={42} height={42} />
-                    <span className="logo-text">ORCLOID</span>
-                </Link>
+        <header id="navbar" className={`o-nav${scrolled ? ' is-scrolled' : ''}${hidden && !open ? ' is-hidden' : ''}${open ? ' is-open' : ''}`}>
+            <div className="o-nav-bar">
+                <Logo />
 
-                <div className="nav-right">
-                    <ul className={`nav-links${menuOpen ? ' open' : ''}`} id="nav-links">
-                        {navData.map((item, idx) => (
-                            <li key={idx} className={item.submenu || item.items ? 'has-dropdown' : ''}>
-                                {item.submenu || item.items ? (
-                                    <>
-                                        <div className="nav-link-wrapper" onClick={() => toggleMobileDropdown(idx)}>
-                                            <Link
-                                                href={item.href}
-                                                className={pathname === item.href ? 'active' : ''}
-                                                onClick={(e) => item.href === '#' && e.preventDefault()}
-                                            >
-                                                {item.label}
-                                            </Link>
-                                            <ChevronDown className="dropdown-icon" size={14} />
-                                        </div>
-
-                                        {/* Desktop Dropdown */}
-                                        <div className={`dropdown-menu ${item.submenu ? 'mega-menu' : ''}`}>
-                                            {item.submenu ? (
-                                                <div className="mega-menu-grid">
-                                                    {item.submenu.map((sub, sIdx) => (
-                                                        <div key={sIdx} className="mega-menu-column">
-                                                            <h4 className="mega-menu-title">{sub.label}</h4>
-                                                            <ul className="mega-menu-list">
-                                                                {sub.items.map((subItem, siIdx) => (
-                                                                    <li key={siIdx}>
-                                                                        <Link href={subItem.href} onClick={() => setMenuOpen(false)}>
-                                                                            {subItem.label}
-                                                                        </Link>
-                                                                    </li>
-                                                                ))}
-                                                            </ul>
-                                                        </div>
-                                                    ))}
+                <ul className="o-menu">
+                    {navData.map((item) => {
+                        if (item.submenu) {
+                            return (
+                                <li key={item.label}>
+                                    <button type="button" className="o-menu-link" aria-haspopup="true">
+                                        {item.label} <ChevronDown size={14} strokeWidth={2} />
+                                    </button>
+                                    <div className="o-panel">
+                                        <div className="o-mega">
+                                            <div className="o-mega-intro">
+                                                <div>
+                                                    <h4>Engineering for AI &amp; Web3 products</h4>
+                                                    <p>From a first model to an exchange handling real volume, we build, ship and look after it.</p>
                                                 </div>
-                                            ) : (
-                                                <ul className="dropdown-list">
-                                                    {item.items.map((subItem, siIdx) => (
-                                                        <li key={siIdx}>
-                                                            <Link href={subItem.href} onClick={() => setMenuOpen(false)}>
-                                                                {subItem.label}
-                                                            </Link>
-                                                        </li>
-                                                    ))}
-                                                </ul>
-                                            )}
-                                        </div>
-
-                                        {/* Mobile Dropdown */}
-                                        <div className={`mobile-dropdown ${mobileDropdown === idx ? 'open' : ''}`}>
-                                            {item.submenu ? (
-                                                <div className="mobile-submenu-wrapper">
-                                                    {item.submenu.map((sub, sIdx) => (
-                                                        <div key={sIdx} className="mobile-submenu-group">
-                                                            <div className="mobile-submenu-title" onClick={() => toggleMobileSubDropdown(sIdx)}>
-                                                                <span>{sub.label}</span>
-                                                                <ChevronRight className={`sub-dropdown-icon ${mobileSubDropdown === sIdx ? 'rotate' : ''}`} size={14} />
-                                                            </div>
-                                                            <ul className={`mobile-submenu-list ${mobileSubDropdown === sIdx ? 'open' : ''}`}>
-                                                                {sub.items.map((subItem, siIdx) => (
-                                                                    <li key={siIdx}>
-                                                                        <Link href={subItem.href} onClick={() => setMenuOpen(false)}>
-                                                                            {subItem.label}
-                                                                        </Link>
-                                                                    </li>
-                                                                ))}
-                                                            </ul>
-                                                        </div>
-                                                    ))}
+                                                <Link href="/contact-us">Talk to an engineer <ArrowUpRight size={14} /></Link>
+                                                {/* eslint-disable-next-line @next/next/no-img-element */}
+                                                <img src="/brand/orcloid-symbol.png" alt="" aria-hidden="true" />
+                                            </div>
+                                            {item.submenu.map((group) => (
+                                                <div className="o-mega-col" key={group.label}>
+                                                    <h5>{group.label}</h5>
+                                                    <ul>
+                                                        {group.items.map((l) => (
+                                                            <li key={l.href}><Link href={l.href}>{l.label}</Link></li>
+                                                        ))}
+                                                    </ul>
                                                 </div>
-                                            ) : (
-                                                <ul className="mobile-dropdown-list">
-                                                    {item.items.map((subItem, siIdx) => (
-                                                        <li key={siIdx}>
-                                                            <Link href={subItem.href} onClick={() => setMenuOpen(false)}>
-                                                                {subItem.label}
-                                                            </Link>
-                                                        </li>
-                                                    ))}
-                                                </ul>
-                                            )}
+                                            ))}
                                         </div>
-                                    </>
-                                ) : (
-                                    <Link
-                                        href={item.href}
-                                        className={activeSection === item.id?.slice(1) ? 'active' : ''}
-                                        onClick={(e) => handleNavClick(e, item.id, item.href)}
-                                    >
-                                        {item.label}
-                                    </Link>
-                                )}
+                                    </div>
+                                </li>
+                            );
+                        }
+                        if (item.items) {
+                            return (
+                                <li key={item.label} className="has-panel-sm">
+                                    <button type="button" className="o-menu-link" aria-haspopup="true">
+                                        {item.label} <ChevronDown size={14} strokeWidth={2} />
+                                    </button>
+                                    <div className="o-panel o-panel--sm">
+                                        <ul>
+                                            {item.items.map((l) => (
+                                                <li key={l.href}><Link href={l.href}>{l.label}</Link></li>
+                                            ))}
+                                        </ul>
+                                    </div>
+                                </li>
+                            );
+                        }
+                        if (item.href === '/contact-us') return null;
+                        return (
+                            <li key={item.label}>
+                                <Link href={item.href} className={`o-menu-link${pathname === item.href ? ' is-active' : ''}`}>{item.label}</Link>
                             </li>
-                        ))}
-                    </ul>
+                        );
+                    })}
+                </ul>
 
-                    <ThemeToggle />
-
-                    <Link href="/#cta-banner" className="nav-cta" id="nav-cta" onClick={(e) => handleNavClick(e, '#cta-banner')}>
-                        Get Started
+                <div className="o-nav-actions">
+                    <ThemeButton />
+                    <Link href="/contact-us" className="o-btn o-btn--sm">
+                        Contact us <Arrow />
                     </Link>
-
                     <button
-                        className={`hamburger${menuOpen ? ' active' : ''}`}
-                        id="hamburger"
-                        aria-label="Toggle menu"
-                        onClick={() => setMenuOpen(!menuOpen)}
+                        type="button"
+                        className="o-burger"
+                        aria-label={open ? 'Close menu' : 'Open menu'}
+                        aria-expanded={open}
+                        onClick={() => setOpen((o) => !o)}
                     >
-                        <span></span><span></span><span></span>
+                        <span></span><span></span>
                     </button>
                 </div>
             </div>
-        </nav>
+
+            {/* mobile sheet */}
+            <div className="o-sheet" aria-hidden={!open}>
+                {navData.map((item) => {
+                    const groups = item.submenu || (item.items ? [{ label: null, items: item.items }] : null);
+                    if (!groups) {
+                        return (
+                            <div className="o-sheet-item" key={item.label}>
+                                <Link href={item.href} className="o-sheet-row" onClick={() => setOpen(false)}>
+                                    {item.label} <ArrowUpRight size={22} strokeWidth={1.6} />
+                                </Link>
+                            </div>
+                        );
+                    }
+                    const isOpen = openItem === item.label;
+                    return (
+                        <div className={`o-sheet-item${isOpen ? ' is-open' : ''}`} key={item.label}>
+                            <button type="button" className="o-sheet-row" aria-expanded={isOpen} onClick={() => setOpenItem(isOpen ? null : item.label)}>
+                                {item.label} <Plus size={22} strokeWidth={1.6} />
+                            </button>
+                            <div className="o-sheet-sub">
+                                <div>
+                                    {groups.map((g) => (
+                                        <div key={g.label || 'list'}>
+                                            {g.label && <h5>{g.label}</h5>}
+                                            {g.items.map((l) => (
+                                                <Link key={l.href} href={l.href} onClick={() => setOpen(false)}>{l.label}</Link>
+                                            ))}
+                                        </div>
+                                    ))}
+                                </div>
+                            </div>
+                        </div>
+                    );
+                })}
+                <div className="o-sheet-foot">
+                    <Link href="/contact-us" className="o-btn" onClick={() => setOpen(false)}>
+                        Start a project <Arrow />
+                    </Link>
+                </div>
+            </div>
+        </header>
     );
 }

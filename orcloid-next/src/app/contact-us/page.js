@@ -36,7 +36,7 @@ export default function ContactUs() {
                     <div className="cf-layout reveal-up">
                         <div className="cf-visual">
                             <Image
-                                src="/img/contact-support.png"
+                                src="/img/blue/contact-support.jpg"
                                 alt="Smiling ORCLOID support professional wearing a headset"
                                 className="cf-visual-img"
                                 width={1190}
