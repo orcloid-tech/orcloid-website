@@ -5,7 +5,7 @@
 
 export const HOME_SCENES = {
     hero: { shape: 'symbol', x: 2.3, y: -0.1, scale: 0.8, ry: -0.3, rx: 0.05, spin: 0, opacity: 1, size: 46, anchor: '.o-orbit-shell', m: { x: 0, y: -3.25, scale: 0.66 } },
-    about: { shape: 'globe', x: -3.5, y: -0.5, scale: 0.9, rx: 0.35, spin: 0.14, opacity: 0.7 },
+    about: { shape: 'globe', x: -4.3, y: -0.3, scale: 0.85, rx: 0.35, spin: 0.14, opacity: 0.45 },
     zoom: { shape: 'tunnel', x: 0, y: 0, scale: 1, spin: 0.04, opacity: 1, size: 38 },
     services: { shape: 'galaxy', x: 0.4, y: -0.9, scale: 1.25, rx: 0.55, spin: 0.09, opacity: 0.75 },
     benefits: { shape: 'wave', x: 0, y: -2.1, scale: 1, rx: 0.32, spin: 0, opacity: 0.8, wave: 1 },

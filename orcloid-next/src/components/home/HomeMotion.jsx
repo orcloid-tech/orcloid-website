@@ -111,8 +111,7 @@ function hero() {
     tl.fromTo('.o-hero-title .o-line > span', { y: 0, yPercent: 115, rotate: 2.5 }, { yPercent: 0, rotate: 0, duration: 1.5, stagger: 0.11, ease: 'expo.out' }, at)
         .fromTo('[data-hero-in]', { autoAlpha: 0, y: 26 }, { autoAlpha: 1, y: 0, duration: 1.3, stagger: 0.09, ease: 'expo.out' }, '<0.35')
         .fromTo('[data-hero-visual]', { autoAlpha: 0, scale: 0.82, rotate: -8 }, { autoAlpha: 1, scale: 1, rotate: 0, duration: 2, ease: 'expo.out' }, '<-0.6')
-        .fromTo('.o-ring-draw', { strokeDashoffset: 1 }, { strokeDashoffset: 0, duration: 2.2, stagger: 0.18, ease: 'power3.inOut' }, '<0.1')
-        .fromTo('[data-hero-chip]', { autoAlpha: 0, filter: 'blur(8px)' }, { autoAlpha: 1, filter: 'blur(0px)', duration: 1, stagger: 0.1, ease: 'power2.out' }, '<0.9');
+        .fromTo('.o-ring-draw', { strokeDashoffset: 1 }, { strokeDashoffset: 0, duration: 2.2, stagger: 0.18, ease: 'power3.inOut' }, '<0.1');
 
     // leaving the hero: copy lifts away, the orbit sinks and turns
     const st = { trigger: '#hero', start: 'top top', end: 'bottom top', scrub: true };

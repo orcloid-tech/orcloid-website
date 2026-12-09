@@ -18,7 +18,7 @@ const pad = (n) => String(n).padStart(2, '0');
 
 export default function Services() {
     return (
-        <section id="services" className="o-services" data-hscroll data-scene="services" data-cursor="Scroll">
+        <section id="services" className="o-services" data-hscroll data-scene="services">
             <div className="o-services-inner">
                 <div className="o-wrap o-services-head">
                     <div>

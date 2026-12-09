@@ -124,16 +124,38 @@ export function Logo({ className = '' }) {
 }
 
 function ThemeButton() {
-    const toggle = () => {
+    const toggle = (e) => {
         const root = document.documentElement;
         const next = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+        const apply = () => {
+            root.setAttribute('data-theme', next);
+            try { localStorage.setItem('orcloid-theme', next); } catch { }
+        };
+        const calm = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+        // new theme spreads out from the switch as a growing circle
+        if (document.startViewTransition && !calm) {
+            const r = e.currentTarget.getBoundingClientRect();
+            const x = r.left + r.width / 2;
+            const y = r.top + r.height / 2;
+            const end = Math.hypot(Math.max(x, window.innerWidth - x), Math.max(y, window.innerHeight - y));
+            root.classList.add('o-theme-vt');
+            const vt = document.startViewTransition(apply);
+            vt.ready.then(() => {
+                root.animate(
+                    { clipPath: [`circle(0px at ${x}px ${y}px)`, `circle(${end}px at ${x}px ${y}px)`] },
+                    { duration: 750, easing: 'cubic-bezier(.7,0,.2,1)', pseudoElement: '::view-transition-new(root)' }
+                );
+            }).catch(() => { });
+            vt.finished.finally(() => root.classList.remove('o-theme-vt'));
+            return;
+        }
         root.classList.add('o-theme-fade');
-        root.setAttribute('data-theme', next);
-        try { localStorage.setItem('orcloid-theme', next); } catch { }
+        apply();
         window.setTimeout(() => root.classList.remove('o-theme-fade'), 500);
     };
     return (
-        <button type="button" className="o-theme" onClick={toggle} aria-label="Switch colour theme" title="Switch theme">
+        <button type="button" className="o-theme" onClick={toggle} aria-label="Switch between light and dark theme" title="Switch theme">
             <svg className="o-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" aria-hidden="true">
                 <circle cx="12" cy="12" r="4.2" />
                 <path d="M12 2.5v2M12 19.5v2M4.6 4.6 6 6M18 18l1.4 1.4M2.5 12h2M19.5 12h2M4.6 19.4 6 18M18 6l1.4-1.4" />
@@ -211,16 +233,23 @@ export default function Navbar() {
                                                 {/* eslint-disable-next-line @next/next/no-img-element */}
                                                 <img src="/brand/orcloid-symbol.png" alt="" aria-hidden="true" />
                                             </div>
-                                            {item.submenu.map((group) => (
-                                                <div className="o-mega-col" key={group.label}>
-                                                    <h5>{group.label}</h5>
-                                                    <ul>
-                                                        {group.items.map((l) => (
-                                                            <li key={l.href}><Link href={l.href}>{l.label}</Link></li>
-                                                        ))}
-                                                    </ul>
-                                                </div>
-                                            ))}
+                                            <div className="o-mega-cols">
+                                                {item.submenu.map((group, gi) => (
+                                                    <div className="o-mega-col" key={group.label} style={{ '--i': gi }}>
+                                                        <h5>{group.label}<span>{String(group.items.length).padStart(2, '0')}</span></h5>
+                                                        <ul>
+                                                            {group.items.map((l) => (
+                                                                <li key={l.href}>
+                                                                    <Link href={l.href}>
+                                                                        <span>{l.label}</span>
+                                                                        <ArrowUpRight size={13} strokeWidth={2} aria-hidden="true" />
+                                                                    </Link>
+                                                                </li>
+                                                            ))}
+                                                        </ul>
+                                                    </div>
+                                                ))}
+                                            </div>
                                         </div>
                                     </div>
                                 </li>

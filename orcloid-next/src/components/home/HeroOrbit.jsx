@@ -12,32 +12,11 @@ const RINGS = [
     { rx: 148, ry: 82, dur: 10, dash: null, width: 1, nodes: [0.7] },
 ];
 
-const CHIPS = [
-    { label: 'AI Agents', x: '2%', y: '20%', d: 1.4, tone: 'a' },
-    { label: 'LLM · RAG', x: '70%', y: '8%', d: 0.9, tone: 'b' },
-    { label: 'Smart Contracts', x: '74%', y: '70%', d: 1.6, tone: 'a' },
-    { label: 'Crypto Exchange', x: '-2%', y: '72%', d: 1.1, tone: 'b' },
-    { label: 'Computer Vision', x: '32%', y: '92%', d: 0.7, tone: 'c' },
-];
-
 const ellipsePath = (rx, ry) =>
     `M ${C - rx},${C} a ${rx},${ry} 0 1,0 ${rx * 2},0 a ${rx},${ry} 0 1,0 ${-rx * 2},0`;
 
 export default function HeroOrbit() {
     const rootRef = useRef(null);
-
-    // live pointer readout in the HUD corner
-    useEffect(() => {
-        const out = rootRef.current?.querySelector('[data-readout]');
-        if (!out) return;
-        const move = (e) => {
-            const x = (e.clientX / window.innerWidth) * 2 - 1;
-            const y = -(e.clientY / window.innerHeight) * 2 + 1;
-            out.textContent = `X ${x >= 0 ? '+' : '−'}${Math.abs(x).toFixed(3)}  Y ${y >= 0 ? '+' : '−'}${Math.abs(y).toFixed(3)}`;
-        };
-        window.addEventListener('pointermove', move, { passive: true });
-        return () => window.removeEventListener('pointermove', move);
-    }, []);
 
     // pointer parallax: each layer drifts by its depth
     useEffect(() => {
@@ -129,24 +108,12 @@ export default function HeroOrbit() {
                 </g>
             </svg>
 
-            <div className="o-orbit-frame" aria-hidden="true">
-                <i></i><i></i><i></i><i></i>
-                <span className="o-orbit-tag">ORC—01 / LIVE</span>
-                <span className="o-orbit-read" data-readout>X +0.000  Y +0.000</span>
-            </div>
 
             <div className="o-orbit-core" data-depth="1">
                 {/* eslint-disable-next-line @next/next/no-img-element */}
                 <img src="/brand/orcloid-symbol.png" alt="" width="1000" height="1005" />
             </div>
 
-            {CHIPS.map((c, i) => (
-                <div className={`o-chip-pos o-chip-pos--${i}`} key={c.label} style={{ left: c.x, top: c.y }} data-depth={c.d}>
-                    <span className={`o-chip o-chip--${c.tone}`} style={{ animationDelay: `${i * -1.3}s` }} data-hero-chip>
-                        <i></i>{c.label}
-                    </span>
-                </div>
-            ))}
         </div>
         </div>
     );

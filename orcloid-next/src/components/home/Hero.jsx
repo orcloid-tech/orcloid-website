@@ -51,10 +51,6 @@ export default function Hero() {
             </div>
 
             <div className="o-wrap o-hero-foot" data-hero-in>
-                <a href="#stats" className="o-scroll-cue" aria-label="Scroll to content">
-                    <span className="o-scroll-track"><i></i></span>
-                    Scroll
-                </a>
                 <ul className="o-hero-industries" aria-label="Industries we work with">
                     {INDUSTRIES.map((i) => <li key={i}>{i}</li>)}
                 </ul>

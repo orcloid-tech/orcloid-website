@@ -1,4 +1,3 @@
-import Image from 'next/image';
 import { Check } from 'lucide-react';
 
 const LEAD =
@@ -29,23 +28,16 @@ export default function About() {
                 </p>
 
                 <div className="o-about-grid">
-                    <figure className="o-about-media" data-clip>
-                        <div className="o-about-img" data-parallax="-0.12">
-                            <Image
-                                src="/img/blue/ai-industry-network-brain.jpg"
-                                alt="AI connected to finance, transport, healthcare, manufacturing, retail, automotive, energy and education"
-                                fill
-                                sizes="(max-width: 900px) 92vw, 46vw"
-                            />
-                        </div>
-                        <figcaption>
-                            <span>Strategy</span><span>Build</span><span>Deploy</span><span>Scale</span>
-                        </figcaption>
-                    </figure>
 
-                    <div className="o-about-copy">
+                    <div className="o-about-side">
                         <span className="o-tag" data-reveal>Market perspective</span>
                         <h3 className="o-h3" data-split>The strategic advantage of AI-first operations</h3>
+                        <ol className="o-about-steps" data-reveal>
+                            <li>Strategy</li><li>Build</li><li>Deploy</li><li>Scale</li>
+                        </ol>
+                    </div>
+
+                    <div className="o-about-copy">
                         <p data-reveal>
                             Artificial intelligence is no longer optional — it is a cornerstone of the modern enterprise.
                             It turns raw data into actionable intelligence, anticipates market shifts with predictive
